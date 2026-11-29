@@ -4,6 +4,7 @@ import { and, desc, eq, ne } from "drizzle-orm"
 import { notFound } from "next/navigation"
 import { format } from "date-fns"
 import Image from "next/image"
+import { blogCoverUrl, COVER_ASPECT } from "@/lib/blog-cover"
 import Link from "next/link"
 import { ArrowLeft, ArrowUpRight, Clock } from "lucide-react"
 import { SITE_URL } from "@/config"
@@ -37,7 +38,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const [post, siteName] = await Promise.all([
     db.query.posts.findFirst({
       where: eq(posts.slug, slug),
-      columns: { title: true, excerpt: true, imageUrl: true },
+      columns: { slug: true, title: true, excerpt: true, imageUrl: true },
     }),
     getSetting("site_name"),
   ])
@@ -152,7 +153,9 @@ export default async function BlogPostPage({ params }: Props) {
         "@type": "BlogPosting",
         headline: post.title,
         description: post.excerpt ?? undefined,
-        image: post.imageUrl ?? undefined,
+        image:
+          post.imageUrl ??
+          `${process.env.BETTER_AUTH_URL || "https://cardshopdir.com"}/blog/${post.slug}/cover`,
         datePublished: post.publishedAt?.toISOString(),
         dateModified: post.updatedAt.toISOString(),
         author: {
@@ -197,10 +200,13 @@ export default async function BlogPostPage({ params }: Props) {
           All posts
         </Link>
 
-        {post.imageUrl && (
-          <div className="relative mb-8 aspect-video overflow-hidden rounded-2xl bg-muted ring-1 ring-border/60 sm:aspect-21/9">
+        {
+          <div
+            className={`relative mb-8 ${COVER_ASPECT} overflow-hidden rounded-2xl bg-muted ring-1 ring-border/60`}
+          >
             <Image
-              src={post.imageUrl}
+              src={blogCoverUrl(post)}
+              unoptimized={!post.imageUrl}
               alt={post.title}
               fill
               sizes="(min-width: 1280px) 736px, (min-width: 768px) 80vw, 100vw"
@@ -208,7 +214,7 @@ export default async function BlogPostPage({ params }: Props) {
               priority
             />
           </div>
-        )}
+        }
 
         <header className="mb-10">
           <p className="text-[11px] font-semibold tracking-[0.12em] text-muted-foreground/70 uppercase">

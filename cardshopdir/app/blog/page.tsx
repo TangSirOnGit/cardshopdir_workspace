@@ -3,6 +3,7 @@ import { posts } from "@/lib/db/schema"
 import { count, desc, eq } from "drizzle-orm"
 import Link from "next/link"
 import Image from "next/image"
+import { blogCoverUrl, COVER_ASPECT } from "@/lib/blog-cover"
 import { format } from "date-fns"
 import { getSetting } from "@/lib/settings"
 import type { Metadata } from "next"
@@ -11,6 +12,8 @@ import type { SearchParams } from "nuqs/server"
 import { BlogPagination } from "./blog-pagination"
 
 const POSTS_PER_PAGE = 12
+
+export const revalidate = 3600
 
 const blogParamsCache = createSearchParamsCache({
   page: parseAsInteger.withDefault(1),
@@ -43,10 +46,13 @@ function FeaturedPostCard({ post }: { post: PostData }) {
       className="group block focus-visible:outline-none"
     >
       <div className="grid gap-6 sm:grid-cols-2 sm:gap-8 lg:gap-10">
-        {post.imageUrl && (
-          <div className="relative aspect-3/2 overflow-hidden rounded-xl bg-muted ring-1 ring-border/70">
+        {
+          <div
+            className={`relative ${COVER_ASPECT} overflow-hidden rounded-xl bg-muted ring-1 ring-border/70`}
+          >
             <Image
-              src={post.imageUrl}
+              src={blogCoverUrl(post)}
+              unoptimized={!post.imageUrl}
               alt={post.title}
               fill
               sizes="(min-width: 1024px) 600px, (min-width: 640px) 50vw, 100vw"
@@ -54,7 +60,7 @@ function FeaturedPostCard({ post }: { post: PostData }) {
               priority
             />
           </div>
-        )}
+        }
         <div className="flex flex-col justify-center">
           <div className="flex items-center gap-2 text-[11px] tracking-wider text-muted-foreground/60 uppercase">
             <span className="inline-flex size-1 rounded-full bg-foreground/60" />
@@ -83,19 +89,18 @@ function PostCard({ post }: { post: PostData }) {
       href={`/blog/${post.slug}`}
       className="group block focus-visible:outline-none"
     >
-      {post.imageUrl ? (
-        <div className="relative aspect-3/2 overflow-hidden rounded-lg bg-muted ring-1 ring-border/70">
-          <Image
-            src={post.imageUrl}
-            alt={post.title}
-            fill
-            sizes="(min-width: 1024px) 340px, (min-width: 640px) 50vw, 100vw"
-            className="object-cover transition-transform duration-500 ease-out group-hover:scale-[1.03]"
-          />
-        </div>
-      ) : (
-        <div className="aspect-3/2 rounded-lg bg-muted/60 ring-1 ring-border/70" />
-      )}
+      <div
+        className={`relative ${COVER_ASPECT} overflow-hidden rounded-lg bg-muted ring-1 ring-border/70`}
+      >
+        <Image
+          src={blogCoverUrl(post)}
+          unoptimized={!post.imageUrl}
+          alt={post.title}
+          fill
+          sizes="(min-width: 1024px) 340px, (min-width: 640px) 50vw, 100vw"
+          className="object-cover transition-transform duration-500 ease-out group-hover:scale-[1.03]"
+        />
+      </div>
       <div className="mt-3.5">
         <time className="text-[11px] text-muted-foreground/60 tabular-nums">
           {format(post.publishedAt ?? post.createdAt, "MMM d, yyyy")}
