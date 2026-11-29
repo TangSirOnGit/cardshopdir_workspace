@@ -1,6 +1,8 @@
 import { describe, expect, it } from "bun:test"
 import {
   citySeoTitle,
+  stateGameSeoTitle,
+  stateSeoTitle,
   shopFaqItems,
   shopHoursText,
   shopQuickFacts,
@@ -71,5 +73,16 @@ describe("shop facts", () => {
     expect(shopFaqItems(base)).toHaveLength(4)
     const q = shopFaqItems({ ...base, hours: [], games: [], telephone: null, street: null, city: null, stateFull: null, postalCode: null })
     expect(q).toHaveLength(0)
+  })
+})
+
+describe("state seo titles", () => {
+  it("builds state and state-game titles within 75 chars", () => {
+    expect(stateSeoTitle(120, "California", "CA", 2026).length).toBeLessThanOrEqual(75)
+    expect(stateSeoTitle(120, "North Carolina", "NC", 2026)).toContain("120 Card Shops in North Carolina")
+    expect(stateGameSeoTitle(8, "Pokemon", "West Virginia", "WV", 2026)).toBe(
+      "8 Pokémon Shops in West Virginia – Stores Near You (2026)"
+    )
+    expect(stateGameSeoTitle(1, "Sports", "Texas", "TX", 2026)).toContain("1 Sports Card Shop in")
   })
 })

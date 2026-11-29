@@ -4,6 +4,8 @@ import { SectionTitle } from "@/components/section-title"
 import { notFound } from "next/navigation"
 import {
   getShopsForGame,
+  getStatesForGame,
+  stateName,
   getGamesWithCounts,
   gameDisplayName,
   collectionPageJsonLd,
@@ -18,7 +20,19 @@ interface PageProps {
   params: Promise<{ game: string }>
 }
 
+const YEAR = new Date().getFullYear()
+
 const GAME_METADATA: Record<string, { title: string; description: string }> = {
+  pokemon: {
+    title: `Pokémon Card Shops Near Me – Stores in Every State (${YEAR})`,
+    description:
+      "Find Pokémon card shops near me for booster packs, singles, sealed product and trading. Browse local Pokémon stores by state and city with hours, ratings and directions.",
+  },
+  sports: {
+    title: `Sports Card Shops Near Me – Baseball, Basketball & Football (${YEAR})`,
+    description:
+      "Find sports card shops near me for baseball, basketball and football cards, singles, wax and grading drop-off. Browse local stores by state with hours and directions.",
+  },
   lorcana: {
     title: "Disney Lorcana Card Shops Near Me | CardShopDir",
     description:
@@ -97,14 +111,9 @@ export default async function GameDirectoryPage({ params }: PageProps) {
   const shopsList = await getShopsForGame(game, 60)
   const gameLower = GAME_LOWER[game] ?? displayName.toLowerCase()
 
-  // Derive top states for this game from the shop list
-  const stateCounts = new Map<string, number>()
-  for (const s of shopsList) {
-    if (s.state) stateCounts.set(s.state, (stateCounts.get(s.state) ?? 0) + 1)
-  }
-  const topStates = [...stateCounts.entries()]
-    .sort((a, b) => b[1] - a[1])
-    .slice(0, 12)
+  const allStates = (await getStatesForGame(game)).filter((s) => s.state)
+  const topStates = allStates.map((s) => [s.state!, s.shopCount] as [string, number])
+  const totalShops = allStates.reduce((a, s) => a + s.shopCount, 0)
 
   const baseUrl = process.env.BETTER_AUTH_URL || "https://cardshopdir.com"
   const pageUrl = `${baseUrl}/directory/games/${game}`
@@ -112,7 +121,7 @@ export default async function GameDirectoryPage({ params }: PageProps) {
   const faqs = [
     {
       question: `Are there ${displayName} card shops near me?`,
-      answer: `Yes. CardShopDir lists ${shopsList.length} shops across the US that carry ${displayName}. Use the search bar above with your city or zip code, or browse by state below to find local ${gameLower} stores near you.`,
+      answer: `Yes. CardShopDir lists ${totalShops} shops across the US that carry ${displayName}. Use the search bar above with your city or zip code, or browse by state below to find local ${gameLower} stores near you.`,
     },
     {
       question: `How do I find ${displayName} shops near me?`,
@@ -147,7 +156,7 @@ export default async function GameDirectoryPage({ params }: PageProps) {
   const jsonLd = [
     collectionPageJsonLd({
       name: `${displayName} Card Shops Near Me`,
-      description: `Directory of ${shopsList.length} shops that carry ${displayName} across the US.`,
+      description: `Directory of ${totalShops} shops that carry ${displayName} across the US.`,
       url: pageUrl,
       numberOfItems: shopsList.length,
     }),
@@ -202,7 +211,7 @@ export default async function GameDirectoryPage({ params }: PageProps) {
           </h1>
           <p className="max-w-2xl text-[15px] leading-relaxed text-muted-foreground">
             {GAME_INTRO[game] ?? `Find ${gameLower} card shops near you.`}{" "}
-            CardShopDir lists {shopsList.length} stores across the US that carry{" "}
+            CardShopDir lists {totalShops} stores across the US that carry{" "}
             {displayName} — from sealed product and singles to grading drop-offs
             and play events. Search by city or zip, or browse by state below.
           </p>
@@ -226,14 +235,14 @@ export default async function GameDirectoryPage({ params }: PageProps) {
             index="01 / Places"
             title={`${displayName} Shops by State`}
           />
-          <div className="grid grid-cols-2 gap-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6">
+          <div className="grid grid-cols-2 gap-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-4">
             {topStates.map(([st, n]) => (
               <Link
                 key={st}
                 href={`/directory/${st.toLowerCase()}/games/${game}`}
                 className="vault-card group flex items-center justify-between rounded-sm border-2 border-ink bg-card px-3.5 py-3 text-[13px]"
               >
-                <span className="font-medium">{st}</span>
+                <span className="font-medium">{stateName(st)}</span>
                 <span className="text-[11px] text-muted-foreground tabular-nums">
                   {n}
                 </span>
@@ -249,7 +258,7 @@ export default async function GameDirectoryPage({ params }: PageProps) {
           title={`All ${displayName} Shops`}
           aside={
             <span className="text-[12px] text-muted-foreground tabular-nums">
-              {shopsList.length} shops
+              Top {shopsList.length} of {totalShops}
             </span>
           }
         />
@@ -265,7 +274,7 @@ export default async function GameDirectoryPage({ params }: PageProps) {
         <div className="space-y-3 text-[14px] leading-relaxed text-muted-foreground">
           <p>
             Looking for {gameLower} shops near you? CardShopDir connects
-            collectors with {shopsList.length} local stores across the United
+            collectors with {totalShops} local stores across the United
             States that carry {displayName}. Whether you&apos;re after the
             latest booster boxes, singles for a competitive deck, or a local
             spot to play in tournaments, our directory helps you find a nearby

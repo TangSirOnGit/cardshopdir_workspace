@@ -21,6 +21,8 @@ import { stateName, shopTypeLabel } from "../lib/directory"
 const DEFAULT_STATES = [
   "CA", "IL", "FL", "TX", "NY", "OH", "IN", "VA", "AL", "NC",
   "PA", "MA", "OR", "NM", "AZ", "AR", "IA", "WI",
+  "GA", "MO", "NJ", "MD", "WA", "CO", "TN", "KY", "SC", "MN",
+  "LA", "CT", "NV", "UT", "KS", "OK", "MS", "DE", "WV", "ID",
 ]
 const AUTHOR_ID = "admin-cardshopdir"
 const YEAR = new Date().getFullYear()

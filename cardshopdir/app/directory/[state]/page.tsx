@@ -3,12 +3,10 @@ import Link from "next/link"
 import { SectionTitle } from "@/components/section-title"
 import { Collapsible } from "@/components/collapsible"
 import { notFound } from "next/navigation"
-import { ArrowRight } from "lucide-react"
 import {
   getStatesWithCounts,
   getCitiesForState,
   getShopsForState,
-  getGamesWithCounts,
   getTopGamesForState,
   getStateStats,
   enrichShopsWithCardMeta,
@@ -18,6 +16,7 @@ import {
   collectionPageJsonLd,
   breadcrumbJsonLd,
 } from "@/lib/directory"
+import { stateSeoTitle, stateSeoDescription } from "@/lib/seo"
 import { ShopListWithFilters } from "@/components/shop-list-with-filters"
 
 export const revalidate = 3600
@@ -26,51 +25,24 @@ interface PageProps {
   params: Promise<{ state: string }>
 }
 
-const STATE_METADATA: Record<string, { title: string; description: string }> = {
-  WI: {
-    title:
-      "Card Shops in Wisconsin — Pokémon, MTG & Sports Cards | CardShopDir",
-    description:
-      "Find card shops in Wisconsin for Pokémon, Magic: The Gathering, sports cards, and more. Browse local stores by city with ratings, hours, games, and directions.",
-  },
-  NC: {
-    title: "Card Shops in North Carolina — Pokémon, MTG & More | CardShopDir",
-    description:
-      "Find card shops in North Carolina for Pokémon, Magic: The Gathering, Yu-Gi-Oh!, sports cards, and more. Browse local stores by city with hours, ratings, and directions.",
-  },
-  WV: {
-    title: "Card Shops in West Virginia — Pokémon, MTG & More | CardShopDir",
-    description:
-      "Find card shops in West Virginia for Pokémon, Magic: The Gathering, Yu-Gi-Oh!, sports cards, and more. Browse local stores by city with hours, ratings, and directions.",
-  },
-  TN: {
-    title:
-      "Card Shops in Tennessee — Pokémon, MTG & Sports Cards | CardShopDir",
-    description:
-      "Find card shops in Tennessee for Pokémon, Magic: The Gathering, Yu-Gi-Oh!, sports cards, and more. Browse local stores by city with hours, ratings, and directions.",
-  },
-  CA: {
-    title:
-      "Card Shops in California — Pokémon, MTG & Sports Cards | CardShopDir",
-    description:
-      "Find card shops in California for Pokémon, Magic: The Gathering, Yu-Gi-Oh!, sports cards, and more. Browse local stores by city with hours, ratings, and directions.",
-  },
-}
-
 export async function generateMetadata({
   params,
 }: PageProps): Promise<Metadata> {
   const { state } = await params
   const stateCode = state.toUpperCase()
   const name = stateName(stateCode)
-  const override = STATE_METADATA[stateCode]
+  const [stats, cities] = await Promise.all([
+    getStateStats(stateCode),
+    getCitiesForState(stateCode),
+  ])
   return {
-    title:
-      override?.title ??
-      `Trading Card Shops in ${name} (${stateCode}) — CardShopDir`,
-    description:
-      override?.description ??
-      `Find trading card and game shops in ${name}. Browse our directory of local stores for Pokemon, Magic: The Gathering, Yu-Gi-Oh!, and more in ${stateCode}.`,
+    title: stateSeoTitle(stats.shopCount, name, stateCode),
+    description: stateSeoDescription(
+      stats.shopCount,
+      stats.cityCount,
+      name,
+      cities.map((c) => c.city!).filter(Boolean)
+    ),
     alternates: { canonical: `/directory/${state}` },
   }
 }
@@ -109,14 +81,13 @@ export default async function StateDirectoryPage({ params }: PageProps) {
     notFound()
   }
 
-  const [cities, shopsRaw, games, stats, allStates, topGamesForState] =
+  const [cities, shopsRaw, stats, allStates, topGamesForState] =
     await Promise.all([
       getCitiesForState(stateCode),
       getShopsForState(stateCode, 60),
-      getGamesWithCounts(),
       getStateStats(stateCode),
       getStatesWithCounts(),
-      getTopGamesForState(stateCode, 5),
+      getTopGamesForState(stateCode, 10),
     ])
 
   if (shopsRaw.length === 0) {
@@ -143,6 +114,11 @@ export default async function StateDirectoryPage({ params }: PageProps) {
 
   const baseUrl = process.env.BETTER_AUTH_URL || "https://cardshopdir.com"
   const pageUrl = `${baseUrl}/directory/${state}`
+
+  const pokemonShops = topGamesForState.find((g) => g.slug === "pokemon")?.shopCount
+  const sportsShops = topGamesForState.find((g) => g.slug === "sports")?.shopCount
+  const pokemonAnswer = `${pokemonShops ? `${pokemonShops} shops in ${name} carry Pokémon cards. ` : ""}Open the Pokémon page for ${name} to see stores with booster packs, singles and sealed product, or pick a city above to find the closest shop and check its hours before you go.`
+  const sportsAnswer = `${sportsShops ? `${sportsShops} shops in ${name} carry sports cards. ` : ""}Open the sports cards page for ${name} to see baseball, basketball and football card shops, or pick a city above to find one near you.`
 
   const faqJsonLd = {
     "@context": "https://schema.org",
@@ -192,6 +168,19 @@ export default async function StateDirectoryPage({ params }: PageProps) {
           "@type": "Answer",
           text: `Browse our directory by city above, or use the search bar to find card shops in your area. Each listing includes store hours, ratings, directions, and the games they carry.`,
         },
+      },
+      {
+        "@type": "Question",
+        name: `Where can I find Pokémon cards near me in ${name}?`,
+        acceptedAnswer: {
+          "@type": "Answer",
+          text: pokemonAnswer,
+        },
+      },
+      {
+        "@type": "Question",
+        name: `Where can I find sports card shops near me in ${name}?`,
+        acceptedAnswer: { "@type": "Answer", text: sportsAnswer },
       },
     ],
   }
@@ -279,7 +268,7 @@ export default async function StateDirectoryPage({ params }: PageProps) {
             cityCount: stats.cityCount,
             avgRating: stats.avgRating,
             totalReviews: stats.totalReviews,
-            topGames: topGamesForState.map((g) => ({
+            topGames: topGamesForState.slice(0, 5).map((g) => ({
               displayName: g.displayName,
               shopCount: g.shopCount,
             })),
@@ -343,21 +332,25 @@ export default async function StateDirectoryPage({ params }: PageProps) {
       </section>
 
       {/* Cross-links to games */}
-      {games.length > 0 && (
+      {topGamesForState.length > 0 && (
         <section>
           <SectionTitle
             index="03 / Games"
-            title={`Browse by Game in ${name}`}
+            title={`Card Shops in ${name} by Game`}
           />
           <div className="grid grid-cols-2 gap-2 sm:grid-cols-3 md:grid-cols-4">
-            {games.slice(0, 8).map((g) => (
+            {topGamesForState.map((g) => (
               <Link
                 key={g.slug}
                 href={`/directory/${state}/games/${g.slug}`}
                 className="vault-card group flex items-center justify-between rounded-sm border-2 border-ink bg-card px-3.5 py-3 text-[13px]"
               >
-                <span className="font-medium">{g.displayName}</span>
-                <ArrowRight className="h-3 w-3 opacity-0 transition-opacity group-hover:opacity-100" />
+                <span className="font-medium">
+                  {g.displayName} in {stateCode}
+                </span>
+                <span className="text-[11px] text-muted-foreground tabular-nums">
+                  {g.shopCount}
+                </span>
               </Link>
             ))}
           </div>
@@ -414,6 +407,14 @@ export default async function StateDirectoryPage({ params }: PageProps) {
                     .join(", ")}.`
                 : `Card shops in ${name} are spread across ${stats.cityCount} cities.`
             }
+          />
+          <FaqItem
+            question={`Where can I find Pokémon cards near me in ${name}?`}
+            answer={pokemonAnswer}
+          />
+          <FaqItem
+            question={`Where can I find sports card shops near me in ${name}?`}
+            answer={sportsAnswer}
           />
           <FaqItem
             question={`How do I find card shops near me in ${name}?`}

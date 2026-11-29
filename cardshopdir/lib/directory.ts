@@ -287,6 +287,21 @@ export async function countShopsForStateGame(
   return row?.n ?? 0
 }
 
+/** State shop counts for a game (all states, not limited to a shop sample) */
+export async function getStatesForGame(gameSlug: string) {
+  return db
+    .select({
+      state: shops.state,
+      shopCount: sql<number>`count(*)::int`,
+    })
+    .from(shops)
+    .innerJoin(shopGames, eq(shops.id, shopGames.shopId))
+    .innerJoin(games, eq(shopGames.gameId, games.id))
+    .where(and(eq(games.slug, gameSlug), sql`${shops.state} is not null and ${shops.state} != ''`))
+    .groupBy(shops.state)
+    .orderBy(desc(sql`count(*)`))
+}
+
 /** Top state + game combinations by shop count (for internal linking) */
 export async function getTopStateGameCombos(limit = 12, minShops = 5) {
   return db

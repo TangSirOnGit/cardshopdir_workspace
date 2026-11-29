@@ -122,3 +122,39 @@ export function shopFaqItems(i: ShopFactsInput): { question: string; answer: str
   if (i.telephone) items.push({ question: `What is the phone number of ${i.name}?`, answer: `You can call ${i.name} at ${i.telephone}.` })
   return items
 }
+
+function fit(candidates: string[]): string {
+  return candidates.find((t) => t.length <= MAX_TITLE) ?? candidates[candidates.length - 1]
+}
+
+export function stateSeoTitle(count: number, stateFull: string, stateCode: string, year = new Date().getFullYear()): string {
+  return fit([
+    `${count} Card Shops in ${stateFull} (Pokémon, MTG, Sports Cards) – ${year}`,
+    `${count} Card Shops in ${stateFull} (Pokémon, MTG & Sports) – ${year}`,
+    `${count} Card Shops in ${stateFull}, ${stateCode} – Updated ${year}`,
+  ])
+}
+
+export function stateSeoDescription(count: number, cityCount: number, stateFull: string, topCities: string[], year = new Date().getFullYear()): string {
+  const cities = topCities.slice(0, 3)
+  const where = cities.length ? ` Top cities: ${cities.join(", ")}.` : ""
+  return `Find ${count} card shops across ${cityCount} cities in ${stateFull} for Pokémon, MTG, Yu-Gi-Oh! and sports cards.${where} Hours, ratings & directions – ${year}.`
+}
+
+export function stateGameSeoTitle(count: number, gameName: string, stateFull: string, stateCode: string, year = new Date().getFullYear()): string {
+  const g = gameName === "Pokemon" ? "Pokémon" : gameName
+  const noun = g === "Sports" ? "Sports Card" : g
+  const shopWord = `Shop${count === 1 ? "" : "s"}`
+  return fit([
+    `${count} ${noun} ${shopWord} in ${stateFull} – Stores Near You (${year})`,
+    `${count} ${noun} ${shopWord} in ${stateFull}, ${stateCode} – ${year}`,
+    `${noun} Shops in ${stateFull} – ${year}`,
+  ])
+}
+
+export function stateGameSeoDescription(count: number, gameName: string, stateFull: string, topCities: string[]): string {
+  const g = gameName === "Pokemon" ? "Pokémon" : gameName === "Sports" ? "sports card" : gameName
+  const cities = topCities.slice(0, 3)
+  const where = cities.length ? ` including ${cities.join(", ")}` : ""
+  return `Find ${count} ${g} shop${count === 1 ? "" : "s"} near you in ${stateFull}${where}. See hours, ratings, phone numbers and directions for singles, sealed product and events.`
+}
