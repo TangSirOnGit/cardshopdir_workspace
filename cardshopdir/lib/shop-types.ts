@@ -40,6 +40,10 @@ export function isTopRated(
 
 const SHOP_TYPE_LABELS: Record<string, string> = {
   tcg_specialty: "TCG Specialty Store",
+  sports_cards: "Sports Card Shop",
+  hobby_store: "Hobby Store",
+  toy_store: "Toy Store",
+  general_retail: "Retail Store",
   comic_shop: "Comic & Game Shop",
   game_store: "Game Store",
   hobby_shop: "Hobby Shop",
