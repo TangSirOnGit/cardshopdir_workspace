@@ -12,6 +12,7 @@ import {
   breadcrumbJsonLd,
 } from "@/lib/directory"
 import { ShopGrid } from "@/components/shop-card"
+import { AffiliateCard } from "@/components/affiliate-card"
 import { SearchBox } from "@/components/search-box"
 
 export const revalidate = 3600
@@ -264,6 +265,14 @@ export default async function GameDirectoryPage({ params }: PageProps) {
         />
         <ShopGrid shops={shopsList} />
       </section>
+
+      <AffiliateCard
+        variant="banner"
+        games={[{ slug: game, displayName }]}
+        contextId={`game-${game}`}
+        heading={`Shop ${displayName} Online`}
+        description={`Can\u2019t find ${displayName} boxes or singles at a local store? Browse live listings and graded cards on eBay.`}
+      />
 
       {/* SEO content */}
       <section className="prose prose-sm max-w-none">

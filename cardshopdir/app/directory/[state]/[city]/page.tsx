@@ -15,6 +15,7 @@ import {
   breadcrumbJsonLd,
 } from "@/lib/directory"
 import { ShopGrid } from "@/components/shop-card"
+import { AffiliateCard } from "@/components/affiliate-card"
 import { citySeoTitle, citySeoDescription } from "@/lib/seo"
 import { SearchBox } from "@/components/search-box"
 
@@ -194,6 +195,17 @@ export default async function CityDirectoryPage({ params }: PageProps) {
         />
         <ShopGrid shops={shopsList} />
       </section>
+
+      <AffiliateCard
+        variant="banner"
+        games={topGames.map((g) => ({
+          slug: g.slug,
+          displayName: g.displayName,
+        }))}
+        contextId={`city-${state}-${city}`}
+        heading={`Can\u2019t Find What You Need in ${cityName}?`}
+        description={`Compare live sealed boxes, singles, and graded slabs online for ${cityName}\u2019s most popular card games.`}
+      />
 
       {/* Cross-links to games */}
       {games.length > 0 && (

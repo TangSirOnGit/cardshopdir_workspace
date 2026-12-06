@@ -20,6 +20,10 @@ import { FavoriteShopButton } from "@/components/favorite-shop-button"
 import { ShopViewTracker } from "@/components/shop-view-tracker"
 import { ShopShareButton } from "@/components/shop-share-button"
 import {
+  AffiliateCard,
+  ShopOwnerClaimCard,
+} from "@/components/affiliate-card"
+import {
   formatTodaySummary,
   currentWeekday,
   getTodayHours,
@@ -652,6 +656,18 @@ export default async function ShopPage({ params }: PageProps) {
               </div>
             </section>
           )}
+
+          <AffiliateCard
+            variant="sidebar"
+            games={shopGameRows}
+            contextId={`shop-${stateCode.toLowerCase()}`}
+          />
+
+          <ShopOwnerClaimCard
+            shopName={shop.name}
+            location={[cityName, stateCode].filter(Boolean).join(", ")}
+            contactEmail="contact@cardshopdir.com"
+          />
         </aside>
       </div>
 
