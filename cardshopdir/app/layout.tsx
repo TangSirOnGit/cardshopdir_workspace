@@ -64,6 +64,12 @@ export default async function RootLayout({
       suppressHydrationWarning
     >
       <head>
+        <meta
+          name="impact-site-verification"
+          {...({
+            value: "fb5bad61-8080-4921-91a0-f2825252ef56",
+          } as Record<string, string>)}
+        />
         {process.env.NEXT_PUBLIC_UMAMI_WEBSITE_ID &&
         process.env.NODE_ENV === "production" ? (
           <>
