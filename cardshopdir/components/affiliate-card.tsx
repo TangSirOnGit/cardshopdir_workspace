@@ -124,25 +124,7 @@ function OfferRow({ offer }: { offer: AffiliateOffer }) {
   )
 }
 
-export function ShopOwnerClaimCard({
-  shopName,
-  location,
-  contactEmail,
-}: {
-  shopName: string
-  location: string
-  contactEmail?: string | null
-}) {
-  const subject = encodeURIComponent(
-    `Claim listing: ${shopName}${location ? ` (${location})` : ""}`
-  )
-  const body = encodeURIComponent(
-    `Hi CardShopDir team,\n\nI own/manage ${shopName}${location ? ` in ${location}` : ""} and would like to claim our free listing to update our hours, events, or buylist info.\n`
-  )
-  const claimHref = contactEmail
-    ? `mailto:${contactEmail}?subject=${subject}&body=${body}`
-    : "/contact"
-
+export function ShopOwnerClaimCard({ shopName }: { shopName: string }) {
   return (
     <section className="rounded-sm border-2 border-ink bg-card p-6">
       <h2 className="mb-1.5 flex items-center gap-2 font-serif text-lg font-semibold">
@@ -150,21 +132,15 @@ export function ShopOwnerClaimCard({
         Own {shopName}?
       </h2>
       <p className="mb-4 text-[13px] leading-relaxed text-muted-foreground">
-        Claim this listing for free to update store hours, highlight your
-        buylist, or post weekly tournaments.
+        Stand out to local collectors searching for card shops in your area with
+        top placement and a Featured badge.
       </p>
-      <div className="flex flex-wrap items-center gap-3 text-[13px] font-semibold">
-        <a href={claimHref} className="link-draw text-primary">
-          Claim for free →
-        </a>
-        <span className="text-muted-foreground/50">·</span>
-        <Link
-          href="/advertise"
-          className="text-muted-foreground transition-colors hover:text-foreground"
-        >
-          Feature this shop
-        </Link>
-      </div>
+      <Link
+        href="/advertise"
+        className="link-draw text-[13px] font-semibold text-primary"
+      >
+        Feature this shop →
+      </Link>
     </section>
   )
 }

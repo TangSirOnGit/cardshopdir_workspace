@@ -663,11 +663,7 @@ export default async function ShopPage({ params }: PageProps) {
             contextId={`shop-${stateCode.toLowerCase()}`}
           />
 
-          <ShopOwnerClaimCard
-            shopName={shop.name}
-            location={[cityName, stateCode].filter(Boolean).join(", ")}
-            contactEmail="contact@cardshopdir.com"
-          />
+          <ShopOwnerClaimCard shopName={shop.name} />
         </aside>
       </div>
 
