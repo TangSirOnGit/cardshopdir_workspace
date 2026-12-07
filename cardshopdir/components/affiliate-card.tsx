@@ -42,7 +42,11 @@ export function AffiliateCard({
         </p>
         <div className="space-y-2">
           {offers.map((offer) => (
-            <OfferRow key={offer.href} offer={offer} />
+            <OfferRow
+              key={offer.href}
+              offer={offer}
+              contextId={contextId}
+            />
           ))}
         </div>
         <p className="mt-3 text-[11px] leading-normal text-muted-foreground/80">
@@ -75,6 +79,11 @@ export function AffiliateCard({
             href={offer.href}
             target="_blank"
             rel="sponsored noopener noreferrer"
+            data-umami-event="affiliate_click"
+            data-umami-event-partner={offer.partner}
+            data-umami-event-placement="banner"
+            data-umami-event-context={contextId}
+            data-umami-event-label={offer.label}
             className="vault-card group flex flex-col justify-between rounded-sm border-2 border-ink bg-background/60 p-4 transition-colors hover:border-primary"
           >
             <div>
@@ -103,12 +112,23 @@ export function AffiliateCard({
   )
 }
 
-function OfferRow({ offer }: { offer: AffiliateOffer }) {
+function OfferRow({
+  offer,
+  contextId,
+}: {
+  offer: AffiliateOffer
+  contextId: string
+}) {
   return (
     <a
       href={offer.href}
       target="_blank"
       rel="sponsored noopener noreferrer"
+      data-umami-event="affiliate_click"
+      data-umami-event-partner={offer.partner}
+      data-umami-event-placement="sidebar"
+      data-umami-event-context={contextId}
+      data-umami-event-label={offer.label}
       className="group flex items-start justify-between gap-3 rounded-sm border border-border bg-background/50 px-3.5 py-2.5 transition-colors hover:border-primary/60 hover:bg-background"
     >
       <div className="min-w-0">
@@ -137,6 +157,9 @@ export function ShopOwnerClaimCard({ shopName }: { shopName: string }) {
       </p>
       <Link
         href="/advertise"
+        data-umami-event="advertise_cta_click"
+        data-umami-event-source="shop_sidebar"
+        data-umami-event-shop={shopName}
         className="link-draw text-[13px] font-semibold text-primary"
       >
         Feature this shop →
