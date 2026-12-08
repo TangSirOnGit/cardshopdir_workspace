@@ -253,6 +253,14 @@ export default async function GameDirectoryPage({ params }: PageProps) {
         </section>
       )}
 
+      <AffiliateCard
+        variant="banner"
+        games={[{ slug: game, displayName }]}
+        contextId={`game-${game}`}
+        heading={`Shop ${displayName} Online`}
+        description={`Can\u2019t find ${displayName} boxes or singles at a local store? Browse live listings and graded cards on eBay.`}
+      />
+
       <section>
         <SectionTitle
           index="02 / Shops"
@@ -265,14 +273,6 @@ export default async function GameDirectoryPage({ params }: PageProps) {
         />
         <ShopGrid shops={shopsList} />
       </section>
-
-      <AffiliateCard
-        variant="banner"
-        games={[{ slug: game, displayName }]}
-        contextId={`game-${game}`}
-        heading={`Shop ${displayName} Online`}
-        description={`Can\u2019t find ${displayName} boxes or singles at a local store? Browse live listings and graded cards on eBay.`}
-      />
 
       {/* SEO content */}
       <section className="prose prose-sm max-w-none">

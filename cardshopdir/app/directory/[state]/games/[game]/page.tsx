@@ -202,6 +202,14 @@ export default async function StateGamePage({ params }: PageProps) {
         </section>
       )}
 
+      <AffiliateCard
+        variant="banner"
+        games={[{ slug: game, displayName: gameName }]}
+        contextId={`st-game-${state}-${game}`}
+        heading={`Shop ${gameName} Online`}
+        description={`Local ${name} shop sold out? Compare live ${gameName} sealed boxes, singles, and PSA slabs online.`}
+      />
+
       <section>
         <SectionTitle
           index="02 / Shops"
@@ -214,14 +222,6 @@ export default async function StateGamePage({ params }: PageProps) {
         />
         <ShopGrid shops={shopsList} />
       </section>
-
-      <AffiliateCard
-        variant="banner"
-        games={[{ slug: game, displayName: gameName }]}
-        contextId={`st-game-${state}-${game}`}
-        heading={`Shop ${gameName} Online`}
-        description={`Local ${name} shop sold out? Compare live ${gameName} sealed boxes, singles, and PSA slabs online.`}
-      />
 
       {otherGames.length > 0 && (
         <section>

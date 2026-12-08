@@ -628,6 +628,12 @@ export default async function ShopPage({ params }: PageProps) {
             </section>
           )}
 
+          <AffiliateCard
+            variant="sidebar"
+            games={shopGameRows}
+            contextId={`shop-${stateCode.toLowerCase()}`}
+          />
+
           {shopGameRows.length > 0 && (
             <section className={panel}>
               <h2 className={`${h2Side} mb-4 flex items-center gap-2`}>
@@ -656,12 +662,6 @@ export default async function ShopPage({ params }: PageProps) {
               </div>
             </section>
           )}
-
-          <AffiliateCard
-            variant="sidebar"
-            games={shopGameRows}
-            contextId={`shop-${stateCode.toLowerCase()}`}
-          />
 
           <ShopOwnerClaimCard shopName={shop.name} />
         </aside>
