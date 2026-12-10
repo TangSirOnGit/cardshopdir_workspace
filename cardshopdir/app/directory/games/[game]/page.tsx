@@ -29,20 +29,45 @@ const GAME_METADATA: Record<string, { title: string; description: string }> = {
     description:
       "Find Pokémon card shops near me for booster packs, singles, sealed product and trading. Browse local Pokémon stores by state and city with hours, ratings and directions.",
   },
+  "magic-the-gathering": {
+    title: `Magic: The Gathering (MTG) Card Shops Near Me (${YEAR})`,
+    description:
+      "Find Magic: The Gathering (MTG) card shops near me for singles, booster boxes, Commander nights and Friday Night Magic. Browse local MTG stores by state with hours and directions.",
+  },
   sports: {
     title: `Sports Card Shops Near Me – Baseball, Basketball & Football (${YEAR})`,
     description:
       "Find sports card shops near me for baseball, basketball and football cards, singles, wax and grading drop-off. Browse local stores by state with hours and directions.",
   },
   lorcana: {
-    title: "Disney Lorcana Card Shops Near Me | CardShopDir",
+    title: `Disney Lorcana Card Shops Near Me – Local Stores (${YEAR})`,
     description:
-      "Find Disney Lorcana card shops near me for booster packs, singles, local events, and trading card stores across the US.",
+      "Find Disney Lorcana card shops near me for booster packs, singles, local league play, and trading card stores across the US with hours and directions.",
   },
   "yu-gi-oh": {
-    title: "Yu-Gi-Oh! Card Shops Near Me | Find Local Stores | CardShopDir",
+    title: `Yu-Gi-Oh! Card Shops Near Me – Local Stores & Events (${YEAR})`,
     description:
-      "Find Yu-Gi-Oh! card shops near me for singles, sealed products, tournaments, and local trading card stores across the US.",
+      "Find Yu-Gi-Oh! card shops near me for singles, sealed products, tournaments, and local trading card stores across the US with hours, ratings and directions.",
+  },
+  riftbound: {
+    title: `Riftbound Card Shops Near Me – Local TCG Stores (${YEAR})`,
+    description:
+      "Find Riftbound card shops near me for booster packs, singles, league play, and local game stores carrying Riftbound across the US.",
+  },
+  digimon: {
+    title: `Digimon Card Shops Near Me – Local TCG Stores (${YEAR})`,
+    description:
+      "Find Digimon Card Game shops near me for booster packs, singles, local tournaments, and trading card stores across the US.",
+  },
+  "one-piece": {
+    title: `One Piece Card Shops Near Me – Local TCG Stores (${YEAR})`,
+    description:
+      "Find One Piece Card Game shops near me for booster packs, singles, local tournaments, and trading card stores across the US.",
+  },
+  "union-arena": {
+    title: `Union Arena Card Shops Near Me – Local TCG Stores (${YEAR})`,
+    description:
+      "Find Union Arena card shops near me for booster packs, singles, local events, and trading card stores across the US.",
   },
 }
 
@@ -91,7 +116,17 @@ const GAME_LOWER: Record<string, string> = {
 
 const GAME_INTRO: Record<string, string> = {
   pokemon:
-    "Find Pokemon card shops near me for booster packs, singles, sealed products, trading, and local events.",
+    "Find Pokémon card shops near me for booster packs, singles, sealed products, trading, and local events.",
+  "magic-the-gathering":
+    "Find Magic: The Gathering (MTG) card shops near me for singles, sealed booster boxes, Commander nights, Friday Night Magic, and local trade-ins.",
+  sports:
+    "Find sports card shops near me for baseball, basketball, football, and hockey singles, hobby boxes, supplies, and grading drop-off.",
+  lorcana:
+    "Find Disney Lorcana card shops near me for booster packs, singles, casual league play, and local trading card stores.",
+  "one-piece":
+    "Find One Piece Card Game shops near me for booster packs, singles, local tournaments, and trading card stores across the US.",
+  digimon:
+    "Find Digimon Card Game shops near me for packs, singles, weekly locals, and trading card stores near you.",
   "union-arena":
     "Find Union Arena card shops near me for boosters, singles, tournament play, and local trading card events.",
   "yu-gi-oh":
@@ -132,6 +167,18 @@ export default async function GameDirectoryPage({ params }: PageProps) {
       question: `Where can I buy ${displayName} cards near me?`,
       answer: `Pick your state in the list above to see local shops that carry ${displayName}. Each shop page shows its address, phone number and opening hours, so you can call ahead to ask about current ${gameLower} stock.`,
     },
+    {
+      question: `Where can I sell or trade ${displayName} cards near me?`,
+      answer: `Many local card shops that carry ${displayName} also buy singles or offer store credit for trade-ins. Browse shops in your state above and call ahead using the phone number on each listing to confirm their current buylist and payout policy before visiting.`,
+    },
+    ...(game !== "sports"
+      ? [
+          {
+            question: `Where can I play ${displayName} near me?`,
+            answer: `Local game stores carrying ${displayName} often host weekly casual nights, leagues, and sanctioned tournaments. Pick your state above to find nearby stores and check their website or call ahead for the current event schedule.`,
+          },
+        ]
+      : []),
     {
       question: `Which states have the most ${displayName} card shops?`,
       answer:

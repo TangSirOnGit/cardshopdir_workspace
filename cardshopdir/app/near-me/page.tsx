@@ -99,6 +99,16 @@ export default async function NearMePage() {
         "Open the game category you collect, such as Magic: The Gathering, Yu-Gi-Oh!, Lorcana or One Piece, then pick your state or city. Each game page lists the local shops that carry that game, with their address, phone number and store hours.",
     },
     {
+      question: "Where can I sell Pokémon, sports, or trading cards near me?",
+      answer:
+        "Many local card shops buy singles, collections, and sealed product for cash or store credit. Find nearby shops using the search bar or game categories on this page, then call ahead using the listed phone number to confirm what each store is currently buying.",
+    },
+    {
+      question: "Where can I play Magic: The Gathering, Pokémon, or Yu-Gi-Oh! near me?",
+      answer:
+        "Browse the game category you play and select your state or city to find local game stores with play space. Most shops post weekly Commander, Friday Night Magic, league, or tournament schedules on their website or can confirm event times by phone.",
+    },
+    {
       question: "How can I tell if a card shop near me is open right now?",
       answer:
         "Every shop page shows today's opening hours and whether the store is currently open, along with its full weekly schedule. Check the shop page or call the store before you go, since hours can change on holidays.",

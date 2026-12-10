@@ -120,6 +120,16 @@ export function shopFaqItems(i: ShopFactsInput): { question: string; answer: str
     })
   }
   if (i.telephone) items.push({ question: `What is the phone number of ${i.name}?`, answer: `You can call ${i.name} at ${i.telephone}.` })
+  if (address && i.ratingValue && i.reviewCount) {
+    const revWord = i.reviewCount === 1 ? "review" : "reviews"
+    const callNote = i.telephone
+      ? ` You can call ${i.telephone} to confirm current stock and hours before visiting.`
+      : ""
+    items.push({
+      question: `Is ${i.name} a legitimate card shop?`,
+      answer: `${i.name} is a listed ${typeNoun(i.typeLabel)} with a physical location at ${address}, rated ${i.ratingValue} out of 5 from ${i.reviewCount} ${revWord}.${callNote}`,
+    })
+  }
   return items
 }
 
