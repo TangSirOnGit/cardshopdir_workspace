@@ -2,6 +2,7 @@ const isDev = process.env.NODE_ENV === "development"
 
 /** @type {import('next').NextConfig} */
 const nextConfig = {
+  output: "standalone",
   experimental: { inlineCss: true },
   images: {
     deviceSizes: [360, 480, 640, 750, 1080, 1920],
