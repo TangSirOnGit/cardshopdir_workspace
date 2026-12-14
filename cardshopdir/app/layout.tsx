@@ -57,6 +57,8 @@ export default async function RootLayout({
   children: React.ReactNode
 }>) {
   const settings = await getSettingsTyped()
+  const gaMeasurementId =
+    process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID || "G-ZKYCFRN3CP"
 
   return (
     <html
@@ -84,18 +86,17 @@ export default async function RootLayout({
             />
           </>
         ) : null}
-        {process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID &&
-        process.env.NODE_ENV === "production" ? (
+        {gaMeasurementId && process.env.NODE_ENV === "production" ? (
           <>
             <Script
-              src={`https://www.googletagmanager.com/gtag/js?id=${process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID}`}
+              src={`https://www.googletagmanager.com/gtag/js?id=${gaMeasurementId}`}
               strategy="afterInteractive"
             />
             <Script id="ga4-init" strategy="afterInteractive">
               {`window.dataLayer = window.dataLayer || [];
 function gtag(){dataLayer.push(arguments);}
 gtag('js', new Date());
-gtag('config', '${process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID}');`}
+gtag('config', '${gaMeasurementId}');`}
             </Script>
           </>
         ) : null}
