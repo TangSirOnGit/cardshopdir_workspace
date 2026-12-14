@@ -1,4 +1,5 @@
 import type { Metadata } from "next"
+import Script from "next/script"
 import { NuqsAdapter } from "nuqs/adapters/next/app"
 import { ThemeProvider } from "next-themes"
 import { Fraunces, Inter, JetBrains_Mono } from "next/font/google"
@@ -83,11 +84,21 @@ export default async function RootLayout({
             />
           </>
         ) : null}
-        <script
-          async
-          src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7395913142802119"
-          crossOrigin="anonymous"
-        />
+        {process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID &&
+        process.env.NODE_ENV === "production" ? (
+          <>
+            <Script
+              src={`https://www.googletagmanager.com/gtag/js?id=${process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID}`}
+              strategy="afterInteractive"
+            />
+            <Script id="ga4-init" strategy="afterInteractive">
+              {`window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', '${process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID}');`}
+            </Script>
+          </>
+        ) : null}
       </head>
       <body className="flex min-h-svh flex-col overflow-x-clip bg-background font-sans text-foreground">
         <script
