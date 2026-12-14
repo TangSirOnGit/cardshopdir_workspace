@@ -86,6 +86,8 @@ export default async function RootLayout({
             />
           </>
         ) : null}
+      </head>
+      <body className="flex min-h-svh flex-col overflow-x-clip bg-background font-sans text-foreground">
         {gaMeasurementId && process.env.NODE_ENV === "production" ? (
           <>
             <Script
@@ -100,8 +102,6 @@ gtag('config', '${gaMeasurementId}');`}
             </Script>
           </>
         ) : null}
-      </head>
-      <body className="flex min-h-svh flex-col overflow-x-clip bg-background font-sans text-foreground">
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{
