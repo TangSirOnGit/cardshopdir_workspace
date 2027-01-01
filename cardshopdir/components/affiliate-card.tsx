@@ -1,5 +1,5 @@
 import Link from "next/link"
-import { ExternalLink, ShieldCheck, ShoppingBag, Store } from "lucide-react"
+import { ExternalLink, ShieldCheck, Store } from "lucide-react"
 import {
   getAffiliateOffersForGames,
   getAmazonSupplyOffersForGames,
@@ -40,42 +40,36 @@ export function AffiliateCard({
 
   if (variant === "sidebar") {
     return (
-      <section className="rounded-sm border-2 border-ink bg-card p-6">
-        <h2 className="mb-1.5 flex items-center gap-2 font-serif text-lg font-semibold">
-          <ShoppingBag className="h-4.5 w-4.5 text-primary" />
+      <section className="border-t-2 border-foreground pt-4">
+        <h2 className="mb-2 font-serif text-xl font-bold tracking-tight">
           {heading ?? "Shop Online"}
         </h2>
-        <p className="mb-4 text-[13px] leading-relaxed text-muted-foreground">
+        <p className="mb-3 text-[13px] leading-relaxed text-muted-foreground">
           {description ??
-            "Looking for hard-to-find boxes or singles? Compare live listings online."}
+            "Can\u2019t find a specific box, single, or graded card in store? A few places collectors check online:"}
         </p>
-        <div className="space-y-2">
+        <ul className="divide-y divide-border/50">
           {cardOffers.map((offer) => (
-            <OfferRow
-              key={offer.href}
-              offer={offer}
-              contextId={contextId}
-            />
+            <li key={offer.href}>
+              <OfferRow offer={offer} contextId={contextId} />
+            </li>
           ))}
-        </div>
+        </ul>
         {hasAmazon && (
-          <div className="mt-3.5 border-t border-dashed border-border/60 pt-3.5">
-            <p className="label-mono mb-2 flex items-center gap-1.5 text-[10px] text-muted-foreground">
-              <ShieldCheck className="h-3.5 w-3.5 text-primary" />
-              Card Supplies · Amazon
+          <div className="mt-3 border-t border-border/50 pt-3">
+            <p className="mb-1.5 text-[12.5px] leading-relaxed text-muted-foreground">
+              Need sleeves, cases, or binders to protect your pulls?
             </p>
-            <div className="space-y-2">
+            <ul className="divide-y divide-border/50">
               {supplyOffers.map((offer) => (
-                <OfferRow
-                  key={offer.href}
-                  offer={offer}
-                  contextId={contextId}
-                />
+                <li key={offer.href}>
+                  <OfferRow offer={offer} contextId={contextId} />
+                </li>
               ))}
-            </div>
+            </ul>
           </div>
         )}
-        <p className="mt-3 text-[11px] leading-normal text-muted-foreground/80">
+        <p className="mt-3 text-[11px] leading-relaxed text-muted-foreground/70">
           {disclosure}
         </p>
       </section>
@@ -206,17 +200,17 @@ function OfferRow({
       data-umami-event-placement="sidebar"
       data-umami-event-context={contextId}
       data-umami-event-label={offer.label}
-      className="group flex items-start justify-between gap-3 rounded-sm border border-border bg-background/50 px-3.5 py-2.5 transition-colors hover:border-primary/60 hover:bg-background"
+      className="group flex items-baseline justify-between gap-2 py-2"
     >
       <div className="min-w-0">
-        <p className="truncate text-[13px] font-medium text-foreground group-hover:text-primary">
+        <span className="link-draw text-[13.5px] font-medium text-foreground transition-colors group-hover:text-primary">
           {offer.label}
-        </p>
-        <p className="truncate text-[11px] text-muted-foreground">
+        </span>
+        <p className="mt-0.5 text-[12px] leading-snug text-muted-foreground">
           {offer.sublabel} · {offer.partner}
         </p>
       </div>
-      <ExternalLink className="mt-0.5 h-3.5 w-3.5 shrink-0 text-muted-foreground group-hover:text-primary" />
+      <ExternalLink className="h-3 w-3 shrink-0 translate-y-0.5 text-muted-foreground/50 transition-colors group-hover:text-primary" />
     </a>
   )
 }
