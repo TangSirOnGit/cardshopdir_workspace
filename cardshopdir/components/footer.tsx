@@ -3,6 +3,9 @@ import { ThemeSwitcher } from "@/components/theme-switcher/theme-switcher"
 
 const LINKS = [
   { href: "/directory", label: "Directory" },
+  { href: "/near-me", label: "Near Me" },
+  { href: "/shows", label: "Card Shows" },
+  { href: "/grading", label: "Card Grading" },
   { href: "/blog", label: "Blog" },
   { href: "/about", label: "About" },
   { href: "/advertise", label: "Advertise" },

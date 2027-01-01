@@ -13,6 +13,8 @@ interface HeaderProps {
 const staticNavLinks = [
   { href: "/directory", label: "Directory" },
   { href: "/near-me", label: "Near Me" },
+  { href: "/shows", label: "Shows" },
+  { href: "/grading", label: "Grading" },
   { href: "/blog", label: "Blog" },
   { href: "/about", label: "About" },
 ]

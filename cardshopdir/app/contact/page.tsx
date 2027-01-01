@@ -58,6 +58,18 @@ export default async function ContactPage() {
               process, paid tiers, or scheduling.
             </li>
             <li>
+              <strong>Card Shows &amp; Grading Drop-Offs</strong> &mdash; submit a
+              recurring card show for{" "}
+              <Link href="/shows" className="underline">
+                /shows
+              </Link>{" "}
+              or request inclusion on{" "}
+              <Link href="/grading" className="underline">
+                /grading
+              </Link>{" "}
+              if your shop accepts PSA, SGC, BGS, or CGC submissions.
+            </li>
+            <li>
               <strong>Sponsorships</strong> &mdash; custom packages, volume
               discounts, or long-term partnerships. See{" "}
               <Link href="/advertise" className="underline">

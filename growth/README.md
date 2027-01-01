@@ -86,7 +86,7 @@ growth/
 | **`OPT-01`** | P0 | 非卡牌噪声店铺 `noindex`（已处理 18 家；Riverton WY 已清） | 进行中 |
 | **`OPT-02`** | P0 | 4 篇卖卡指南已入库发布（`posts` 21→25，待清 CF 缓存 / 提 IndexNow） | 进行中 |
 | **`OPT-03`** | P0 | `7,588` 条 meta description + 5 店 override 已刷新；`one-piece` 诊断为内链分流 | 进行中 |
-| **`OPT-04`** | P1 | **Card Shows（三阶段冷启动）** + **Card Grading / PSA** 专题方案 | 待开始 |
+| **`OPT-04`** | P1 | `/shows`（20 场）+ `/grading`（37 店）+ 2 篇配套指南已完成（指南已入库，代码待部署） | 进行中 |
 | **`OPT-05`** | P1 | 联盟位升级（代码已完成待部署）+ Umami 细粒度归因已打通（30d `eBay 273 / Amazon 1`） | 进行中 |
 | **`OPT-06`** | P1 | 优化高曝光城市页（Las Vegas / Phoenix / Chicago / Houston / Dallas）+ Pokemon / Sports 总页 | 待开始 |
 | **`OPT-07`** | P1 | 评估新增 **Gundam Card Game** 为第 16 个游戏品类（区分 Gunpla 与 TCG） | 待开始 |

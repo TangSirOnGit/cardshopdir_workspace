@@ -145,6 +145,40 @@ export async function getCityShopCount(state: string, city: string) {
   return row?.n ?? 0
 }
 
+/** Get US shops that explicitly mention grading submissions or PSA/SGC/CGC/BGS services */
+export async function getGradingShops(limit = 60): Promise<ShopListItem[]> {
+  return db
+    .select({
+      id: shops.id,
+      slug: shops.slug,
+      name: shops.name,
+      city: shops.city,
+      state: shops.state,
+      street: shops.street,
+      telephone: shops.telephone,
+      imageUrl: shops.imageUrl,
+      ratingValue: shops.ratingValue,
+      reviewCount: shops.reviewCount,
+      shopType: shops.shopType,
+      description: shops.description,
+      featured: featuredExpr,
+    })
+    .from(shops)
+    .where(
+      sql`${shops.country} = 'United States' AND (
+        ${shops.description} ~* '(psa|cgc|bgs|sgc|beckett).{0,25}(submi|drop[- ]?off|grading service|authorized dealer|group sub)|(grading).{0,25}(submi|drop[- ]?off|service|psa|cgc|bgs|sgc)|submit.{0,20}(psa|cgc|bgs|sgc|grading)'
+        OR ${shops.name} ~* 'grading'
+      )`
+    )
+    .orderBy(
+      desc(featuredExpr),
+      desc(shops.shouldIndex),
+      sql`${shops.ratingValue} DESC NULLS LAST`,
+      sql`${shops.reviewCount} DESC NULLS LAST`
+    )
+    .limit(limit)
+}
+
 /** Get top games for a specific city + state with shop counts */
 export async function getTopGamesForCity(
   stateCode: string,
