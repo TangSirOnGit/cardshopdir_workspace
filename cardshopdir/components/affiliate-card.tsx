@@ -1,6 +1,10 @@
 import Link from "next/link"
-import { ExternalLink, ShoppingBag, Store } from "lucide-react"
-import { getAffiliateOffersForGames, type AffiliateOffer } from "@/lib/affiliate"
+import { ExternalLink, ShieldCheck, ShoppingBag, Store } from "lucide-react"
+import {
+  getAffiliateOffersForGames,
+  getAmazonSupplyOffersForGames,
+  type AffiliateOffer,
+} from "@/lib/affiliate"
 
 interface AffiliateCardProps {
   games: { slug: string; displayName: string }[]
@@ -8,6 +12,7 @@ interface AffiliateCardProps {
   variant: "sidebar" | "banner"
   heading?: string
   description?: string
+  showSupplies?: boolean
 }
 
 export function AffiliateCard({
@@ -16,18 +21,22 @@ export function AffiliateCard({
   variant,
   heading,
   description,
+  showSupplies = true,
 }: AffiliateCardProps) {
-  const offers = getAffiliateOffersForGames(
-    games,
-    contextId,
-    variant === "sidebar" ? 3 : 3
-  )
-  if (offers.length === 0) return null
+  const cardOffers = getAffiliateOffersForGames(games, contextId, 3)
+  const supplyOffers = showSupplies
+    ? getAmazonSupplyOffersForGames(games, variant === "sidebar" ? 2 : 3)
+    : []
 
-  const hasTcg = offers.some((o) => o.partner === "TCGplayer")
-  const disclosure = hasTcg
-    ? "Affiliate links · CardShopDir earns from qualifying eBay & TCGplayer purchases."
-    : "Affiliate links · CardShopDir earns from qualifying eBay purchases."
+  if (cardOffers.length === 0 && supplyOffers.length === 0) return null
+
+  const hasTcg = cardOffers.some((o) => o.partner === "TCGplayer")
+  const hasAmazon = supplyOffers.length > 0
+  const disclosure = hasAmazon
+    ? `As an Amazon Associate, CardShopDir earns from qualifying purchases. We also earn from qualifying eBay${hasTcg ? " & TCGplayer" : ""} affiliate links.`
+    : hasTcg
+      ? "Affiliate links · CardShopDir earns from qualifying eBay & TCGplayer purchases."
+      : "Affiliate links · CardShopDir earns from qualifying eBay purchases."
 
   if (variant === "sidebar") {
     return (
@@ -41,7 +50,7 @@ export function AffiliateCard({
             "Looking for hard-to-find boxes or singles? Compare live listings online."}
         </p>
         <div className="space-y-2">
-          {offers.map((offer) => (
+          {cardOffers.map((offer) => (
             <OfferRow
               key={offer.href}
               offer={offer}
@@ -49,6 +58,23 @@ export function AffiliateCard({
             />
           ))}
         </div>
+        {hasAmazon && (
+          <div className="mt-3.5 border-t border-dashed border-border/60 pt-3.5">
+            <p className="label-mono mb-2 flex items-center gap-1.5 text-[10px] text-muted-foreground">
+              <ShieldCheck className="h-3.5 w-3.5 text-primary" />
+              Card Supplies · Amazon
+            </p>
+            <div className="space-y-2">
+              {supplyOffers.map((offer) => (
+                <OfferRow
+                  key={offer.href}
+                  offer={offer}
+                  contextId={contextId}
+                />
+              ))}
+            </div>
+          </div>
+        )}
         <p className="mt-3 text-[11px] leading-normal text-muted-foreground/80">
           {disclosure}
         </p>
@@ -73,7 +99,7 @@ export function AffiliateCard({
       </div>
 
       <div className="grid gap-3 sm:grid-cols-3">
-        {offers.map((offer) => (
+        {cardOffers.map((offer) => (
           <a
             key={offer.href}
             href={offer.href}
@@ -81,6 +107,7 @@ export function AffiliateCard({
             rel="sponsored noopener noreferrer"
             data-umami-event="affiliate_click"
             data-umami-event-partner={offer.partner}
+            data-umami-event-category={offer.category}
             data-umami-event-placement="banner"
             data-umami-event-context={contextId}
             data-umami-event-label={offer.label}
@@ -107,6 +134,55 @@ export function AffiliateCard({
         ))}
       </div>
 
+      {hasAmazon && (
+        <div className="mt-5 border-t border-dashed border-border/60 pt-4">
+          <div className="mb-3 flex flex-wrap items-baseline justify-between gap-2">
+            <p className="label-mono flex items-center gap-1.5 text-[10px] text-muted-foreground">
+              <ShieldCheck className="h-3.5 w-3.5 text-primary" />
+              Collector Supplies · Amazon
+            </p>
+            <p className="text-[12px] text-muted-foreground">
+              Sleeves, magnetic cases &amp; binders to protect your pulls
+            </p>
+          </div>
+          <div className="grid gap-2.5 sm:grid-cols-3">
+            {supplyOffers.map((offer) => (
+              <a
+                key={offer.href}
+                href={offer.href}
+                target="_blank"
+                rel="sponsored noopener noreferrer"
+                data-umami-event="affiliate_click"
+                data-umami-event-partner={offer.partner}
+                data-umami-event-category={offer.category}
+                data-umami-event-placement="banner"
+                data-umami-event-context={contextId}
+                data-umami-event-label={offer.label}
+                className="group flex flex-col justify-between rounded-sm border border-border bg-background/50 px-3.5 py-3 transition-colors hover:border-primary/60 hover:bg-background"
+              >
+                <div>
+                  <div className="mb-1 flex items-center justify-between gap-2">
+                    <span className="label-mono text-[10px] text-muted-foreground">
+                      {offer.partner}
+                    </span>
+                    <ExternalLink className="h-3.5 w-3.5 text-muted-foreground transition-transform group-hover:translate-x-0.5 group-hover:text-primary" />
+                  </div>
+                  <p className="text-[13px] font-semibold leading-snug text-foreground group-hover:text-primary">
+                    {offer.label}
+                  </p>
+                  <p className="mt-0.5 text-[11px] text-muted-foreground">
+                    {offer.sublabel}
+                  </p>
+                </div>
+                <span className="mt-2.5 text-[11px] font-semibold text-primary">
+                  Shop on {offer.partner} →
+                </span>
+              </a>
+            ))}
+          </div>
+        </div>
+      )}
+
       <p className="mt-4 text-[11px] text-muted-foreground/80">{disclosure}</p>
     </section>
   )
@@ -126,6 +202,7 @@ function OfferRow({
       rel="sponsored noopener noreferrer"
       data-umami-event="affiliate_click"
       data-umami-event-partner={offer.partner}
+      data-umami-event-category={offer.category}
       data-umami-event-placement="sidebar"
       data-umami-event-context={contextId}
       data-umami-event-label={offer.label}

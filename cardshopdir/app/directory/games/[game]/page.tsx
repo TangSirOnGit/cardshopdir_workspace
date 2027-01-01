@@ -305,7 +305,7 @@ export default async function GameDirectoryPage({ params }: PageProps) {
         games={[{ slug: game, displayName }]}
         contextId={`game-${game}`}
         heading={`Shop ${displayName} Online`}
-        description={`Can\u2019t find ${displayName} boxes or singles at a local store? Browse live listings and graded cards on eBay.`}
+        description={`Can\u2019t find ${displayName} boxes or singles at a local store? Browse live listings and graded cards on eBay, or grab sleeves, binders, and cases on Amazon.`}
       />
 
       <section>

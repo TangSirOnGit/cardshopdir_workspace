@@ -11,6 +11,8 @@ import { SITE_URL } from "@/config"
 import { getSetting } from "@/lib/settings"
 import type { Metadata } from "next"
 import sanitizeHtml from "sanitize-html"
+import { AffiliateCard } from "@/components/affiliate-card"
+import { inferGamesFromText } from "@/lib/affiliate"
 
 interface Props {
   params: Promise<{ slug: string }>
@@ -116,13 +118,20 @@ export default async function BlogPostPage({ params }: Props) {
           href.startsWith("/") ||
           href.startsWith(SITE_URL) ||
           href.startsWith("https://cardshopdir.com")
+        const isAffiliate =
+          !isInternal &&
+          /(^https?:\/\/)?([^/]+\.)?(amazon\.com|amzn\.to|ebay\.com|tcgplayer\.com)(\/|$)/i.test(
+            href
+          )
         return {
           tagName,
           attribs: isInternal
             ? { ...attribs }
             : {
                 ...attribs,
-                rel: "noopener noreferrer nofollow",
+                rel: isAffiliate
+                  ? "sponsored noopener noreferrer"
+                  : "noopener noreferrer nofollow",
                 target: "_blank",
               },
         }
@@ -264,6 +273,16 @@ export default async function BlogPostPage({ params }: Props) {
           className="prose-description"
           dangerouslySetInnerHTML={{ __html: safeContent }}
         />
+
+        <div className="mt-12">
+          <AffiliateCard
+            variant="banner"
+            games={inferGamesFromText(`${post.title} ${post.slug}`)}
+            contextId={`blog-${post.slug.slice(0, 60)}`}
+            heading="Shop Cards & Protection Supplies Online"
+            description="Browse live singles, sealed boxes, and graded slabs on eBay, or stock up on sleeves, toploaders, and binders on Amazon."
+          />
+        </div>
 
         {morePosts.length > 0 && (
           <section className="mt-14">

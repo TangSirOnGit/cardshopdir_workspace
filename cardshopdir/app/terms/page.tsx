@@ -72,6 +72,20 @@ export default async function TermsPage() {
 
         <section>
           <h2 className="mb-2 text-lg font-semibold text-foreground">
+            Affiliate Links
+          </h2>
+          <p>
+            {siteName} participates in affiliate programs, including the Amazon
+            Services LLC Associates Program and the eBay Partner Network. We may
+            earn a commission from qualifying purchases made through outbound
+            affiliate links on our site at no extra cost to you. Product
+            pricing, availability, shipping, and customer support are handled
+            solely by the third-party merchant.
+          </p>
+        </section>
+
+        <section>
+          <h2 className="mb-2 text-lg font-semibold text-foreground">
             Limitation of Liability
           </h2>
           <p>

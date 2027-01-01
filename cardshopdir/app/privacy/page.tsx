@@ -59,8 +59,24 @@ export default async function PrivacyPage() {
             Cookies
           </h2>
           <p>
-            We use essential cookies for authentication and session management.
-            We do not use third-party advertising cookies.
+            We use essential cookies for authentication and session management
+            and do not place third-party advertising network cookies directly.
+            However, when you click an outbound affiliate link (such as Amazon
+            or eBay), those third-party platforms may set cookies in your
+            browser to attribute qualifying purchases under their own privacy
+            policies.
+          </p>
+        </section>
+
+        <section>
+          <h2 className="mb-2 text-lg font-semibold text-foreground">
+            Affiliate Disclosure
+          </h2>
+          <p>
+            As an Amazon Associate, {siteName} earns from qualifying purchases.
+            We also participate in the eBay Partner Network and may earn a
+            commission when you click outbound marketplace links and make a
+            qualifying purchase, at no additional cost to you.
           </p>
         </section>
 

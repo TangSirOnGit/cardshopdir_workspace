@@ -76,6 +76,9 @@ const client = z.object({
   NEXT_PUBLIC_TURNSTILE_SITE_KEY: z.string().optional(),
   NEXT_PUBLIC_UMAMI_WEBSITE_ID: z.string().optional(),
   NEXT_PUBLIC_CDN_HOSTNAME: z.string().optional(),
+  NEXT_PUBLIC_AMAZON_TAG: z.string().optional(),
+  NEXT_PUBLIC_EBAY_CAMPAIGN_ID: z.string().optional(),
+  NEXT_PUBLIC_TCGPLAYER_IMPACT_URL: z.string().optional(),
 })
 
 const merged = server.merge(client)

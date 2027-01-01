@@ -6,6 +6,7 @@ import { shops, games, shopGames } from "@/lib/db/schema"
 import { eq, desc, sql, count } from "drizzle-orm"
 import { SearchBox } from "@/components/search-box"
 import { NearbyShops } from "@/components/nearby-shops"
+import { AffiliateCard } from "@/components/affiliate-card"
 import {
   getPopularCities,
   getTopStateGameCombos,
@@ -296,6 +297,17 @@ export default async function NearMePage() {
           </div>
         </section>
       )}
+
+      <AffiliateCard
+        variant="banner"
+        games={topGames.slice(0, 3).map((g) => ({
+          slug: g.slug,
+          displayName: g.displayName,
+        }))}
+        contextId="near-me"
+        heading="Can’t Find It Nearby? Shop Cards & Supplies Online"
+        description="Browse live singles, sealed boxes, and PSA slabs on eBay, or grab sleeves, toploaders, and binders on Amazon."
+      />
 
       {/* SEO content */}
       <section className="prose prose-sm max-w-none">

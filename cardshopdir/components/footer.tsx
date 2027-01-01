@@ -40,9 +40,15 @@ export function Footer({ siteName }: { siteName: string }) {
 
         {/* Copyright + attribution */}
         <div className="flex flex-wrap items-center justify-between gap-4">
-          <p className="text-[12px] text-muted-foreground">
-            &copy; {year} {siteName}
-          </p>
+          <div className="space-y-1">
+            <p className="text-[12px] text-muted-foreground">
+              &copy; {year} {siteName}
+            </p>
+            <p className="text-[11px] text-muted-foreground/80">
+              As an Amazon Associate, {siteName} earns from qualifying
+              purchases. We also participate in the eBay Partner Network.
+            </p>
+          </div>
           <a
             href="https://cardshopdir.com"
             target="_blank"

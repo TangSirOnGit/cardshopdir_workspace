@@ -18,6 +18,7 @@ import {
 } from "@/lib/directory"
 import { stateSeoTitle, stateSeoDescription } from "@/lib/seo"
 import { ShopListWithFilters } from "@/components/shop-list-with-filters"
+import { AffiliateCard } from "@/components/affiliate-card"
 
 export const revalidate = 3600
 
@@ -322,6 +323,17 @@ export default async function StateDirectoryPage({ params }: PageProps) {
       )}
 
       {/* All shops in state with filters */}
+      <AffiliateCard
+        variant="banner"
+        games={topGamesForState.slice(0, 3).map((g) => ({
+          slug: g.slug,
+          displayName: g.displayName,
+        }))}
+        contextId={`state-${state}`}
+        heading={`Shop Trading Cards & Supplies in ${name}`}
+        description="Compare live sealed boxes, singles, and graded cards on eBay, or stock up on sleeves and binders on Amazon."
+      />
+
       <section id="all-shops">
         <SectionTitle index="02 / Shops" title={`All Shops in ${name}`} />
         <ShopListWithFilters
