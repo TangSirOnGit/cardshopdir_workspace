@@ -1,0 +1,5879 @@
+{
+  "generatedAt": "2027-01-01T14:34:26.844Z",
+  "baseUrl": "https://info.ewaltech.com",
+  "websiteId": "f07e2a7b-21d8-42de-9f66-037fb2806852",
+  "windows": [
+    {
+      "window": "24h",
+      "startAt": "2026-12-31T14:34:14.933Z",
+      "endAt": "2027-01-01T14:34:14.933Z",
+      "stats": {
+        "pageviews": 874,
+        "visitors": 345,
+        "visits": 368,
+        "bounces": 219,
+        "totaltime": 38244,
+        "bounceRatePct": 59.5,
+        "avgVisitDurationSec": 103.9
+      },
+      "metrics": {
+        "referrer": [
+          {
+            "x": "google.com",
+            "y": 218
+          },
+          {
+            "x": "duckduckgo.com",
+            "y": 11
+          },
+          {
+            "x": "search.yahoo.com",
+            "y": 4
+          },
+          {
+            "x": "bing.com",
+            "y": 3
+          },
+          {
+            "x": "search.brave.com",
+            "y": 2
+          },
+          {
+            "x": "com.google.android.googlequicksearchbox",
+            "y": 1
+          }
+        ],
+        "country": [
+          {
+            "x": "US",
+            "y": 314
+          },
+          {
+            "x": "CN",
+            "y": 10
+          },
+          {
+            "x": "DE",
+            "y": 4
+          },
+          {
+            "x": "MX",
+            "y": 3
+          },
+          {
+            "x": "CA",
+            "y": 3
+          },
+          {
+            "x": "IE",
+            "y": 2
+          },
+          {
+            "x": "BR",
+            "y": 2
+          },
+          {
+            "x": "KZ",
+            "y": 2
+          },
+          {
+            "x": "ID",
+            "y": 1
+          },
+          {
+            "x": "SG",
+            "y": 1
+          },
+          {
+            "x": "TR",
+            "y": 1
+          },
+          {
+            "x": "UA",
+            "y": 1
+          },
+          {
+            "x": "ES",
+            "y": 1
+          }
+        ],
+        "path": [
+          {
+            "x": "/directory/search",
+            "y": 12
+          },
+          {
+            "x": "/",
+            "y": 12
+          },
+          {
+            "x": "/directory/games/pokemon",
+            "y": 10
+          },
+          {
+            "x": "/directory/games/magic-the-gathering",
+            "y": 8
+          },
+          {
+            "x": "/directory",
+            "y": 7
+          },
+          {
+            "x": "/directory/games/yu-gi-oh",
+            "y": 6
+          },
+          {
+            "x": "/shop/black-magic-games-lewes-de",
+            "y": 6
+          },
+          {
+            "x": "/shop/grateful-headz-caruthersville-caruthersville-mo#main-content",
+            "y": 4
+          },
+          {
+            "x": "/directory/games/sports",
+            "y": 4
+          },
+          {
+            "x": "/shop/second-gen-hobby-dansville-ny",
+            "y": 4
+          },
+          {
+            "x": "/directory/fl/orlando",
+            "y": 3
+          },
+          {
+            "x": "/directory/oh/mentor",
+            "y": 3
+          },
+          {
+            "x": "/directory/il/northbrook",
+            "y": 2
+          },
+          {
+            "x": "/directory/fl/clearwater",
+            "y": 2
+          },
+          {
+            "x": "/directory/oh/troy",
+            "y": 2
+          },
+          {
+            "x": "/shop/pathfinder-gaming-north-canton-oh",
+            "y": 2
+          },
+          {
+            "x": "/shop/game-corps-erie-pa",
+            "y": 2
+          },
+          {
+            "x": "/directory/ma/northampton",
+            "y": 2
+          },
+          {
+            "x": "/directory/il/chicago",
+            "y": 2
+          },
+          {
+            "x": "/shop/things-from-another-world-beaverton-or",
+            "y": 2
+          },
+          {
+            "x": "/shop/the-gamers-outpost-natchitoches-la",
+            "y": 2
+          },
+          {
+            "x": "/shop/ultimate-sports-graphics-grinnell-ia",
+            "y": 2
+          },
+          {
+            "x": "/shop/jwigglescab-wooster-oh",
+            "y": 2
+          },
+          {
+            "x": "/shop/the-recollectiverse-evansville-in",
+            "y": 2
+          },
+          {
+            "x": "/shop/3-trolls-games-westford-ma",
+            "y": 2
+          },
+          {
+            "x": "/directory/tx/fort-worth",
+            "y": 2
+          },
+          {
+            "x": "/directory/mo/liberty",
+            "y": 2
+          },
+          {
+            "x": "/directory/ks/dodge-city",
+            "y": 2
+          },
+          {
+            "x": "/shop/the-upper-deck-cards-comics-rogersville-al",
+            "y": 2
+          },
+          {
+            "x": "/shop/dreamers-vault-games-roseville-roseville-mn",
+            "y": 2
+          },
+          {
+            "x": "/near-me",
+            "y": 2
+          },
+          {
+            "x": "/shop/emerald-city-comics-games-toys-clearwater-fl",
+            "y": 2
+          },
+          {
+            "x": "/directory/ny/saratoga-springs",
+            "y": 2
+          },
+          {
+            "x": "/directory/nc/asheville",
+            "y": 2
+          },
+          {
+            "x": "/directory/pa/erie",
+            "y": 2
+          },
+          {
+            "x": "/directory/tx/games/sports",
+            "y": 2
+          },
+          {
+            "x": "/shop/2-time-toys-baraboo-wi",
+            "y": 2
+          },
+          {
+            "x": "/shop/dice-game-phoenix-az",
+            "y": 2
+          },
+          {
+            "x": "/shop/games-of-martinez-martinez-ca",
+            "y": 2
+          },
+          {
+            "x": "/directory/games/riftbound",
+            "y": 2
+          },
+          {
+            "x": "/shop/rocket-city-gaming-lounge-alamogordo-nm",
+            "y": 2
+          },
+          {
+            "x": "/shop/rocket-city-toys-owens-cross-roads-al#main-content",
+            "y": 2
+          },
+          {
+            "x": "/shop/tradin-sports-lubbock-tx",
+            "y": 2
+          },
+          {
+            "x": "/shop/waxxed-sports-cards-cedar-park-tx",
+            "y": 2
+          },
+          {
+            "x": "/directory/ny/white-plains",
+            "y": 2
+          },
+          {
+            "x": "/shop/undiscovered-realm-white-plains-ny",
+            "y": 2
+          },
+          {
+            "x": "/directory/ky/shelbyville",
+            "y": 2
+          },
+          {
+            "x": "/directory/ga",
+            "y": 2
+          },
+          {
+            "x": "/directory/fl/palm-bay",
+            "y": 2
+          },
+          {
+            "x": "/directory/la/natchitoches",
+            "y": 2
+          },
+          {
+            "x": "/shop/card-boyz-san-antonio-tx",
+            "y": 2
+          },
+          {
+            "x": "/shop/c-town-sports-cave-mentor-oh",
+            "y": 2
+          },
+          {
+            "x": "/directory/oh/fremont",
+            "y": 2
+          },
+          {
+            "x": "/shop/emerald-market-llc-alamogordo-nm",
+            "y": 2
+          },
+          {
+            "x": "/directory/nc/games/yu-gi-oh",
+            "y": 2
+          },
+          {
+            "x": "/directory/ca/los-angeles",
+            "y": 2
+          },
+          {
+            "x": "/directory/ca/games/sports",
+            "y": 1
+          },
+          {
+            "x": "/directory/fl/games/sports",
+            "y": 1
+          },
+          {
+            "x": "/directory/fl/deltona",
+            "y": 1
+          },
+          {
+            "x": "/directory/ca/games/pokemon",
+            "y": 1
+          },
+          {
+            "x": "/directory/fl/milton",
+            "y": 1
+          },
+          {
+            "x": "/directory/al/homewood",
+            "y": 1
+          },
+          {
+            "x": "/directory/de/middletown",
+            "y": 1
+          },
+          {
+            "x": "/directory/ca/games/magic-the-gathering",
+            "y": 1
+          },
+          {
+            "x": "/directory/de/lewes",
+            "y": 1
+          },
+          {
+            "x": "/directory/de",
+            "y": 1
+          },
+          {
+            "x": "/directory/ca/fresno",
+            "y": 1
+          },
+          {
+            "x": "/directory/al/hartselle",
+            "y": 1
+          },
+          {
+            "x": "/directory/ak/fairbanks",
+            "y": 1
+          },
+          {
+            "x": "/directory/dc",
+            "y": 1
+          },
+          {
+            "x": "/directory/co/westminster",
+            "y": 1
+          },
+          {
+            "x": "/directory/ca/elk-grove",
+            "y": 1
+          },
+          {
+            "x": "/directory/co/montrose",
+            "y": 1
+          },
+          {
+            "x": "/directory/co/loveland",
+            "y": 1
+          },
+          {
+            "x": "/directory/ca/culver-city",
+            "y": 1
+          },
+          {
+            "x": "/directory/al/gardendale",
+            "y": 1
+          },
+          {
+            "x": "/directory/co/longmont",
+            "y": 1
+          },
+          {
+            "x": "/directory/co/games/sports",
+            "y": 1
+          },
+          {
+            "x": "/directory/ca/colton",
+            "y": 1
+          },
+          {
+            "x": "/directory/co/games/pokemon",
+            "y": 1
+          },
+          {
+            "x": "/directory/il/antioch",
+            "y": 1
+          },
+          {
+            "x": "/directory/co/fountain",
+            "y": 1
+          },
+          {
+            "x": "/directory/ca/chico",
+            "y": 1
+          },
+          {
+            "x": "/directory/al/games/pokemon",
+            "y": 1
+          },
+          {
+            "x": "/advertise",
+            "y": 1
+          },
+          {
+            "x": "/directory/co/broomfield",
+            "y": 1
+          },
+          {
+            "x": "/directory/id/lewiston",
+            "y": 1
+          },
+          {
+            "x": "/directory/co/aspen",
+            "y": 1
+          },
+          {
+            "x": "/directory/ca/belmont",
+            "y": 1
+          },
+          {
+            "x": "/directory/id/hayden",
+            "y": 1
+          },
+          {
+            "x": "/directory/id/games/yu-gi-oh",
+            "y": 1
+          },
+          {
+            "x": "/directory/id/nampa",
+            "y": 1
+          },
+          {
+            "x": "/directory/id/pocatello",
+            "y": 1
+          },
+          {
+            "x": "/directory/il/addison",
+            "y": 1
+          },
+          {
+            "x": "/directory/ca/whittier",
+            "y": 1
+          },
+          {
+            "x": "/directory/il/champaign",
+            "y": 1
+          },
+          {
+            "x": "/directory/id/games/sports",
+            "y": 1
+          },
+          {
+            "x": "/directory/il/cicero",
+            "y": 1
+          },
+          {
+            "x": "/directory/il/elgin",
+            "y": 1
+          },
+          {
+            "x": "/directory/id/chubbuck",
+            "y": 1
+          }
+        ],
+        "browser": [
+          {
+            "x": "chrome",
+            "y": 156
+          },
+          {
+            "x": "ios",
+            "y": 135
+          },
+          {
+            "x": "crios",
+            "y": 16
+          },
+          {
+            "x": "ios-webview",
+            "y": 11
+          },
+          {
+            "x": "samsung",
+            "y": 9
+          },
+          {
+            "x": "firefox",
+            "y": 8
+          },
+          {
+            "x": "opera",
+            "y": 4
+          },
+          {
+            "x": "edge-chromium",
+            "y": 3
+          },
+          {
+            "x": "safari",
+            "y": 1
+          },
+          {
+            "x": "fxios",
+            "y": 1
+          },
+          {
+            "x": "silk",
+            "y": 1
+          }
+        ],
+        "device": [
+          {
+            "x": "mobile",
+            "y": 250
+          },
+          {
+            "x": "laptop",
+            "y": 80
+          },
+          {
+            "x": "desktop",
+            "y": 10
+          },
+          {
+            "x": "tablet",
+            "y": 5
+          }
+        ],
+        "event": [
+          {
+            "x": "shop_outbound",
+            "y": 82
+          },
+          {
+            "x": "shop_click",
+            "y": 73
+          },
+          {
+            "x": "search",
+            "y": 24
+          },
+          {
+            "x": "affiliate_click",
+            "y": 23
+          },
+          {
+            "x": "home_nearby_result",
+            "y": 7
+          },
+          {
+            "x": "near_me_ip_result",
+            "y": 2
+          }
+        ]
+      },
+      "outboundClicks": 105,
+      "googleOrganic": {
+        "filterUsed": "eq.google.com",
+        "stats": {
+          "pageviews": 245,
+          "visitors": 218,
+          "visits": 229,
+          "bounces": 155,
+          "totaltime": 11642,
+          "bounceRatePct": 67.7,
+          "avgVisitDurationSec": 50.8
+        },
+        "metrics": {
+          "path": [
+            {
+              "x": "/shop/second-gen-hobby-dansville-ny",
+              "y": 4
+            },
+            {
+              "x": "/shop/black-magic-games-lewes-de",
+              "y": 4
+            },
+            {
+              "x": "/shop/card-boyz-san-antonio-tx",
+              "y": 2
+            },
+            {
+              "x": "/directory/tx/fort-worth",
+              "y": 2
+            },
+            {
+              "x": "/shop/2-time-toys-baraboo-wi",
+              "y": 2
+            },
+            {
+              "x": "/directory/pa/erie",
+              "y": 2
+            },
+            {
+              "x": "/shop/things-from-another-world-beaverton-or",
+              "y": 2
+            },
+            {
+              "x": "/directory/ny/saratoga-springs",
+              "y": 2
+            },
+            {
+              "x": "/directory/oh/mentor",
+              "y": 2
+            },
+            {
+              "x": "/shop/ultimate-sports-graphics-grinnell-ia",
+              "y": 2
+            },
+            {
+              "x": "/directory/ca/san-leandro",
+              "y": 1
+            },
+            {
+              "x": "/directory/de/middletown",
+              "y": 1
+            },
+            {
+              "x": "/directory/fl/clearwater",
+              "y": 1
+            },
+            {
+              "x": "/directory/fl/milton",
+              "y": 1
+            },
+            {
+              "x": "/directory/co/longmont",
+              "y": 1
+            },
+            {
+              "x": "/directory/ca/fresno",
+              "y": 1
+            },
+            {
+              "x": "/directory/al/games/lorcana",
+              "y": 1
+            },
+            {
+              "x": "/directory/co/broomfield",
+              "y": 1
+            },
+            {
+              "x": "/directory/id/games/yu-gi-oh",
+              "y": 1
+            },
+            {
+              "x": "/directory/games/yu-gi-oh",
+              "y": 1
+            },
+            {
+              "x": "/directory/id/pocatello",
+              "y": 1
+            },
+            {
+              "x": "/directory/il/chicago",
+              "y": 1
+            },
+            {
+              "x": "/directory/il/games/digimon",
+              "y": 1
+            },
+            {
+              "x": "/directory/il/games/lorcana",
+              "y": 1
+            },
+            {
+              "x": "/directory/il/macomb",
+              "y": 1
+            },
+            {
+              "x": "/directory/il/rockford",
+              "y": 1
+            },
+            {
+              "x": "/directory/ks/dodge-city",
+              "y": 1
+            },
+            {
+              "x": "/directory/ky/games/pokemon",
+              "y": 1
+            },
+            {
+              "x": "/directory/la/games/riftbound",
+              "y": 1
+            },
+            {
+              "x": "/directory/la/natchitoches",
+              "y": 1
+            },
+            {
+              "x": "/directory/co/aspen",
+              "y": 1
+            },
+            {
+              "x": "/directory/ca/elk-grove",
+              "y": 1
+            },
+            {
+              "x": "/directory/games/magic-the-gathering",
+              "y": 1
+            },
+            {
+              "x": "/directory/mi/big-rapids",
+              "y": 1
+            },
+            {
+              "x": "/directory/mi/bay-city",
+              "y": 1
+            },
+            {
+              "x": "/directory/ga/covington",
+              "y": 1
+            },
+            {
+              "x": "/directory/mi/games/yu-gi-oh",
+              "y": 1
+            },
+            {
+              "x": "/directory/mi/gaylord",
+              "y": 1
+            },
+            {
+              "x": "/directory/mi/houghton",
+              "y": 1
+            },
+            {
+              "x": "/directory/mi/petoskey",
+              "y": 1
+            },
+            {
+              "x": "/directory/mi/saginaw",
+              "y": 1
+            },
+            {
+              "x": "/directory/mi/sault-ste.-marie",
+              "y": 1
+            },
+            {
+              "x": "/directory/mn/roseville",
+              "y": 1
+            },
+            {
+              "x": "/directory/mo",
+              "y": 1
+            },
+            {
+              "x": "/directory/mo/games/lorcana",
+              "y": 1
+            },
+            {
+              "x": "/directory/mo/st.-louis",
+              "y": 1
+            },
+            {
+              "x": "/directory/mt/games/riftbound",
+              "y": 1
+            },
+            {
+              "x": "/directory/mt/great-falls",
+              "y": 1
+            },
+            {
+              "x": "/directory/nc/cary",
+              "y": 1
+            },
+            {
+              "x": "/directory/nc/concord",
+              "y": 1
+            },
+            {
+              "x": "/directory/nc/games/dragon-ball-super",
+              "y": 1
+            },
+            {
+              "x": "/directory/nc/games/union-arena",
+              "y": 1
+            },
+            {
+              "x": "/directory/nc/raleigh",
+              "y": 1
+            },
+            {
+              "x": "/directory/nc/roanoke-rapids",
+              "y": 1
+            },
+            {
+              "x": "/directory/nd/new-town",
+              "y": 1
+            },
+            {
+              "x": "/directory/nj/jersey-city",
+              "y": 1
+            },
+            {
+              "x": "/directory/ny/games/final-fantasy",
+              "y": 1
+            },
+            {
+              "x": "/directory/ny/oswego",
+              "y": 1
+            },
+            {
+              "x": "/directory/ny/rome",
+              "y": 1
+            },
+            {
+              "x": "/directory/ca/whittier",
+              "y": 1
+            },
+            {
+              "x": "/directory/ny/wellsville",
+              "y": 1
+            },
+            {
+              "x": "/directory/oh/games/one-piece",
+              "y": 1
+            },
+            {
+              "x": "/directory/me/livermore-falls",
+              "y": 1
+            },
+            {
+              "x": "/directory/pa/games/star-wars-unlimited",
+              "y": 1
+            },
+            {
+              "x": "/directory/md/upper-marlboro",
+              "y": 1
+            },
+            {
+              "x": "/directory/ga/atlanta",
+              "y": 1
+            },
+            {
+              "x": "/directory/ok/stillwater",
+              "y": 1
+            },
+            {
+              "x": "/directory/oh/troy",
+              "y": 1
+            },
+            {
+              "x": "/directory/pa/west-chester",
+              "y": 1
+            },
+            {
+              "x": "/directory/search",
+              "y": 1
+            },
+            {
+              "x": "/directory/tn/nashville",
+              "y": 1
+            },
+            {
+              "x": "/directory/md/mount-airy",
+              "y": 1
+            },
+            {
+              "x": "/directory/tx/games/union-arena",
+              "y": 1
+            },
+            {
+              "x": "/directory/tx/games/yu-gi-oh",
+              "y": 1
+            },
+            {
+              "x": "/directory/tx/granbury",
+              "y": 1
+            },
+            {
+              "x": "/directory/tx/grapevine",
+              "y": 1
+            },
+            {
+              "x": "/directory/tx/houston",
+              "y": 1
+            },
+            {
+              "x": "/directory/ut/salt-lake-city",
+              "y": 1
+            },
+            {
+              "x": "/directory/va/virginia-beach",
+              "y": 1
+            },
+            {
+              "x": "/directory/vt/games/magic-the-gathering",
+              "y": 1
+            },
+            {
+              "x": "/directory/wi",
+              "y": 1
+            },
+            {
+              "x": "/directory/wi/ashland",
+              "y": 1
+            },
+            {
+              "x": "/directory/wi/madison",
+              "y": 1
+            },
+            {
+              "x": "/directory/oh/north-canton",
+              "y": 1
+            },
+            {
+              "x": "/shop/3-trolls-games-westford-ma",
+              "y": 1
+            },
+            {
+              "x": "/shop/575-sports-cards-artesia-nm",
+              "y": 1
+            },
+            {
+              "x": "/shop/all-american-cards-comics-boardman-oh",
+              "y": 1
+            },
+            {
+              "x": "/shop/american-legion-post-41-carrollton-ky",
+              "y": 1
+            },
+            {
+              "x": "/shop/ancient-comics-burien-wa",
+              "y": 1
+            },
+            {
+              "x": "/shop/arena-games-llc-cleveland-ga",
+              "y": 1
+            },
+            {
+              "x": "/shop/baseball-cards-of-ri-north-kingstown-ri",
+              "y": 1
+            },
+            {
+              "x": "/shop/black-knight-anime-games-more-essex-junction-vt",
+              "y": 1
+            },
+            {
+              "x": "/directory/ma/northampton",
+              "y": 1
+            },
+            {
+              "x": "/shop/blast-from-the-past-richmond-in",
+              "y": 1
+            },
+            {
+              "x": "/shop/browns-corner-point-pleasant-wv",
+              "y": 1
+            },
+            {
+              "x": "/shop/c-j-coin-and-games-kernersville-nc",
+              "y": 1
+            },
+            {
+              "x": "/directory/fl/orlando",
+              "y": 1
+            },
+            {
+              "x": "/shop/cards-ultra-torrington-ct",
+              "y": 1
+            },
+            {
+              "x": "/shop/central-illinois-toys-mount-zion-il",
+              "y": 1
+            },
+            {
+              "x": "/directory/ca/vacaville",
+              "y": 1
+            }
+          ],
+          "country": [
+            {
+              "x": "US",
+              "y": 216
+            },
+            {
+              "x": "CA",
+              "y": 2
+            }
+          ],
+          "browser": [
+            {
+              "x": "chrome",
+              "y": 90
+            },
+            {
+              "x": "ios",
+              "y": 87
+            },
+            {
+              "x": "crios",
+              "y": 14
+            },
+            {
+              "x": "ios-webview",
+              "y": 10
+            },
+            {
+              "x": "firefox",
+              "y": 8
+            },
+            {
+              "x": "samsung",
+              "y": 5
+            },
+            {
+              "x": "opera",
+              "y": 4
+            }
+          ],
+          "event": [
+            {
+              "x": "shop_outbound",
+              "y": 45
+            },
+            {
+              "x": "shop_click",
+              "y": 21
+            },
+            {
+              "x": "affiliate_click",
+              "y": 8
+            },
+            {
+              "x": "search",
+              "y": 6
+            }
+          ]
+        },
+        "outboundClicks": 53
+      }
+    },
+    {
+      "window": "7d",
+      "startAt": "2026-12-25T14:34:14.933Z",
+      "endAt": "2027-01-01T14:34:14.933Z",
+      "stats": {
+        "pageviews": 4878,
+        "visitors": 2325,
+        "visits": 2494,
+        "bounces": 1555,
+        "totaltime": 152625,
+        "bounceRatePct": 62.3,
+        "avgVisitDurationSec": 61.2
+      },
+      "metrics": {
+        "referrer": [
+          {
+            "x": "google.com",
+            "y": 1468
+          },
+          {
+            "x": "duckduckgo.com",
+            "y": 68
+          },
+          {
+            "x": "bing.com",
+            "y": 29
+          },
+          {
+            "x": "search.yahoo.com",
+            "y": 24
+          },
+          {
+            "x": "search.brave.com",
+            "y": 15
+          },
+          {
+            "x": "gemini.google.com",
+            "y": 6
+          },
+          {
+            "x": "ecosia.org",
+            "y": 4
+          },
+          {
+            "x": "com.google.android.googlequicksearchbox",
+            "y": 3
+          },
+          {
+            "x": "directoryplays.com",
+            "y": 2
+          },
+          {
+            "x": "uk.search.yahoo.com",
+            "y": 1
+          },
+          {
+            "x": "ch.search.yahoo.com",
+            "y": 1
+          },
+          {
+            "x": "google.de",
+            "y": 1
+          },
+          {
+            "x": "symbaloo.com",
+            "y": 1
+          },
+          {
+            "x": "tiktok.com",
+            "y": 1
+          }
+        ],
+        "country": [
+          {
+            "x": "US",
+            "y": 2096
+          },
+          {
+            "x": "CN",
+            "y": 59
+          },
+          {
+            "x": "CA",
+            "y": 13
+          },
+          {
+            "x": "BR",
+            "y": 12
+          },
+          {
+            "x": "PL",
+            "y": 12
+          },
+          {
+            "x": "DE",
+            "y": 12
+          },
+          {
+            "x": "GB",
+            "y": 11
+          },
+          {
+            "x": "FR",
+            "y": 9
+          },
+          {
+            "x": "CO",
+            "y": 8
+          },
+          {
+            "x": "IN",
+            "y": 8
+          },
+          {
+            "x": "MX",
+            "y": 7
+          },
+          {
+            "x": "EC",
+            "y": 7
+          },
+          {
+            "x": "ID",
+            "y": 6
+          },
+          {
+            "x": "KZ",
+            "y": 5
+          },
+          {
+            "x": "TR",
+            "y": 5
+          },
+          {
+            "x": "IT",
+            "y": 5
+          },
+          {
+            "x": "PH",
+            "y": 4
+          },
+          {
+            "x": "SG",
+            "y": 4
+          },
+          {
+            "x": "PE",
+            "y": 4
+          },
+          {
+            "x": "VE",
+            "y": 3
+          },
+          {
+            "x": "NO",
+            "y": 3
+          },
+          {
+            "x": "UA",
+            "y": 3
+          },
+          {
+            "x": "JP",
+            "y": 2
+          },
+          {
+            "x": "NL",
+            "y": 2
+          },
+          {
+            "x": "PK",
+            "y": 2
+          },
+          {
+            "x": "ES",
+            "y": 2
+          },
+          {
+            "x": "IE",
+            "y": 2
+          },
+          {
+            "x": "BD",
+            "y": 2
+          },
+          {
+            "x": "ZM",
+            "y": 1
+          },
+          {
+            "x": "BE",
+            "y": 1
+          },
+          {
+            "x": "CH",
+            "y": 1
+          },
+          {
+            "x": "CZ",
+            "y": 1
+          },
+          {
+            "x": "DZ",
+            "y": 1
+          },
+          {
+            "x": "GR",
+            "y": 1
+          },
+          {
+            "x": "IL",
+            "y": 1
+          },
+          {
+            "x": "IQ",
+            "y": 1
+          },
+          {
+            "x": "NZ",
+            "y": 1
+          },
+          {
+            "x": "PS",
+            "y": 1
+          },
+          {
+            "x": "PT",
+            "y": 1
+          },
+          {
+            "x": "SV",
+            "y": 1
+          },
+          {
+            "x": "TH",
+            "y": 1
+          },
+          {
+            "x": "BA",
+            "y": 1
+          }
+        ],
+        "path": [
+          {
+            "x": "/",
+            "y": 102
+          },
+          {
+            "x": "/directory/games/pokemon",
+            "y": 67
+          },
+          {
+            "x": "/directory/search",
+            "y": 63
+          },
+          {
+            "x": "/directory/games/magic-the-gathering",
+            "y": 37
+          },
+          {
+            "x": "/directory",
+            "y": 28
+          },
+          {
+            "x": "/directory/games/sports",
+            "y": 22
+          },
+          {
+            "x": "/near-me",
+            "y": 19
+          },
+          {
+            "x": "/directory/il/chicago",
+            "y": 13
+          },
+          {
+            "x": "/directory/games/yu-gi-oh",
+            "y": 12
+          },
+          {
+            "x": "/shop/zeans-hobby-shop-fort-lauderdale-fl",
+            "y": 10
+          },
+          {
+            "x": "/about",
+            "y": 9
+          },
+          {
+            "x": "/directory/ca/los-angeles",
+            "y": 9
+          },
+          {
+            "x": "/directory/games/riftbound",
+            "y": 9
+          },
+          {
+            "x": "/directory/games/union-arena",
+            "y": 8
+          },
+          {
+            "x": "/shop/waxxed-sports-cards-cedar-park-tx",
+            "y": 8
+          },
+          {
+            "x": "/shop/black-magic-games-lewes-de",
+            "y": 8
+          },
+          {
+            "x": "/directory/games/dragon-ball-super",
+            "y": 8
+          },
+          {
+            "x": "/shop/catch-em-all-card-shop-fletcher-nc",
+            "y": 8
+          },
+          {
+            "x": "/directory/tx/san-antonio",
+            "y": 7
+          },
+          {
+            "x": "/advertise",
+            "y": 7
+          },
+          {
+            "x": "/directory/az/phoenix",
+            "y": 7
+          },
+          {
+            "x": "/directory/mo/st.-louis",
+            "y": 7
+          },
+          {
+            "x": "/directory/tx/games/pokemon",
+            "y": 6
+          },
+          {
+            "x": "/directory/sc/greenville",
+            "y": 6
+          },
+          {
+            "x": "/directory/or/newport",
+            "y": 6
+          },
+          {
+            "x": "/directory/tx/houston",
+            "y": 6
+          },
+          {
+            "x": "/shop/game-on-duluth-mn",
+            "y": 6
+          },
+          {
+            "x": "/directory/games/flesh-and-blood",
+            "y": 6
+          },
+          {
+            "x": "/directory/ca/games/pokemon",
+            "y": 6
+          },
+          {
+            "x": "/directory/oh/medina",
+            "y": 6
+          },
+          {
+            "x": "/directory/tx/el-paso",
+            "y": 5
+          },
+          {
+            "x": "/shop/twisted-cardboard-cabot-ar",
+            "y": 5
+          },
+          {
+            "x": "/shop/tony-hord-sports-cards-collector-redding-ca",
+            "y": 5
+          },
+          {
+            "x": "/shop/the-upper-deck-cards-comics-rogersville-al",
+            "y": 5
+          },
+          {
+            "x": "/shop/robbies-first-base-lutherville-md",
+            "y": 5
+          },
+          {
+            "x": "/shop/sneakouts-howell-township-nj",
+            "y": 5
+          },
+          {
+            "x": "/directory/ny/games/pokemon",
+            "y": 5
+          },
+          {
+            "x": "/shop/go-calendars-toys-games-torrance-ca",
+            "y": 5
+          },
+          {
+            "x": "/shop/bleecker-trading-uws-new-york-ny",
+            "y": 5
+          },
+          {
+            "x": "/directory/mi/traverse-city",
+            "y": 5
+          },
+          {
+            "x": "/directory/mi/petoskey",
+            "y": 5
+          },
+          {
+            "x": "/shop/az-sports-cards-phoenix-az",
+            "y": 5
+          },
+          {
+            "x": "/directory/fl/orlando",
+            "y": 5
+          },
+          {
+            "x": "/directory/va/blacksburg",
+            "y": 5
+          },
+          {
+            "x": "/directory/co/aspen",
+            "y": 5
+          },
+          {
+            "x": "/directory/va/virginia-beach",
+            "y": 5
+          },
+          {
+            "x": "/directory/vt/games/magic-the-gathering",
+            "y": 5
+          },
+          {
+            "x": "/directory/ga/waycross",
+            "y": 5
+          },
+          {
+            "x": "/shop/padfoot-games-nacogdoches-tx",
+            "y": 5
+          },
+          {
+            "x": "/directory/fl/port-st.-lucie",
+            "y": 5
+          },
+          {
+            "x": "/directory/il/games/sports",
+            "y": 4
+          },
+          {
+            "x": "/directory/il",
+            "y": 4
+          },
+          {
+            "x": "/directory/az/games/magic-the-gathering",
+            "y": 4
+          },
+          {
+            "x": "/shop/the-gaming-goat-eagan-mn",
+            "y": 4
+          },
+          {
+            "x": "/shop/the-gamers-outpost-natchitoches-la",
+            "y": 4
+          },
+          {
+            "x": "/shop/the-guild-house-bellflower-ca#main-content",
+            "y": 4
+          },
+          {
+            "x": "/directory/tx/games/union-arena",
+            "y": 4
+          },
+          {
+            "x": "/shop/swinging-vines-games-collectibles",
+            "y": 4
+          },
+          {
+            "x": "/directory/games/one-piece",
+            "y": 4
+          },
+          {
+            "x": "/directory/oh/mentor",
+            "y": 4
+          },
+          {
+            "x": "/shop/the-common-ground-warehouse-medina-oh",
+            "y": 4
+          },
+          {
+            "x": "/shop/paks-game-land-newark-nj",
+            "y": 4
+          },
+          {
+            "x": "/shop/media-exchange-elkhart-in",
+            "y": 4
+          },
+          {
+            "x": "/shop/screaming-oh-sports-auction-company-shawano-wi",
+            "y": 4
+          },
+          {
+            "x": "/shop/heroes-villains-tucson-az",
+            "y": 4
+          },
+          {
+            "x": "/contact",
+            "y": 4
+          },
+          {
+            "x": "/shop/legends-of-the-game-huntsville-al",
+            "y": 4
+          },
+          {
+            "x": "/shop/second-gen-hobby-dansville-ny",
+            "y": 4
+          },
+          {
+            "x": "/shop/game-express-little-ferry-nj",
+            "y": 4
+          },
+          {
+            "x": "/shop/fruits-madison-va",
+            "y": 4
+          },
+          {
+            "x": "/shop/evolution-of-gaming-inc-dover-de",
+            "y": 4
+          },
+          {
+            "x": "/directory/fl/west-palm-beach",
+            "y": 4
+          },
+          {
+            "x": "/shop/for-the-collectors-longview-tx",
+            "y": 4
+          },
+          {
+            "x": "/shop/shattered-plains-gaming-guymon-ok",
+            "y": 4
+          },
+          {
+            "x": "/directory/de/middletown",
+            "y": 4
+          },
+          {
+            "x": "/directory/al/albertville",
+            "y": 4
+          },
+          {
+            "x": "/directory/wi/shawano",
+            "y": 4
+          },
+          {
+            "x": "/directory/wi/games/sports",
+            "y": 4
+          },
+          {
+            "x": "/blog",
+            "y": 4
+          },
+          {
+            "x": "/directory/wi",
+            "y": 4
+          },
+          {
+            "x": "/shop/cricks-collection-llc-jeffersonville-in",
+            "y": 4
+          },
+          {
+            "x": "/shop/check-us-first-trading-card-store-damascus-md",
+            "y": 4
+          },
+          {
+            "x": "/directory/co/games/pokemon",
+            "y": 4
+          },
+          {
+            "x": "/directory/ma/games/magic-the-gathering",
+            "y": 4
+          },
+          {
+            "x": "/directory/ar/games/pokemon",
+            "y": 4
+          },
+          {
+            "x": "/directory/fl/games/magic-the-gathering",
+            "y": 4
+          },
+          {
+            "x": "/directory/games/lorcana",
+            "y": 4
+          },
+          {
+            "x": "/directory/ga",
+            "y": 4
+          },
+          {
+            "x": "/directory/nc/games/pokemon",
+            "y": 4
+          },
+          {
+            "x": "/shop/grateful-headz-caruthersville-caruthersville-mo#main-content",
+            "y": 4
+          },
+          {
+            "x": "/directory/md",
+            "y": 4
+          },
+          {
+            "x": "/shop/oath-forged-games-loveland-co",
+            "y": 4
+          },
+          {
+            "x": "/shop/chicagoland-games-dice-dojo-chicago-il",
+            "y": 4
+          },
+          {
+            "x": "/directory/il/games/dragon-ball-super",
+            "y": 3
+          },
+          {
+            "x": "/directory/il/champaign",
+            "y": 3
+          },
+          {
+            "x": "/directory/az/games/union-arena",
+            "y": 3
+          },
+          {
+            "x": "/directory/tn/clarksville",
+            "y": 3
+          },
+          {
+            "x": "/directory/al/games/pokemon",
+            "y": 3
+          },
+          {
+            "x": "/directory/tn/nashville",
+            "y": 3
+          },
+          {
+            "x": "/directory/az/games/pokemon",
+            "y": 3
+          }
+        ],
+        "browser": [
+          {
+            "x": "chrome",
+            "y": 1077
+          },
+          {
+            "x": "ios",
+            "y": 868
+          },
+          {
+            "x": "ios-webview",
+            "y": 98
+          },
+          {
+            "x": "crios",
+            "y": 92
+          },
+          {
+            "x": "firefox",
+            "y": 49
+          },
+          {
+            "x": "safari",
+            "y": 48
+          },
+          {
+            "x": "samsung",
+            "y": 35
+          },
+          {
+            "x": "edge-chromium",
+            "y": 33
+          },
+          {
+            "x": "opera",
+            "y": 14
+          },
+          {
+            "x": "fxios",
+            "y": 6
+          },
+          {
+            "x": "silk",
+            "y": 3
+          },
+          {
+            "x": "edge-ios",
+            "y": 2
+          }
+        ],
+        "device": [
+          {
+            "x": "mobile",
+            "y": 1555
+          },
+          {
+            "x": "laptop",
+            "y": 667
+          },
+          {
+            "x": "desktop",
+            "y": 81
+          },
+          {
+            "x": "tablet",
+            "y": 22
+          }
+        ],
+        "event": [
+          {
+            "x": "shop_outbound",
+            "y": 582
+          },
+          {
+            "x": "shop_click",
+            "y": 578
+          },
+          {
+            "x": "search",
+            "y": 110
+          },
+          {
+            "x": "home_nearby_result",
+            "y": 92
+          },
+          {
+            "x": "affiliate_click",
+            "y": 75
+          },
+          {
+            "x": "near_me_ip_result",
+            "y": 31
+          },
+          {
+            "x": "near_me_locate_click",
+            "y": 5
+          },
+          {
+            "x": "advertise_cta_click",
+            "y": 4
+          },
+          {
+            "x": "home_nearby_click",
+            "y": 4
+          }
+        ]
+      },
+      "outboundClicks": 661,
+      "googleOrganic": {
+        "filterUsed": "eq.google.com",
+        "stats": {
+          "pageviews": 1683,
+          "visitors": 1468,
+          "visits": 1556,
+          "bounces": 1058,
+          "totaltime": 57943,
+          "bounceRatePct": 68,
+          "avgVisitDurationSec": 37.2
+        },
+        "metrics": {
+          "path": [
+            {
+              "x": "/shop/zeans-hobby-shop-fort-lauderdale-fl",
+              "y": 9
+            },
+            {
+              "x": "/shop/catch-em-all-card-shop-fletcher-nc",
+              "y": 8
+            },
+            {
+              "x": "/directory/il/chicago",
+              "y": 7
+            },
+            {
+              "x": "/shop/black-magic-games-lewes-de",
+              "y": 6
+            },
+            {
+              "x": "/shop/game-on-duluth-mn",
+              "y": 6
+            },
+            {
+              "x": "/shop/robbies-first-base-lutherville-md",
+              "y": 5
+            },
+            {
+              "x": "/shop/waxxed-sports-cards-cedar-park-tx",
+              "y": 5
+            },
+            {
+              "x": "/shop/twisted-cardboard-cabot-ar",
+              "y": 5
+            },
+            {
+              "x": "/directory/tx/houston",
+              "y": 5
+            },
+            {
+              "x": "/shop/tony-hord-sports-cards-collector-redding-ca",
+              "y": 5
+            },
+            {
+              "x": "/directory/vt/games/magic-the-gathering",
+              "y": 5
+            },
+            {
+              "x": "/shop/padfoot-games-nacogdoches-tx",
+              "y": 5
+            },
+            {
+              "x": "/directory/mo/st.-louis",
+              "y": 5
+            },
+            {
+              "x": "/directory/mi/petoskey",
+              "y": 4
+            },
+            {
+              "x": "/shop/swinging-vines-games-collectibles",
+              "y": 4
+            },
+            {
+              "x": "/directory/fl/orlando",
+              "y": 4
+            },
+            {
+              "x": "/shop/sneakouts-howell-township-nj",
+              "y": 4
+            },
+            {
+              "x": "/shop/the-gaming-goat-eagan-mn",
+              "y": 4
+            },
+            {
+              "x": "/directory/sc/greenville",
+              "y": 4
+            },
+            {
+              "x": "/shop/shattered-plains-gaming-guymon-ok",
+              "y": 4
+            },
+            {
+              "x": "/directory/mi/traverse-city",
+              "y": 4
+            },
+            {
+              "x": "/directory/or/newport",
+              "y": 4
+            },
+            {
+              "x": "/directory/va/blacksburg",
+              "y": 4
+            },
+            {
+              "x": "/shop/screaming-oh-sports-auction-company-shawano-wi",
+              "y": 4
+            },
+            {
+              "x": "/directory/ca/los-angeles",
+              "y": 4
+            },
+            {
+              "x": "/shop/second-gen-hobby-dansville-ny",
+              "y": 4
+            },
+            {
+              "x": "/directory/search",
+              "y": 4
+            },
+            {
+              "x": "/directory/de/middletown",
+              "y": 4
+            },
+            {
+              "x": "/directory/va/virginia-beach",
+              "y": 4
+            },
+            {
+              "x": "/directory/tx/games/union-arena",
+              "y": 4
+            },
+            {
+              "x": "/directory/wi/shawano",
+              "y": 4
+            },
+            {
+              "x": "/",
+              "y": 4
+            },
+            {
+              "x": "/shop/check-us-first-trading-card-store-damascus-md",
+              "y": 4
+            },
+            {
+              "x": "/directory/az/phoenix",
+              "y": 4
+            },
+            {
+              "x": "/shop/the-upper-deck-cards-comics-rogersville-al",
+              "y": 4
+            },
+            {
+              "x": "/directory/co/colorado-springs",
+              "y": 3
+            },
+            {
+              "x": "/shop/go-calendars-toys-games-torrance-ca",
+              "y": 3
+            },
+            {
+              "x": "/directory/tx/san-antonio",
+              "y": 3
+            },
+            {
+              "x": "/directory/ut/salt-lake-city",
+              "y": 3
+            },
+            {
+              "x": "/shop/kawaii-kollections-mesquite-tx",
+              "y": 3
+            },
+            {
+              "x": "/shop/collectors-world-atlantic-city-nj",
+              "y": 3
+            },
+            {
+              "x": "/directory/ar/russellville",
+              "y": 3
+            },
+            {
+              "x": "/directory/tn/nashville",
+              "y": 3
+            },
+            {
+              "x": "/directory/pa/king-of-prussia",
+              "y": 3
+            },
+            {
+              "x": "/shop/chicagoland-games-dice-dojo-chicago-il",
+              "y": 3
+            },
+            {
+              "x": "/directory/oh/medina",
+              "y": 3
+            },
+            {
+              "x": "/directory/fl/port-st.-lucie",
+              "y": 3
+            },
+            {
+              "x": "/shop/the-local-game-shop-somerset-ky",
+              "y": 3
+            },
+            {
+              "x": "/directory/nc/raleigh",
+              "y": 3
+            },
+            {
+              "x": "/shop/unsettled-geeks-westfarms-west-hartford-ct",
+              "y": 3
+            },
+            {
+              "x": "/directory/mi/sault-ste.-marie",
+              "y": 3
+            },
+            {
+              "x": "/shop/the-collectors-store-fairfield-ia",
+              "y": 3
+            },
+            {
+              "x": "/shop/pre-game-apparel-andalusia-al",
+              "y": 3
+            },
+            {
+              "x": "/shop/paks-game-land-newark-nj",
+              "y": 3
+            },
+            {
+              "x": "/directory/al/albertville",
+              "y": 3
+            },
+            {
+              "x": "/shop/laf-newport-ri",
+              "y": 3
+            },
+            {
+              "x": "/shop/game-plus-broomfield-co",
+              "y": 3
+            },
+            {
+              "x": "/shop/media-exchange-elkhart-in",
+              "y": 3
+            },
+            {
+              "x": "/shop/for-the-collectors-longview-tx",
+              "y": 3
+            },
+            {
+              "x": "/shop/crescent-comics-games-coldwater-mi",
+              "y": 3
+            },
+            {
+              "x": "/shop/fruits-madison-va",
+              "y": 3
+            },
+            {
+              "x": "/shop/game-express-little-ferry-nj",
+              "y": 3
+            },
+            {
+              "x": "/shop/neamo-sports-cards-and-collectibles-paragould-ar",
+              "y": 3
+            },
+            {
+              "x": "/shop/buddys-sports-corner-paramus-nj",
+              "y": 3
+            },
+            {
+              "x": "/directory/games/dragon-ball-super",
+              "y": 3
+            },
+            {
+              "x": "/directory/hi/games/lorcana",
+              "y": 3
+            },
+            {
+              "x": "/directory/az/games/union-arena",
+              "y": 3
+            },
+            {
+              "x": "/directory/va/games/magic-the-gathering",
+              "y": 3
+            },
+            {
+              "x": "/directory/co/pagosa-springs",
+              "y": 3
+            },
+            {
+              "x": "/directory/ga/waycross",
+              "y": 3
+            },
+            {
+              "x": "/directory/tx/snyder",
+              "y": 2
+            },
+            {
+              "x": "/directory/tx/waco",
+              "y": 2
+            },
+            {
+              "x": "/directory/tx/mckinney",
+              "y": 2
+            },
+            {
+              "x": "/directory/co/aspen",
+              "y": 2
+            },
+            {
+              "x": "/directory/ut/games/union-arena",
+              "y": 2
+            },
+            {
+              "x": "/directory/ca/victorville",
+              "y": 2
+            },
+            {
+              "x": "/directory/tx/greenville",
+              "y": 2
+            },
+            {
+              "x": "/directory/tx/fort-worth",
+              "y": 2
+            },
+            {
+              "x": "/directory/tx/el-paso",
+              "y": 2
+            },
+            {
+              "x": "/directory/tx/games/one-piece",
+              "y": 2
+            },
+            {
+              "x": "/directory/ca/south-lake-tahoe",
+              "y": 2
+            },
+            {
+              "x": "/directory/sc/summerville",
+              "y": 2
+            },
+            {
+              "x": "/directory/sc/columbia",
+              "y": 2
+            },
+            {
+              "x": "/directory/pa/erie",
+              "y": 2
+            },
+            {
+              "x": "/directory/pa/west-chester",
+              "y": 2
+            },
+            {
+              "x": "/directory/oh/mentor",
+              "y": 2
+            },
+            {
+              "x": "/directory/oh/cincinnati",
+              "y": 2
+            },
+            {
+              "x": "/directory/ca/palmdale",
+              "y": 2
+            },
+            {
+              "x": "/directory/oh/columbus",
+              "y": 2
+            },
+            {
+              "x": "/directory/ri/games/pokemon",
+              "y": 2
+            },
+            {
+              "x": "/directory/tn/pigeon-forge",
+              "y": 2
+            },
+            {
+              "x": "/directory/fl/riverview",
+              "y": 2
+            },
+            {
+              "x": "/directory/nv/las-vegas",
+              "y": 2
+            },
+            {
+              "x": "/directory/nm/alamogordo",
+              "y": 2
+            },
+            {
+              "x": "/directory/nv/carson-city",
+              "y": 2
+            },
+            {
+              "x": "/directory/ny/saratoga-springs",
+              "y": 2
+            },
+            {
+              "x": "/directory/oh/games/union-arena",
+              "y": 2
+            },
+            {
+              "x": "/directory/ms/ocean-springs",
+              "y": 2
+            },
+            {
+              "x": "/directory/or/ontario",
+              "y": 2
+            },
+            {
+              "x": "/directory/mt/great-falls",
+              "y": 2
+            }
+          ],
+          "country": [
+            {
+              "x": "US",
+              "y": 1445
+            },
+            {
+              "x": "CA",
+              "y": 4
+            },
+            {
+              "x": "NO",
+              "y": 3
+            },
+            {
+              "x": "GB",
+              "y": 3
+            },
+            {
+              "x": "NL",
+              "y": 2
+            },
+            {
+              "x": "IN",
+              "y": 2
+            },
+            {
+              "x": "JP",
+              "y": 1
+            },
+            {
+              "x": "IQ",
+              "y": 1
+            },
+            {
+              "x": "GR",
+              "y": 1
+            },
+            {
+              "x": "NZ",
+              "y": 1
+            },
+            {
+              "x": "PK",
+              "y": 1
+            },
+            {
+              "x": "CZ",
+              "y": 1
+            }
+          ],
+          "browser": [
+            {
+              "x": "chrome",
+              "y": 605
+            },
+            {
+              "x": "ios",
+              "y": 565
+            },
+            {
+              "x": "ios-webview",
+              "y": 89
+            },
+            {
+              "x": "crios",
+              "y": 83
+            },
+            {
+              "x": "firefox",
+              "y": 41
+            },
+            {
+              "x": "safari",
+              "y": 32
+            },
+            {
+              "x": "samsung",
+              "y": 26
+            },
+            {
+              "x": "opera",
+              "y": 13
+            },
+            {
+              "x": "edge-chromium",
+              "y": 10
+            },
+            {
+              "x": "fxios",
+              "y": 3
+            },
+            {
+              "x": "edge-ios",
+              "y": 1
+            }
+          ],
+          "event": [
+            {
+              "x": "shop_outbound",
+              "y": 263
+            },
+            {
+              "x": "shop_click",
+              "y": 210
+            },
+            {
+              "x": "search",
+              "y": 33
+            },
+            {
+              "x": "affiliate_click",
+              "y": 28
+            },
+            {
+              "x": "home_nearby_result",
+              "y": 9
+            },
+            {
+              "x": "advertise_cta_click",
+              "y": 1
+            },
+            {
+              "x": "home_nearby_click",
+              "y": 1
+            }
+          ]
+        },
+        "outboundClicks": 292
+      }
+    },
+    {
+      "window": "30d",
+      "startAt": "2026-12-02T14:34:14.933Z",
+      "endAt": "2027-01-01T14:34:14.933Z",
+      "stats": {
+        "pageviews": 18120,
+        "visitors": 9186,
+        "visits": 10069,
+        "bounces": 6306,
+        "totaltime": 541991,
+        "bounceRatePct": 62.6,
+        "avgVisitDurationSec": 53.8
+      },
+      "metrics": {
+        "referrer": [
+          {
+            "x": "google.com",
+            "y": 6044
+          },
+          {
+            "x": "duckduckgo.com",
+            "y": 300
+          },
+          {
+            "x": "bing.com",
+            "y": 130
+          },
+          {
+            "x": "search.yahoo.com",
+            "y": 107
+          },
+          {
+            "x": "search.brave.com",
+            "y": 53
+          },
+          {
+            "x": "ecosia.org",
+            "y": 17
+          },
+          {
+            "x": "gemini.google.com",
+            "y": 15
+          },
+          {
+            "x": "com.google.android.googlequicksearchbox",
+            "y": 11
+          },
+          {
+            "x": "directoryplays.com",
+            "y": 4
+          },
+          {
+            "x": "kagi.com",
+            "y": 3
+          },
+          {
+            "x": "noai.duckduckgo.com",
+            "y": 3
+          },
+          {
+            "x": "tiktok.com",
+            "y": 3
+          },
+          {
+            "x": "search.chinallin.com",
+            "y": 2
+          },
+          {
+            "x": "launcher.cloudflarebrowser.com",
+            "y": 1
+          },
+          {
+            "x": "uk.search.yahoo.com",
+            "y": 1
+          },
+          {
+            "x": "pusatinfocpns.com",
+            "y": 1
+          },
+          {
+            "x": "pushpin.corp.google.com",
+            "y": 1
+          },
+          {
+            "x": "r.search.yahoo.com",
+            "y": 1
+          },
+          {
+            "x": "chatgpt.com",
+            "y": 1
+          },
+          {
+            "x": "ch.search.yahoo.com",
+            "y": 1
+          },
+          {
+            "x": "symbaloo.com",
+            "y": 1
+          },
+          {
+            "x": "us.search.yahoo.com",
+            "y": 1
+          },
+          {
+            "x": "google.de",
+            "y": 1
+          },
+          {
+            "x": "github.com",
+            "y": 1
+          },
+          {
+            "x": "iphone15userguide.com",
+            "y": 1
+          }
+        ],
+        "country": [
+          {
+            "x": "US",
+            "y": 8283
+          },
+          {
+            "x": "CN",
+            "y": 182
+          },
+          {
+            "x": "SG",
+            "y": 71
+          },
+          {
+            "x": "BR",
+            "y": 71
+          },
+          {
+            "x": "IN",
+            "y": 44
+          },
+          {
+            "x": "GB",
+            "y": 44
+          },
+          {
+            "x": "CA",
+            "y": 43
+          },
+          {
+            "x": "DE",
+            "y": 28
+          },
+          {
+            "x": "MX",
+            "y": 26
+          },
+          {
+            "x": "ID",
+            "y": 24
+          },
+          {
+            "x": "TR",
+            "y": 22
+          },
+          {
+            "x": "FR",
+            "y": 22
+          },
+          {
+            "x": "IE",
+            "y": 21
+          },
+          {
+            "x": "PH",
+            "y": 21
+          },
+          {
+            "x": "UA",
+            "y": 21
+          },
+          {
+            "x": "CO",
+            "y": 15
+          },
+          {
+            "x": "JP",
+            "y": 14
+          },
+          {
+            "x": "KZ",
+            "y": 14
+          },
+          {
+            "x": "PL",
+            "y": 13
+          },
+          {
+            "x": "IT",
+            "y": 12
+          },
+          {
+            "x": "EC",
+            "y": 10
+          },
+          {
+            "x": "VE",
+            "y": 10
+          },
+          {
+            "x": "KR",
+            "y": 8
+          },
+          {
+            "x": "NO",
+            "y": 8
+          },
+          {
+            "x": "SC",
+            "y": 8
+          },
+          {
+            "x": "PK",
+            "y": 7
+          },
+          {
+            "x": "NL",
+            "y": 7
+          },
+          {
+            "x": "VN",
+            "y": 6
+          },
+          {
+            "x": "PE",
+            "y": 6
+          },
+          {
+            "x": "HK",
+            "y": 6
+          },
+          {
+            "x": "BD",
+            "y": 6
+          },
+          {
+            "x": "NZ",
+            "y": 4
+          },
+          {
+            "x": "BE",
+            "y": 4
+          },
+          {
+            "x": "HR",
+            "y": 4
+          },
+          {
+            "x": "AR",
+            "y": 4
+          },
+          {
+            "x": "ES",
+            "y": 4
+          },
+          {
+            "x": "TH",
+            "y": 3
+          },
+          {
+            "x": "GR",
+            "y": 3
+          },
+          {
+            "x": "IL",
+            "y": 3
+          },
+          {
+            "x": "AE",
+            "y": 3
+          },
+          {
+            "x": "CH",
+            "y": 3
+          },
+          {
+            "x": "CL",
+            "y": 3
+          },
+          {
+            "x": "CZ",
+            "y": 2
+          },
+          {
+            "x": "NP",
+            "y": 2
+          },
+          {
+            "x": "RO",
+            "y": 2
+          },
+          {
+            "x": "BY",
+            "y": 2
+          },
+          {
+            "x": "MY",
+            "y": 2
+          },
+          {
+            "x": "LV",
+            "y": 2
+          },
+          {
+            "x": "BA",
+            "y": 2
+          },
+          {
+            "x": "RU",
+            "y": 2
+          },
+          {
+            "x": "PT",
+            "y": 2
+          },
+          {
+            "x": "ZM",
+            "y": 1
+          },
+          {
+            "x": "AL",
+            "y": 1
+          },
+          {
+            "x": "AU",
+            "y": 1
+          },
+          {
+            "x": "BF",
+            "y": 1
+          },
+          {
+            "x": "BH",
+            "y": 1
+          },
+          {
+            "x": "BO",
+            "y": 1
+          },
+          {
+            "x": "CR",
+            "y": 1
+          },
+          {
+            "x": "CY",
+            "y": 1
+          },
+          {
+            "x": "DK",
+            "y": 1
+          },
+          {
+            "x": "DZ",
+            "y": 1
+          },
+          {
+            "x": "EG",
+            "y": 1
+          },
+          {
+            "x": "FI",
+            "y": 1
+          },
+          {
+            "x": "HU",
+            "y": 1
+          },
+          {
+            "x": "IQ",
+            "y": 1
+          },
+          {
+            "x": "JM",
+            "y": 1
+          },
+          {
+            "x": "KE",
+            "y": 1
+          },
+          {
+            "x": "KG",
+            "y": 1
+          },
+          {
+            "x": "LT",
+            "y": 1
+          },
+          {
+            "x": "MA",
+            "y": 1
+          },
+          {
+            "x": "MD",
+            "y": 1
+          },
+          {
+            "x": "MG",
+            "y": 1
+          },
+          {
+            "x": "NG",
+            "y": 1
+          },
+          {
+            "x": "NI",
+            "y": 1
+          },
+          {
+            "x": "PA",
+            "y": 1
+          },
+          {
+            "x": "PS",
+            "y": 1
+          },
+          {
+            "x": "RS",
+            "y": 1
+          },
+          {
+            "x": "SA",
+            "y": 1
+          },
+          {
+            "x": "SE",
+            "y": 1
+          },
+          {
+            "x": "SV",
+            "y": 1
+          },
+          {
+            "x": "TN",
+            "y": 1
+          },
+          {
+            "x": "TW",
+            "y": 1
+          },
+          {
+            "x": "UY",
+            "y": 1
+          },
+          {
+            "x": "AD",
+            "y": 1
+          }
+        ],
+        "path": [
+          {
+            "x": "/",
+            "y": 375
+          },
+          {
+            "x": "/directory/games/pokemon",
+            "y": 262
+          },
+          {
+            "x": "/directory/search",
+            "y": 243
+          },
+          {
+            "x": "/directory/games/magic-the-gathering",
+            "y": 141
+          },
+          {
+            "x": "/directory",
+            "y": 111
+          },
+          {
+            "x": "/directory/games/sports",
+            "y": 78
+          },
+          {
+            "x": "/near-me",
+            "y": 77
+          },
+          {
+            "x": "/directory/games/yu-gi-oh",
+            "y": 47
+          },
+          {
+            "x": "/directory/games/riftbound",
+            "y": 40
+          },
+          {
+            "x": "/about",
+            "y": 38
+          },
+          {
+            "x": "/directory/il/chicago",
+            "y": 33
+          },
+          {
+            "x": "/shop/the-guild-fairfax-va",
+            "y": 30
+          },
+          {
+            "x": "/directory/games/union-arena",
+            "y": 29
+          },
+          {
+            "x": "/shop/zeans-hobby-shop-fort-lauderdale-fl",
+            "y": 29
+          },
+          {
+            "x": "/advertise",
+            "y": 28
+          },
+          {
+            "x": "/contact",
+            "y": 27
+          },
+          {
+            "x": "/shop/the-card-forge-nny",
+            "y": 25
+          },
+          {
+            "x": "/directory/az/phoenix",
+            "y": 23
+          },
+          {
+            "x": "/directory/ca/los-angeles",
+            "y": 23
+          },
+          {
+            "x": "/directory/va/fairfax",
+            "y": 22
+          },
+          {
+            "x": "/directory/ca/games/pokemon",
+            "y": 22
+          },
+          {
+            "x": "/directory/il",
+            "y": 21
+          },
+          {
+            "x": "/blog",
+            "y": 21
+          },
+          {
+            "x": "/directory/games/dragon-ball-super",
+            "y": 20
+          },
+          {
+            "x": "/shop/black-magic-games-lewes-de",
+            "y": 20
+          },
+          {
+            "x": "/directory/games/flesh-and-blood",
+            "y": 20
+          },
+          {
+            "x": "/shop/its-good-to-be-king-inc-elmhurst-il",
+            "y": 19
+          },
+          {
+            "x": "/directory/tx/san-antonio",
+            "y": 19
+          },
+          {
+            "x": "/shop/game-on-duluth-mn",
+            "y": 18
+          },
+          {
+            "x": "/directory/mo/st.-louis",
+            "y": 17
+          },
+          {
+            "x": "/directory/mi/games/pokemon",
+            "y": 17
+          },
+          {
+            "x": "/directory/tx/games/pokemon",
+            "y": 16
+          },
+          {
+            "x": "/directory/ca/games/magic-the-gathering",
+            "y": 16
+          },
+          {
+            "x": "/directory/mi/sault-ste.-marie",
+            "y": 15
+          },
+          {
+            "x": "/directory/ar/russellville",
+            "y": 15
+          },
+          {
+            "x": "/shop/go-calendars-games-warwick-ri",
+            "y": 15
+          },
+          {
+            "x": "/shop/the-upper-deck-cards-comics-rogersville-al",
+            "y": 15
+          },
+          {
+            "x": "/directory/va/games/sports",
+            "y": 14
+          },
+          {
+            "x": "/directory/mi/petoskey",
+            "y": 14
+          },
+          {
+            "x": "/shop/the-pokeshop-buy-sell-trade-wauwatosa-wi",
+            "y": 14
+          },
+          {
+            "x": "/directory/ar/games/pokemon",
+            "y": 14
+          },
+          {
+            "x": "/shop/go-calendars-toys-games-torrance-ca",
+            "y": 14
+          },
+          {
+            "x": "/shop/waxxed-sports-cards-cedar-park-tx",
+            "y": 14
+          },
+          {
+            "x": "/directory/nc/games/pokemon",
+            "y": 14
+          },
+          {
+            "x": "/shop/game-changer-georgetown-tx",
+            "y": 13
+          },
+          {
+            "x": "/directory/ct",
+            "y": 13
+          },
+          {
+            "x": "/directory/tx/fort-worth",
+            "y": 13
+          },
+          {
+            "x": "/shop/the-gamers-outpost-natchitoches-la",
+            "y": 13
+          },
+          {
+            "x": "/directory/sc/games/pokemon",
+            "y": 13
+          },
+          {
+            "x": "/directory/co/aurora",
+            "y": 13
+          },
+          {
+            "x": "/directory/co/games/pokemon",
+            "y": 13
+          },
+          {
+            "x": "/directory/oh",
+            "y": 13
+          },
+          {
+            "x": "/directory/ca/games/sports",
+            "y": 12
+          },
+          {
+            "x": "/directory/in/indianapolis",
+            "y": 12
+          },
+          {
+            "x": "/directory/il/games/pokemon",
+            "y": 12
+          },
+          {
+            "x": "/directory/tx/games/union-arena",
+            "y": 12
+          },
+          {
+            "x": "/shop/the-pad-appleton-wi",
+            "y": 12
+          },
+          {
+            "x": "/shop/check-us-first-trading-card-store-damascus-md",
+            "y": 12
+          },
+          {
+            "x": "/directory/mi",
+            "y": 12
+          },
+          {
+            "x": "/shop/oblivion-games-npr-new-port-richey-fl",
+            "y": 12
+          },
+          {
+            "x": "/directory/ma/games/magic-the-gathering",
+            "y": 12
+          },
+          {
+            "x": "/directory/wi/madison",
+            "y": 12
+          },
+          {
+            "x": "/directory/games/lorcana",
+            "y": 12
+          },
+          {
+            "x": "/shop/game-core-laurel-de",
+            "y": 12
+          },
+          {
+            "x": "/shop/foam-city-winchester-va",
+            "y": 12
+          },
+          {
+            "x": "/shop/blast-from-the-past-richmond-in",
+            "y": 12
+          },
+          {
+            "x": "/shop/appalachian-gaming-lenoir-nc",
+            "y": 12
+          },
+          {
+            "x": "/directory/tx/houston",
+            "y": 11
+          },
+          {
+            "x": "/directory/va/virginia-beach",
+            "y": 11
+          },
+          {
+            "x": "/shop/catch-em-all-card-shop-fletcher-nc",
+            "y": 11
+          },
+          {
+            "x": "/directory/tx/dallas",
+            "y": 11
+          },
+          {
+            "x": "/shop/buddys-sports-corner-paramus-nj",
+            "y": 11
+          },
+          {
+            "x": "/directory/ny/rochester",
+            "y": 11
+          },
+          {
+            "x": "/directory/sc/greenville",
+            "y": 11
+          },
+          {
+            "x": "/shop/run-good-trading-cards-and-collectibles-san-antonio-tx",
+            "y": 11
+          },
+          {
+            "x": "/directory/ny/syracuse",
+            "y": 11
+          },
+          {
+            "x": "/directory/ny/games/pokemon",
+            "y": 11
+          },
+          {
+            "x": "/shop/sneakouts-howell-township-nj",
+            "y": 11
+          },
+          {
+            "x": "/directory/pa/king-of-prussia",
+            "y": 11
+          },
+          {
+            "x": "/shop/ts-collectables-richmond-tx",
+            "y": 11
+          },
+          {
+            "x": "/directory/ca",
+            "y": 11
+          },
+          {
+            "x": "/shop/twisted-cardboard-cabot-ar",
+            "y": 11
+          },
+          {
+            "x": "/shop/grand-traverse-games-gt-games-traverse-city-mi",
+            "y": 11
+          },
+          {
+            "x": "/shop/warhammer-rapid-city-sd",
+            "y": 11
+          },
+          {
+            "x": "/directory/wi/games/sports",
+            "y": 11
+          },
+          {
+            "x": "/directory/mi/traverse-city",
+            "y": 10
+          },
+          {
+            "x": "/directory/va/blacksburg",
+            "y": 10
+          },
+          {
+            "x": "/shop/empire-cards-des-moines-ia",
+            "y": 10
+          },
+          {
+            "x": "/directory/oh/columbus",
+            "y": 10
+          },
+          {
+            "x": "/shop/excalibur-cards-games-lyons-co",
+            "y": 10
+          },
+          {
+            "x": "/directory/wa",
+            "y": 10
+          },
+          {
+            "x": "/directory/oh/akron",
+            "y": 10
+          },
+          {
+            "x": "/shop/fabled-tavern-san-antonio-tx",
+            "y": 10
+          },
+          {
+            "x": "/directory/mi/ann-arbor",
+            "y": 10
+          },
+          {
+            "x": "/directory/ny/new-york",
+            "y": 10
+          },
+          {
+            "x": "/directory/fl/orlando",
+            "y": 10
+          },
+          {
+            "x": "/shop/piece-of-the-game-white-plains-ny",
+            "y": 10
+          },
+          {
+            "x": "/directory/tn/nashville",
+            "y": 10
+          },
+          {
+            "x": "/shop/lucky-point-gaming-van-wert-oh",
+            "y": 10
+          },
+          {
+            "x": "/directory/fl/games/union-arena",
+            "y": 10
+          }
+        ],
+        "browser": [
+          {
+            "x": "chrome",
+            "y": 4293
+          },
+          {
+            "x": "ios",
+            "y": 3161
+          },
+          {
+            "x": "crios",
+            "y": 424
+          },
+          {
+            "x": "ios-webview",
+            "y": 400
+          },
+          {
+            "x": "firefox",
+            "y": 244
+          },
+          {
+            "x": "safari",
+            "y": 234
+          },
+          {
+            "x": "edge-chromium",
+            "y": 191
+          },
+          {
+            "x": "samsung",
+            "y": 106
+          },
+          {
+            "x": "opera",
+            "y": 60
+          },
+          {
+            "x": "fxios",
+            "y": 36
+          },
+          {
+            "x": "silk",
+            "y": 10
+          },
+          {
+            "x": "chromium-webview",
+            "y": 7
+          },
+          {
+            "x": "edge-ios",
+            "y": 3
+          }
+        ],
+        "device": [
+          {
+            "x": "mobile",
+            "y": 6101
+          },
+          {
+            "x": "laptop",
+            "y": 2648
+          },
+          {
+            "x": "desktop",
+            "y": 314
+          },
+          {
+            "x": "tablet",
+            "y": 104
+          },
+          {
+            "x": "console",
+            "y": 1
+          },
+          {
+            "x": "smarttv",
+            "y": 1
+          }
+        ],
+        "event": [
+          {
+            "x": "shop_click",
+            "y": 2567
+          },
+          {
+            "x": "shop_outbound",
+            "y": 2245
+          },
+          {
+            "x": "search",
+            "y": 374
+          },
+          {
+            "x": "home_nearby_result",
+            "y": 315
+          },
+          {
+            "x": "affiliate_click",
+            "y": 274
+          },
+          {
+            "x": "near_me_ip_result",
+            "y": 112
+          },
+          {
+            "x": "near_me_locate_click",
+            "y": 24
+          },
+          {
+            "x": "advertise_cta_click",
+            "y": 14
+          },
+          {
+            "x": "home_nearby_click",
+            "y": 13
+          },
+          {
+            "x": "near_me_locate_failed",
+            "y": 1
+          },
+          {
+            "x": "shop_share",
+            "y": 1
+          }
+        ]
+      },
+      "outboundClicks": 2533,
+      "googleOrganic": {
+        "filterUsed": "eq.google.com",
+        "stats": {
+          "pageviews": 6931,
+          "visitors": 6044,
+          "visits": 6409,
+          "bounces": 4544,
+          "totaltime": 211003,
+          "bounceRatePct": 70.9,
+          "avgVisitDurationSec": 32.9
+        },
+        "metrics": {
+          "path": [
+            {
+              "x": "/shop/zeans-hobby-shop-fort-lauderdale-fl",
+              "y": 24
+            },
+            {
+              "x": "/shop/the-guild-fairfax-va",
+              "y": 20
+            },
+            {
+              "x": "/shop/game-on-duluth-mn",
+              "y": 18
+            },
+            {
+              "x": "/shop/black-magic-games-lewes-de",
+              "y": 17
+            },
+            {
+              "x": "/directory/il/chicago",
+              "y": 17
+            },
+            {
+              "x": "/shop/its-good-to-be-king-inc-elmhurst-il",
+              "y": 15
+            },
+            {
+              "x": "/directory/az/phoenix",
+              "y": 15
+            },
+            {
+              "x": "/shop/go-calendars-games-warwick-ri",
+              "y": 14
+            },
+            {
+              "x": "/shop/the-card-forge-nny",
+              "y": 14
+            },
+            {
+              "x": "/directory/va/fairfax",
+              "y": 13
+            },
+            {
+              "x": "/shop/the-upper-deck-cards-comics-rogersville-al",
+              "y": 13
+            },
+            {
+              "x": "/shop/blast-from-the-past-richmond-in",
+              "y": 12
+            },
+            {
+              "x": "/directory/search",
+              "y": 12
+            },
+            {
+              "x": "/shop/game-core-laurel-de",
+              "y": 11
+            },
+            {
+              "x": "/directory/pa/king-of-prussia",
+              "y": 11
+            },
+            {
+              "x": "/directory/ar/russellville",
+              "y": 11
+            },
+            {
+              "x": "/directory/mo/st.-louis",
+              "y": 11
+            },
+            {
+              "x": "/directory/tx/fort-worth",
+              "y": 11
+            },
+            {
+              "x": "/shop/oblivion-games-npr-new-port-richey-fl",
+              "y": 11
+            },
+            {
+              "x": "/shop/the-pokeshop-buy-sell-trade-wauwatosa-wi",
+              "y": 11
+            },
+            {
+              "x": "/shop/go-calendars-toys-games-torrance-ca",
+              "y": 11
+            },
+            {
+              "x": "/shop/check-us-first-trading-card-store-damascus-md",
+              "y": 11
+            },
+            {
+              "x": "/shop/catch-em-all-card-shop-fletcher-nc",
+              "y": 10
+            },
+            {
+              "x": "/shop/ts-collectables-richmond-tx",
+              "y": 10
+            },
+            {
+              "x": "/directory/va/virginia-beach",
+              "y": 10
+            },
+            {
+              "x": "/",
+              "y": 10
+            },
+            {
+              "x": "/shop/twisted-cardboard-cabot-ar",
+              "y": 10
+            },
+            {
+              "x": "/directory/tx/houston",
+              "y": 9
+            },
+            {
+              "x": "/directory/in/indianapolis",
+              "y": 9
+            },
+            {
+              "x": "/directory/mi/petoskey",
+              "y": 9
+            },
+            {
+              "x": "/directory/fl/orlando",
+              "y": 9
+            },
+            {
+              "x": "/directory/games/union-arena",
+              "y": 9
+            },
+            {
+              "x": "/shop/excalibur-cards-games-lyons-co",
+              "y": 9
+            },
+            {
+              "x": "/shop/swinging-vines-games-collectibles",
+              "y": 9
+            },
+            {
+              "x": "/directory/tx/san-antonio",
+              "y": 9
+            },
+            {
+              "x": "/directory/tx/games/union-arena",
+              "y": 9
+            },
+            {
+              "x": "/directory/ny/rochester",
+              "y": 8
+            },
+            {
+              "x": "/shop/capital-games-gahanna-oh",
+              "y": 8
+            },
+            {
+              "x": "/shop/buddys-sports-corner-paramus-nj",
+              "y": 8
+            },
+            {
+              "x": "/directory/mi/traverse-city",
+              "y": 8
+            },
+            {
+              "x": "/shop/lucky-point-gaming-van-wert-oh",
+              "y": 8
+            },
+            {
+              "x": "/directory/mi/sault-ste.-marie",
+              "y": 8
+            },
+            {
+              "x": "/shop/media-exchange-elkhart-in",
+              "y": 8
+            },
+            {
+              "x": "/directory/va/games/sports",
+              "y": 8
+            },
+            {
+              "x": "/directory/wi/madison",
+              "y": 8
+            },
+            {
+              "x": "/directory/wa/vancouver",
+              "y": 8
+            },
+            {
+              "x": "/shop/dukes-vault-rochester-mn",
+              "y": 8
+            },
+            {
+              "x": "/directory/sc/greenville",
+              "y": 8
+            },
+            {
+              "x": "/directory/games/dragon-ball-super",
+              "y": 8
+            },
+            {
+              "x": "/shop/the-wizards-cupboard-seminole-fl",
+              "y": 8
+            },
+            {
+              "x": "/shop/the-pad-appleton-wi",
+              "y": 8
+            },
+            {
+              "x": "/shop/warhammer-rapid-city-sd",
+              "y": 8
+            },
+            {
+              "x": "/shop/the-gamers-outpost-natchitoches-la",
+              "y": 8
+            },
+            {
+              "x": "/shop/the-gaming-goat-eagan-mn",
+              "y": 8
+            },
+            {
+              "x": "/directory/az/chandler",
+              "y": 7
+            },
+            {
+              "x": "/directory/oh/columbus",
+              "y": 7
+            },
+            {
+              "x": "/directory/ks/games/sports",
+              "y": 7
+            },
+            {
+              "x": "/shop/appalachian-gaming-lenoir-nc",
+              "y": 7
+            },
+            {
+              "x": "/shop/american-games-council-bluffs-ia",
+              "y": 7
+            },
+            {
+              "x": "/shop/la-comics-and-collectibles-shelbyville-in",
+              "y": 7
+            },
+            {
+              "x": "/shop/padfoot-games-nacogdoches-tx",
+              "y": 7
+            },
+            {
+              "x": "/shop/kawaii-kollections-mesquite-tx",
+              "y": 7
+            },
+            {
+              "x": "/directory/wi/milwaukee",
+              "y": 7
+            },
+            {
+              "x": "/directory/ia/oskaloosa",
+              "y": 7
+            },
+            {
+              "x": "/directory/ar/games/pokemon",
+              "y": 7
+            },
+            {
+              "x": "/directory/wv/elkins",
+              "y": 7
+            },
+            {
+              "x": "/directory/va/blacksburg",
+              "y": 7
+            },
+            {
+              "x": "/directory/mi/games/union-arena",
+              "y": 7
+            },
+            {
+              "x": "/shop/games-4-less-fairfield-oh",
+              "y": 7
+            },
+            {
+              "x": "/directory/il/champaign",
+              "y": 7
+            },
+            {
+              "x": "/directory/tx/greenville",
+              "y": 7
+            },
+            {
+              "x": "/shop/jasper-swap-shop-jasper-in",
+              "y": 7
+            },
+            {
+              "x": "/shop/zenergy-gamers-summerville-summerville-sc",
+              "y": 7
+            },
+            {
+              "x": "/directory/ma/boston",
+              "y": 7
+            },
+            {
+              "x": "/directory/tn/nashville",
+              "y": 7
+            },
+            {
+              "x": "/shop/foam-city-winchester-va",
+              "y": 7
+            },
+            {
+              "x": "/directory/pa/williamsport",
+              "y": 7
+            },
+            {
+              "x": "/shop/sneakouts-howell-township-nj",
+              "y": 7
+            },
+            {
+              "x": "/directory/pa/pittsburgh",
+              "y": 7
+            },
+            {
+              "x": "/directory/fl/games/union-arena",
+              "y": 7
+            },
+            {
+              "x": "/shop/focus-inc-fond-du-lac-wi",
+              "y": 7
+            },
+            {
+              "x": "/shop/run-good-trading-cards-and-collectibles-san-antonio-tx",
+              "y": 7
+            },
+            {
+              "x": "/directory/oh/cincinnati",
+              "y": 6
+            },
+            {
+              "x": "/shop/phoenix-reborn-game-and-hobby-carthage-wing-carthage-il",
+              "y": 6
+            },
+            {
+              "x": "/directory/oh/akron",
+              "y": 6
+            },
+            {
+              "x": "/directory/oh/beavercreek",
+              "y": 6
+            },
+            {
+              "x": "/shop/piece-of-the-game-white-plains-ny",
+              "y": 6
+            },
+            {
+              "x": "/shop/playball-sportscards-lincoln-ne",
+              "y": 6
+            },
+            {
+              "x": "/shop/action-sports-games-gladstone-mo",
+              "y": 6
+            },
+            {
+              "x": "/shop/orange-cat-card-comics-escanaba-mi",
+              "y": 6
+            },
+            {
+              "x": "/directory/ct",
+              "y": 6
+            },
+            {
+              "x": "/shop/k-otic-games-alpena-mi",
+              "y": 6
+            },
+            {
+              "x": "/shop/press-play-austin-tx",
+              "y": 6
+            },
+            {
+              "x": "/directory/vt/games/magic-the-gathering",
+              "y": 6
+            },
+            {
+              "x": "/directory/ut/salt-lake-city",
+              "y": 6
+            },
+            {
+              "x": "/directory/co/pagosa-springs",
+              "y": 6
+            },
+            {
+              "x": "/shop/grand-traverse-games-gt-games-traverse-city-mi",
+              "y": 6
+            },
+            {
+              "x": "/directory/tx/mcallen",
+              "y": 6
+            },
+            {
+              "x": "/shop/fruits-madison-va",
+              "y": 6
+            },
+            {
+              "x": "/directory/games/riftbound",
+              "y": 6
+            }
+          ],
+          "country": [
+            {
+              "x": "US",
+              "y": 5938
+            },
+            {
+              "x": "CA",
+              "y": 15
+            },
+            {
+              "x": "IN",
+              "y": 12
+            },
+            {
+              "x": "GB",
+              "y": 8
+            },
+            {
+              "x": "NO",
+              "y": 7
+            },
+            {
+              "x": "IE",
+              "y": 7
+            },
+            {
+              "x": "BR",
+              "y": 6
+            },
+            {
+              "x": "NL",
+              "y": 5
+            },
+            {
+              "x": "NZ",
+              "y": 4
+            },
+            {
+              "x": "HR",
+              "y": 3
+            },
+            {
+              "x": "PK",
+              "y": 3
+            },
+            {
+              "x": "IT",
+              "y": 3
+            },
+            {
+              "x": "BE",
+              "y": 3
+            },
+            {
+              "x": "FR",
+              "y": 2
+            },
+            {
+              "x": "PH",
+              "y": 2
+            },
+            {
+              "x": "DE",
+              "y": 2
+            },
+            {
+              "x": "GR",
+              "y": 2
+            },
+            {
+              "x": "UY",
+              "y": 1
+            },
+            {
+              "x": "BH",
+              "y": 1
+            },
+            {
+              "x": "CH",
+              "y": 1
+            },
+            {
+              "x": "CL",
+              "y": 1
+            },
+            {
+              "x": "CY",
+              "y": 1
+            },
+            {
+              "x": "CZ",
+              "y": 1
+            },
+            {
+              "x": "FI",
+              "y": 1
+            },
+            {
+              "x": "IQ",
+              "y": 1
+            },
+            {
+              "x": "JP",
+              "y": 1
+            },
+            {
+              "x": "MG",
+              "y": 1
+            },
+            {
+              "x": "NG",
+              "y": 1
+            },
+            {
+              "x": "RO",
+              "y": 1
+            },
+            {
+              "x": "RS",
+              "y": 1
+            },
+            {
+              "x": "SE",
+              "y": 1
+            },
+            {
+              "x": "TW",
+              "y": 1
+            },
+            {
+              "x": "AE",
+              "y": 1
+            }
+          ],
+          "browser": [
+            {
+              "x": "chrome",
+              "y": 2664
+            },
+            {
+              "x": "ios",
+              "y": 2005
+            },
+            {
+              "x": "crios",
+              "y": 403
+            },
+            {
+              "x": "ios-webview",
+              "y": 371
+            },
+            {
+              "x": "firefox",
+              "y": 191
+            },
+            {
+              "x": "safari",
+              "y": 177
+            },
+            {
+              "x": "samsung",
+              "y": 78
+            },
+            {
+              "x": "edge-chromium",
+              "y": 69
+            },
+            {
+              "x": "opera",
+              "y": 56
+            },
+            {
+              "x": "fxios",
+              "y": 27
+            },
+            {
+              "x": "edge-ios",
+              "y": 1
+            },
+            {
+              "x": "chromium-webview",
+              "y": 1
+            },
+            {
+              "x": "silk",
+              "y": 1
+            }
+          ],
+          "event": [
+            {
+              "x": "shop_outbound",
+              "y": 856
+            },
+            {
+              "x": "shop_click",
+              "y": 749
+            },
+            {
+              "x": "affiliate_click",
+              "y": 122
+            },
+            {
+              "x": "search",
+              "y": 100
+            },
+            {
+              "x": "home_nearby_result",
+              "y": 13
+            },
+            {
+              "x": "advertise_cta_click",
+              "y": 7
+            },
+            {
+              "x": "near_me_ip_result",
+              "y": 2
+            },
+            {
+              "x": "home_nearby_click",
+              "y": 1
+            }
+          ]
+        },
+        "outboundClicks": 985
+      }
+    },
+    {
+      "window": "90d",
+      "startAt": "2026-10-03T14:34:14.933Z",
+      "endAt": "2027-01-01T14:34:14.933Z",
+      "stats": {
+        "pageviews": 46934,
+        "visitors": 27019,
+        "visits": 29006,
+        "bounces": 21099,
+        "totaltime": 1139303,
+        "bounceRatePct": 72.7,
+        "avgVisitDurationSec": 39.3
+      },
+      "metrics": {
+        "referrer": [
+          {
+            "x": "google.com",
+            "y": 12829
+          },
+          {
+            "x": "duckduckgo.com",
+            "y": 553
+          },
+          {
+            "x": "bing.com",
+            "y": 254
+          },
+          {
+            "x": "search.yahoo.com",
+            "y": 198
+          },
+          {
+            "x": "search.brave.com",
+            "y": 100
+          },
+          {
+            "x": "ecosia.org",
+            "y": 35
+          },
+          {
+            "x": "gemini.google.com",
+            "y": 24
+          },
+          {
+            "x": "com.google.android.googlequicksearchbox",
+            "y": 22
+          },
+          {
+            "x": "noai.duckduckgo.com",
+            "y": 6
+          },
+          {
+            "x": "directoryplays.com",
+            "y": 4
+          },
+          {
+            "x": "chatgpt.com",
+            "y": 4
+          },
+          {
+            "x": "github.com",
+            "y": 4
+          },
+          {
+            "x": "us.search.yahoo.com",
+            "y": 4
+          },
+          {
+            "x": "kagi.com",
+            "y": 3
+          },
+          {
+            "x": "tiktok.com",
+            "y": 3
+          },
+          {
+            "x": "perplexity.ai",
+            "y": 3
+          },
+          {
+            "x": "facebook.com",
+            "y": 2
+          },
+          {
+            "x": "alohafind.com",
+            "y": 2
+          },
+          {
+            "x": "firsto.co",
+            "y": 2
+          },
+          {
+            "x": "gadgetech.info",
+            "y": 2
+          },
+          {
+            "x": "pushpin.corp.google.com",
+            "y": 2
+          },
+          {
+            "x": "r.search.yahoo.com",
+            "y": 2
+          },
+          {
+            "x": "search.chinallin.com",
+            "y": 2
+          },
+          {
+            "x": "startpage.com",
+            "y": 2
+          },
+          {
+            "x": "katlindaigler.carbonmade.com",
+            "y": 1
+          },
+          {
+            "x": "l.facebook.com",
+            "y": 1
+          },
+          {
+            "x": "l.instagram.com",
+            "y": 1
+          },
+          {
+            "x": "launcher.cloudflarebrowser.com",
+            "y": 1
+          },
+          {
+            "x": "m.facebook.com",
+            "y": 1
+          },
+          {
+            "x": "news.ycombinator.com",
+            "y": 1
+          },
+          {
+            "x": "nextgeeker.com",
+            "y": 1
+          },
+          {
+            "x": "google.com.hk",
+            "y": 1
+          },
+          {
+            "x": "69.84.31.75",
+            "y": 1
+          },
+          {
+            "x": "pusatinfocpns.com",
+            "y": 1
+          },
+          {
+            "x": "teams.public.onecdn.static.microsoft",
+            "y": 1
+          },
+          {
+            "x": "cardiacatlas.org",
+            "y": 1
+          },
+          {
+            "x": "scriblihelp.com",
+            "y": 1
+          },
+          {
+            "x": "duck.ai",
+            "y": 1
+          },
+          {
+            "x": "uk.search.yahoo.com",
+            "y": 1
+          },
+          {
+            "x": "search.google.com",
+            "y": 1
+          },
+          {
+            "x": "search.tds.net",
+            "y": 1
+          },
+          {
+            "x": "ch.search.yahoo.com",
+            "y": 1
+          },
+          {
+            "x": "baidu.com",
+            "y": 1
+          },
+          {
+            "x": "symbaloo.com",
+            "y": 1
+          },
+          {
+            "x": "google.ie",
+            "y": 1
+          },
+          {
+            "x": "iphone15userguide.com",
+            "y": 1
+          },
+          {
+            "x": "ixbrowser.biz.id",
+            "y": 1
+          },
+          {
+            "x": "google.de",
+            "y": 1
+          }
+        ],
+        "country": [
+          {
+            "x": "US",
+            "y": 18740
+          },
+          {
+            "x": "CN",
+            "y": 1154
+          },
+          {
+            "x": "MX",
+            "y": 911
+          },
+          {
+            "x": "BR",
+            "y": 769
+          },
+          {
+            "x": "HK",
+            "y": 746
+          },
+          {
+            "x": "SG",
+            "y": 464
+          },
+          {
+            "x": "IN",
+            "y": 380
+          },
+          {
+            "x": "TR",
+            "y": 246
+          },
+          {
+            "x": "FR",
+            "y": 228
+          },
+          {
+            "x": "UA",
+            "y": 206
+          },
+          {
+            "x": "PK",
+            "y": 200
+          },
+          {
+            "x": "ID",
+            "y": 181
+          },
+          {
+            "x": "BD",
+            "y": 168
+          },
+          {
+            "x": "GB",
+            "y": 154
+          },
+          {
+            "x": "AR",
+            "y": 127
+          },
+          {
+            "x": "PH",
+            "y": 126
+          },
+          {
+            "x": "CO",
+            "y": 125
+          },
+          {
+            "x": "DE",
+            "y": 94
+          },
+          {
+            "x": "CA",
+            "y": 91
+          },
+          {
+            "x": "ZA",
+            "y": 75
+          },
+          {
+            "x": "VN",
+            "y": 72
+          },
+          {
+            "x": "ES",
+            "y": 67
+          },
+          {
+            "x": "VE",
+            "y": 62
+          },
+          {
+            "x": "NG",
+            "y": 61
+          },
+          {
+            "x": "EC",
+            "y": 60
+          },
+          {
+            "x": "IQ",
+            "y": 57
+          },
+          {
+            "x": "IE",
+            "y": 56
+          },
+          {
+            "x": "IT",
+            "y": 54
+          },
+          {
+            "x": "KE",
+            "y": 54
+          },
+          {
+            "x": "NL",
+            "y": 46
+          },
+          {
+            "x": "SA",
+            "y": 46
+          },
+          {
+            "x": "JO",
+            "y": 41
+          },
+          {
+            "x": "KZ",
+            "y": 40
+          },
+          {
+            "x": "NO",
+            "y": 40
+          },
+          {
+            "x": "CL",
+            "y": 36
+          },
+          {
+            "x": "BE",
+            "y": 33
+          },
+          {
+            "x": "MA",
+            "y": 32
+          },
+          {
+            "x": "AZ",
+            "y": 32
+          },
+          {
+            "x": "UZ",
+            "y": 31
+          },
+          {
+            "x": "JP",
+            "y": 31
+          },
+          {
+            "x": "AL",
+            "y": 30
+          },
+          {
+            "x": "PL",
+            "y": 28
+          },
+          {
+            "x": "AE",
+            "y": 27
+          },
+          {
+            "x": "BY",
+            "y": 26
+          },
+          {
+            "x": "PE",
+            "y": 24
+          },
+          {
+            "x": "ET",
+            "y": 23
+          },
+          {
+            "x": "EG",
+            "y": 22
+          },
+          {
+            "x": "DZ",
+            "y": 18
+          },
+          {
+            "x": "PY",
+            "y": 18
+          },
+          {
+            "x": "CH",
+            "y": 17
+          },
+          {
+            "x": "RU",
+            "y": 17
+          },
+          {
+            "x": "KH",
+            "y": 17
+          },
+          {
+            "x": "TN",
+            "y": 17
+          },
+          {
+            "x": "PT",
+            "y": 17
+          },
+          {
+            "x": "UY",
+            "y": 17
+          },
+          {
+            "x": "IL",
+            "y": 16
+          },
+          {
+            "x": "SC",
+            "y": 15
+          },
+          {
+            "x": "KR",
+            "y": 15
+          },
+          {
+            "x": "BO",
+            "y": 14
+          },
+          {
+            "x": "OM",
+            "y": 14
+          },
+          {
+            "x": "DO",
+            "y": 14
+          },
+          {
+            "x": "CI",
+            "y": 14
+          },
+          {
+            "x": "AO",
+            "y": 13
+          },
+          {
+            "x": "GE",
+            "y": 13
+          },
+          {
+            "x": "NP",
+            "y": 13
+          },
+          {
+            "x": "MY",
+            "y": 12
+          },
+          {
+            "x": "CR",
+            "y": 11
+          },
+          {
+            "x": "SE",
+            "y": 11
+          },
+          {
+            "x": "GR",
+            "y": 11
+          },
+          {
+            "x": "LT",
+            "y": 11
+          },
+          {
+            "x": "PS",
+            "y": 11
+          },
+          {
+            "x": "TH",
+            "y": 11
+          },
+          {
+            "x": "BG",
+            "y": 10
+          },
+          {
+            "x": "KG",
+            "y": 10
+          },
+          {
+            "x": "RO",
+            "y": 10
+          },
+          {
+            "x": "NZ",
+            "y": 10
+          },
+          {
+            "x": "QA",
+            "y": 9
+          },
+          {
+            "x": "SN",
+            "y": 9
+          },
+          {
+            "x": "SV",
+            "y": 9
+          },
+          {
+            "x": "HR",
+            "y": 9
+          },
+          {
+            "x": "TW",
+            "y": 9
+          },
+          {
+            "x": "GA",
+            "y": 8
+          },
+          {
+            "x": "TG",
+            "y": 8
+          },
+          {
+            "x": "BA",
+            "y": 8
+          },
+          {
+            "x": "PA",
+            "y": 7
+          },
+          {
+            "x": "AM",
+            "y": 7
+          },
+          {
+            "x": "LB",
+            "y": 7
+          },
+          {
+            "x": "DK",
+            "y": 7
+          },
+          {
+            "x": "CZ",
+            "y": 7
+          },
+          {
+            "x": "RS",
+            "y": 6
+          },
+          {
+            "x": "AU",
+            "y": 6
+          },
+          {
+            "x": "SY",
+            "y": 6
+          },
+          {
+            "x": "KW",
+            "y": 6
+          },
+          {
+            "x": "ZW",
+            "y": 5
+          },
+          {
+            "x": "FI",
+            "y": 5
+          },
+          {
+            "x": "JM",
+            "y": 5
+          },
+          {
+            "x": "LV",
+            "y": 5
+          },
+          {
+            "x": "MD",
+            "y": 5
+          },
+          {
+            "x": "MU",
+            "y": 5
+          },
+          {
+            "x": "PR",
+            "y": 5
+          }
+        ],
+        "path": [
+          {
+            "x": "/",
+            "y": 862
+          },
+          {
+            "x": "/directory/games/pokemon",
+            "y": 564
+          },
+          {
+            "x": "/directory/search",
+            "y": 525
+          },
+          {
+            "x": "/directory/games/magic-the-gathering",
+            "y": 322
+          },
+          {
+            "x": "/directory",
+            "y": 264
+          },
+          {
+            "x": "/near-me",
+            "y": 193
+          },
+          {
+            "x": "/directory/games/sports",
+            "y": 186
+          },
+          {
+            "x": "/directory/games/yu-gi-oh",
+            "y": 121
+          },
+          {
+            "x": "/directory/games/riftbound",
+            "y": 108
+          },
+          {
+            "x": "/about",
+            "y": 99
+          },
+          {
+            "x": "/directory/games/union-arena",
+            "y": 83
+          },
+          {
+            "x": "/contact",
+            "y": 62
+          },
+          {
+            "x": "/directory/il/chicago",
+            "y": 57
+          },
+          {
+            "x": "/blog",
+            "y": 56
+          },
+          {
+            "x": "/directory/az/phoenix",
+            "y": 52
+          },
+          {
+            "x": "/directory/ca/los-angeles",
+            "y": 50
+          },
+          {
+            "x": "/shop/the-card-forge-nny",
+            "y": 48
+          },
+          {
+            "x": "/directory/games/flesh-and-blood",
+            "y": 46
+          },
+          {
+            "x": "/shop/the-guild-fairfax-va",
+            "y": 42
+          },
+          {
+            "x": "/shop/zeans-hobby-shop-fort-lauderdale-fl",
+            "y": 42
+          },
+          {
+            "x": "/directory/il",
+            "y": 40
+          },
+          {
+            "x": "/shop/the-upper-deck-cards-comics-rogersville-al",
+            "y": 36
+          },
+          {
+            "x": "/directory/mi/petoskey",
+            "y": 35
+          },
+          {
+            "x": "/advertise",
+            "y": 35
+          },
+          {
+            "x": "/shop/game-on-duluth-mn",
+            "y": 35
+          },
+          {
+            "x": "/directory/mi",
+            "y": 34
+          },
+          {
+            "x": "/directory/ca",
+            "y": 34
+          },
+          {
+            "x": "/directory/games/dragon-ball-super",
+            "y": 34
+          },
+          {
+            "x": "/directory/ca/games/pokemon",
+            "y": 34
+          },
+          {
+            "x": "/shop/collectgg-st-petersburg-fl",
+            "y": 32
+          },
+          {
+            "x": "/directory/oh",
+            "y": 31
+          },
+          {
+            "x": "/directory/va/fairfax",
+            "y": 31
+          },
+          {
+            "x": "/directory/ca/games/union-arena",
+            "y": 30
+          },
+          {
+            "x": "/directory/tx/games/pokemon",
+            "y": 30
+          },
+          {
+            "x": "/shop/the-bank-gaming-findlay-oh",
+            "y": 30
+          },
+          {
+            "x": "/directory/ar/russellville",
+            "y": 30
+          },
+          {
+            "x": "/shop/black-magic-games-lewes-de",
+            "y": 30
+          },
+          {
+            "x": "/directory/games/lorcana",
+            "y": 29
+          },
+          {
+            "x": "/shop/ts-collectables-richmond-tx",
+            "y": 29
+          },
+          {
+            "x": "/directory/tx/san-antonio",
+            "y": 28
+          },
+          {
+            "x": "/directory/mi/sault-ste.-marie",
+            "y": 27
+          },
+          {
+            "x": "/directory/in",
+            "y": 27
+          },
+          {
+            "x": "/shop/a1-trading-independence-mo",
+            "y": 26
+          },
+          {
+            "x": "/shop/its-good-to-be-king-inc-elmhurst-il",
+            "y": 26
+          },
+          {
+            "x": "/directory/wa",
+            "y": 26
+          },
+          {
+            "x": "/directory/nv/las-vegas",
+            "y": 25
+          },
+          {
+            "x": "/directory/ca/games/sports",
+            "y": 25
+          },
+          {
+            "x": "/shop/catch-em-all-card-shop-fletcher-nc",
+            "y": 25
+          },
+          {
+            "x": "/directory/ct",
+            "y": 24
+          },
+          {
+            "x": "/directory/sc/games/pokemon",
+            "y": 24
+          },
+          {
+            "x": "/directory/ny/syracuse",
+            "y": 24
+          },
+          {
+            "x": "/shop/orange-cat-card-comics-escanaba-mi",
+            "y": 24
+          },
+          {
+            "x": "/shop/twisted-cardboard-cabot-ar",
+            "y": 24
+          },
+          {
+            "x": "/directory/pa/king-of-prussia",
+            "y": 24
+          },
+          {
+            "x": "/shop/waxxed-sports-cards-cedar-park-tx",
+            "y": 24
+          },
+          {
+            "x": "/shop/down-to-game-tuscaloosa-northport-al",
+            "y": 24
+          },
+          {
+            "x": "/directory/games/one-piece",
+            "y": 23
+          },
+          {
+            "x": "/shop/game-core-laurel-de",
+            "y": 23
+          },
+          {
+            "x": "/shop/bleecker-trading-uws-new-york-ny",
+            "y": 23
+          },
+          {
+            "x": "/shop/foam-city-winchester-va",
+            "y": 23
+          },
+          {
+            "x": "/directory/oh/akron",
+            "y": 22
+          },
+          {
+            "x": "/shop/piece-of-the-game-white-plains-ny",
+            "y": 22
+          },
+          {
+            "x": "/directory/ca/games/magic-the-gathering",
+            "y": 22
+          },
+          {
+            "x": "/directory/tx/fort-worth",
+            "y": 22
+          },
+          {
+            "x": "/shop/buddys-sports-corner-paramus-nj",
+            "y": 22
+          },
+          {
+            "x": "/directory/ny/rochester",
+            "y": 22
+          },
+          {
+            "x": "/directory/mi/games/pokemon",
+            "y": 22
+          },
+          {
+            "x": "/shop/aa-mint-cards-cooper-city-fl",
+            "y": 21
+          },
+          {
+            "x": "/directory/nm/albuquerque",
+            "y": 21
+          },
+          {
+            "x": "/directory/co/aurora",
+            "y": 21
+          },
+          {
+            "x": "/directory/nc",
+            "y": 21
+          },
+          {
+            "x": "/shop/grand-traverse-games-gt-games-traverse-city-mi",
+            "y": 21
+          },
+          {
+            "x": "/directory/fl/games/pokemon",
+            "y": 21
+          },
+          {
+            "x": "/directory/tx",
+            "y": 20
+          },
+          {
+            "x": "/directory/nc/games/pokemon",
+            "y": 20
+          },
+          {
+            "x": "/shop/the-gamers-outpost-natchitoches-la",
+            "y": 20
+          },
+          {
+            "x": "/directory/ar/games/pokemon",
+            "y": 20
+          },
+          {
+            "x": "/directory/mo/st.-louis",
+            "y": 20
+          },
+          {
+            "x": "/directory/va/games/sports",
+            "y": 20
+          },
+          {
+            "x": "/shop/jim-steves-sportscards-waukegan-il",
+            "y": 20
+          },
+          {
+            "x": "/shop/go-calendars-games-warwick-ri",
+            "y": 20
+          },
+          {
+            "x": "/shop/blast-from-the-past-richmond-in",
+            "y": 20
+          },
+          {
+            "x": "/directory/oh/columbus",
+            "y": 20
+          },
+          {
+            "x": "/directory/oh/games/magic-the-gathering",
+            "y": 20
+          },
+          {
+            "x": "/shop/the-wizards-cupboard-seminole-fl",
+            "y": 20
+          },
+          {
+            "x": "/directory/games/weiss-schwarz",
+            "y": 19
+          },
+          {
+            "x": "/directory/wi/games/sports",
+            "y": 19
+          },
+          {
+            "x": "/directory/mi/traverse-city",
+            "y": 19
+          },
+          {
+            "x": "/directory/mi/ann-arbor",
+            "y": 19
+          },
+          {
+            "x": "/shop/run-good-trading-cards-and-collectibles-san-antonio-tx",
+            "y": 19
+          },
+          {
+            "x": "/directory/oh/games/pokemon",
+            "y": 19
+          },
+          {
+            "x": "/directory/md",
+            "y": 19
+          },
+          {
+            "x": "/shop/the-pad-appleton-wi",
+            "y": 19
+          },
+          {
+            "x": "/directory/tx/dallas",
+            "y": 19
+          },
+          {
+            "x": "/shop/fabled-tavern-san-antonio-tx",
+            "y": 19
+          },
+          {
+            "x": "/directory/sc/camden",
+            "y": 18
+          },
+          {
+            "x": "/directory/ma/games/magic-the-gathering",
+            "y": 18
+          },
+          {
+            "x": "/directory/tx/houston",
+            "y": 18
+          },
+          {
+            "x": "/directory/wi/madison",
+            "y": 18
+          },
+          {
+            "x": "/directory/fl/games/magic-the-gathering",
+            "y": 18
+          }
+        ],
+        "browser": [
+          {
+            "x": "chrome",
+            "y": 15859
+          },
+          {
+            "x": "ios",
+            "y": 6589
+          },
+          {
+            "x": "firefox",
+            "y": 1092
+          },
+          {
+            "x": "crios",
+            "y": 856
+          },
+          {
+            "x": "ios-webview",
+            "y": 839
+          },
+          {
+            "x": "edge-chromium",
+            "y": 764
+          },
+          {
+            "x": "safari",
+            "y": 548
+          },
+          {
+            "x": "samsung",
+            "y": 208
+          },
+          {
+            "x": "opera",
+            "y": 115
+          },
+          {
+            "x": "fxios",
+            "y": 69
+          },
+          {
+            "x": "chromium-webview",
+            "y": 13
+          },
+          {
+            "x": "silk",
+            "y": 12
+          },
+          {
+            "x": "edge-ios",
+            "y": 8
+          },
+          {
+            "x": "instagram",
+            "y": 1
+          },
+          {
+            "x": "facebook",
+            "y": 1
+          }
+        ],
+        "device": [
+          {
+            "x": "laptop",
+            "y": 13315
+          },
+          {
+            "x": "mobile",
+            "y": 12736
+          },
+          {
+            "x": "desktop",
+            "y": 750
+          },
+          {
+            "x": "tablet",
+            "y": 170
+          },
+          {
+            "x": "console",
+            "y": 3
+          },
+          {
+            "x": "smarttv",
+            "y": 1
+          }
+        ],
+        "event": [
+          {
+            "x": "shop_click",
+            "y": 6843
+          },
+          {
+            "x": "shop_outbound",
+            "y": 5691
+          },
+          {
+            "x": "search",
+            "y": 936
+          },
+          {
+            "x": "home_nearby_result",
+            "y": 643
+          },
+          {
+            "x": "affiliate_click",
+            "y": 274
+          },
+          {
+            "x": "near_me_ip_result",
+            "y": 234
+          },
+          {
+            "x": "near_me_locate_click",
+            "y": 39
+          },
+          {
+            "x": "home_nearby_click",
+            "y": 24
+          },
+          {
+            "x": "advertise_cta_click",
+            "y": 16
+          },
+          {
+            "x": "advertise_buy_click",
+            "y": 4
+          },
+          {
+            "x": "near_me_locate_failed",
+            "y": 3
+          },
+          {
+            "x": "shop_share",
+            "y": 1
+          }
+        ]
+      },
+      "outboundClicks": 5985,
+      "googleOrganic": {
+        "filterUsed": "eq.google.com",
+        "stats": {
+          "pageviews": 14643,
+          "visitors": 12829,
+          "visits": 13521,
+          "bounces": 9646,
+          "totaltime": 416796,
+          "bounceRatePct": 71.3,
+          "avgVisitDurationSec": 30.8
+        },
+        "metrics": {
+          "path": [
+            {
+              "x": "/directory/games/union-arena",
+              "y": 39
+            },
+            {
+              "x": "/shop/zeans-hobby-shop-fort-lauderdale-fl",
+              "y": 34
+            },
+            {
+              "x": "/directory/az/phoenix",
+              "y": 33
+            },
+            {
+              "x": "/shop/game-on-duluth-mn",
+              "y": 32
+            },
+            {
+              "x": "/shop/the-upper-deck-cards-comics-rogersville-al",
+              "y": 29
+            },
+            {
+              "x": "/shop/the-guild-fairfax-va",
+              "y": 29
+            },
+            {
+              "x": "/shop/black-magic-games-lewes-de",
+              "y": 27
+            },
+            {
+              "x": "/directory/il/chicago",
+              "y": 27
+            },
+            {
+              "x": "/directory/search",
+              "y": 26
+            },
+            {
+              "x": "/shop/the-card-forge-nny",
+              "y": 26
+            },
+            {
+              "x": "/",
+              "y": 23
+            },
+            {
+              "x": "/shop/ts-collectables-richmond-tx",
+              "y": 23
+            },
+            {
+              "x": "/directory/games/riftbound",
+              "y": 22
+            },
+            {
+              "x": "/directory/ar/russellville",
+              "y": 22
+            },
+            {
+              "x": "/shop/its-good-to-be-king-inc-elmhurst-il",
+              "y": 21
+            },
+            {
+              "x": "/shop/twisted-cardboard-cabot-ar",
+              "y": 21
+            },
+            {
+              "x": "/shop/game-core-laurel-de",
+              "y": 21
+            },
+            {
+              "x": "/directory/pa/king-of-prussia",
+              "y": 21
+            },
+            {
+              "x": "/directory/va/fairfax",
+              "y": 21
+            },
+            {
+              "x": "/shop/the-bank-gaming-findlay-oh",
+              "y": 20
+            },
+            {
+              "x": "/directory/games/yu-gi-oh",
+              "y": 19
+            },
+            {
+              "x": "/shop/a1-trading-independence-mo",
+              "y": 18
+            },
+            {
+              "x": "/shop/go-calendars-games-warwick-ri",
+              "y": 18
+            },
+            {
+              "x": "/shop/catch-em-all-card-shop-fletcher-nc",
+              "y": 17
+            },
+            {
+              "x": "/shop/buddys-sports-corner-paramus-nj",
+              "y": 17
+            },
+            {
+              "x": "/shop/blast-from-the-past-richmond-in",
+              "y": 17
+            },
+            {
+              "x": "/directory/ca/los-angeles",
+              "y": 17
+            },
+            {
+              "x": "/directory/ca/games/union-arena",
+              "y": 17
+            },
+            {
+              "x": "/shop/check-us-first-trading-card-store-damascus-md",
+              "y": 16
+            },
+            {
+              "x": "/shop/collectgg-st-petersburg-fl",
+              "y": 16
+            },
+            {
+              "x": "/shop/orange-cat-card-comics-escanaba-mi",
+              "y": 16
+            },
+            {
+              "x": "/directory/games/pokemon",
+              "y": 15
+            },
+            {
+              "x": "/shop/swinging-vines-games-collectibles",
+              "y": 15
+            },
+            {
+              "x": "/directory/mi/petoskey",
+              "y": 15
+            },
+            {
+              "x": "/directory/tx/fort-worth",
+              "y": 15
+            },
+            {
+              "x": "/shop/jim-steves-sportscards-waukegan-il",
+              "y": 15
+            },
+            {
+              "x": "/directory/mi/traverse-city",
+              "y": 15
+            },
+            {
+              "x": "/directory/ny/rochester",
+              "y": 15
+            },
+            {
+              "x": "/shop/the-wizards-cupboard-seminole-fl",
+              "y": 15
+            },
+            {
+              "x": "/directory/mi/sault-ste.-marie",
+              "y": 15
+            },
+            {
+              "x": "/directory/mo/st.-louis",
+              "y": 14
+            },
+            {
+              "x": "/directory/sc/camden",
+              "y": 14
+            },
+            {
+              "x": "/shop/capital-games-gahanna-oh",
+              "y": 14
+            },
+            {
+              "x": "/shop/the-pad-appleton-wi",
+              "y": 14
+            },
+            {
+              "x": "/shop/oblivion-games-npr-new-port-richey-fl",
+              "y": 14
+            },
+            {
+              "x": "/shop/action-sports-games-gladstone-mo",
+              "y": 14
+            },
+            {
+              "x": "/directory/in",
+              "y": 14
+            },
+            {
+              "x": "/shop/down-to-game-tuscaloosa-northport-al",
+              "y": 14
+            },
+            {
+              "x": "/directory/fl/games/union-arena",
+              "y": 14
+            },
+            {
+              "x": "/directory/va/blacksburg",
+              "y": 14
+            },
+            {
+              "x": "/directory/wa",
+              "y": 14
+            },
+            {
+              "x": "/directory/oh/columbus",
+              "y": 13
+            },
+            {
+              "x": "/directory/oh/akron",
+              "y": 13
+            },
+            {
+              "x": "/directory/la/natchitoches",
+              "y": 13
+            },
+            {
+              "x": "/directory/games/magic-the-gathering",
+              "y": 13
+            },
+            {
+              "x": "/shop/cardmart-milford-de",
+              "y": 13
+            },
+            {
+              "x": "/shop/foam-city-winchester-va",
+              "y": 13
+            },
+            {
+              "x": "/directory/mi/games/union-arena",
+              "y": 13
+            },
+            {
+              "x": "/directory/pa/williamsport",
+              "y": 13
+            },
+            {
+              "x": "/directory/nm/ruidoso",
+              "y": 13
+            },
+            {
+              "x": "/shop/grand-traverse-games-gt-games-traverse-city-mi",
+              "y": 13
+            },
+            {
+              "x": "/directory/mn/games/riftbound",
+              "y": 13
+            },
+            {
+              "x": "/shop/field-of-play-magic-hesperia-ca",
+              "y": 13
+            },
+            {
+              "x": "/directory/va/harrisonburg",
+              "y": 12
+            },
+            {
+              "x": "/shop/shattered-plains-gaming-guymon-ok",
+              "y": 12
+            },
+            {
+              "x": "/shop/sports-card-addiction-woodbridge-township-nj",
+              "y": 12
+            },
+            {
+              "x": "/directory/tx/houston",
+              "y": 12
+            },
+            {
+              "x": "/shop/piece-of-the-game-white-plains-ny",
+              "y": 12
+            },
+            {
+              "x": "/directory/tx/corpus-christi",
+              "y": 12
+            },
+            {
+              "x": "/shop/fruits-madison-va",
+              "y": 12
+            },
+            {
+              "x": "/shop/away-games-beverly-ma",
+              "y": 12
+            },
+            {
+              "x": "/directory/in/indianapolis",
+              "y": 12
+            },
+            {
+              "x": "/shop/lucky-point-gaming-van-wert-oh",
+              "y": 12
+            },
+            {
+              "x": "/directory/il",
+              "y": 12
+            },
+            {
+              "x": "/directory/il/champaign",
+              "y": 12
+            },
+            {
+              "x": "/shop/go-calendars-toys-games-torrance-ca",
+              "y": 12
+            },
+            {
+              "x": "/shop/the-pokeshop-buy-sell-trade-wauwatosa-wi",
+              "y": 12
+            },
+            {
+              "x": "/directory/nv/las-vegas",
+              "y": 12
+            },
+            {
+              "x": "/directory/ia",
+              "y": 12
+            },
+            {
+              "x": "/shop/gem-gaming-entertainment-master-stockton-ca",
+              "y": 12
+            },
+            {
+              "x": "/shop/iron-range-sports-cards-llc-hibbing-mn",
+              "y": 12
+            },
+            {
+              "x": "/shop/game-on-play-on-newberg-or",
+              "y": 12
+            },
+            {
+              "x": "/shop/the-cardboard-mecca-holland-mi",
+              "y": 11
+            },
+            {
+              "x": "/shop/the-gamers-outpost-natchitoches-la",
+              "y": 11
+            },
+            {
+              "x": "/directory/co/durango",
+              "y": 11
+            },
+            {
+              "x": "/directory/tx/san-antonio",
+              "y": 11
+            },
+            {
+              "x": "/shop/sports-movie-stuff-simi-valley-ca",
+              "y": 11
+            },
+            {
+              "x": "/shop/playball-sportscards-lincoln-ne",
+              "y": 11
+            },
+            {
+              "x": "/directory/ut/salt-lake-city",
+              "y": 11
+            },
+            {
+              "x": "/directory/games/dragon-ball-super",
+              "y": 11
+            },
+            {
+              "x": "/shop/press-play-austin-tx",
+              "y": 11
+            },
+            {
+              "x": "/shop/mulligan-games-warminster-pa",
+              "y": 11
+            },
+            {
+              "x": "/directory/fl/port-st.-lucie",
+              "y": 11
+            },
+            {
+              "x": "/shop/mana-bar-north-tonawanda-ny",
+              "y": 11
+            },
+            {
+              "x": "/shop/media-exchange-elkhart-in",
+              "y": 11
+            },
+            {
+              "x": "/directory/ca/victorville",
+              "y": 11
+            },
+            {
+              "x": "/directory/nm/albuquerque",
+              "y": 11
+            },
+            {
+              "x": "/directory/wi/madison",
+              "y": 11
+            },
+            {
+              "x": "/shop/grumpys-corner-store-gaylord-mi",
+              "y": 11
+            },
+            {
+              "x": "/shop/high-five-sports-kirksville-mo",
+              "y": 11
+            }
+          ],
+          "country": [
+            {
+              "x": "US",
+              "y": 12513
+            },
+            {
+              "x": "CA",
+              "y": 43
+            },
+            {
+              "x": "IN",
+              "y": 40
+            },
+            {
+              "x": "NO",
+              "y": 38
+            },
+            {
+              "x": "BR",
+              "y": 19
+            },
+            {
+              "x": "IE",
+              "y": 17
+            },
+            {
+              "x": "GB",
+              "y": 16
+            },
+            {
+              "x": "NL",
+              "y": 9
+            },
+            {
+              "x": "PK",
+              "y": 8
+            },
+            {
+              "x": "DE",
+              "y": 8
+            },
+            {
+              "x": "BE",
+              "y": 8
+            },
+            {
+              "x": "NZ",
+              "y": 8
+            },
+            {
+              "x": "FR",
+              "y": 7
+            },
+            {
+              "x": "IT",
+              "y": 7
+            },
+            {
+              "x": "MX",
+              "y": 6
+            },
+            {
+              "x": "PH",
+              "y": 6
+            },
+            {
+              "x": "JP",
+              "y": 5
+            },
+            {
+              "x": "GR",
+              "y": 4
+            },
+            {
+              "x": "HR",
+              "y": 4
+            },
+            {
+              "x": "MY",
+              "y": 3
+            },
+            {
+              "x": "AE",
+              "y": 3
+            },
+            {
+              "x": "CL",
+              "y": 3
+            },
+            {
+              "x": "CR",
+              "y": 3
+            },
+            {
+              "x": "PE",
+              "y": 3
+            },
+            {
+              "x": "NG",
+              "y": 3
+            },
+            {
+              "x": "ZA",
+              "y": 2
+            },
+            {
+              "x": "AU",
+              "y": 2
+            },
+            {
+              "x": "CH",
+              "y": 2
+            },
+            {
+              "x": "DK",
+              "y": 2
+            },
+            {
+              "x": "ES",
+              "y": 2
+            },
+            {
+              "x": "ID",
+              "y": 2
+            },
+            {
+              "x": "IL",
+              "y": 2
+            },
+            {
+              "x": "KW",
+              "y": 1
+            },
+            {
+              "x": "MG",
+              "y": 1
+            },
+            {
+              "x": "MT",
+              "y": 1
+            },
+            {
+              "x": "IQ",
+              "y": 1
+            },
+            {
+              "x": "HU",
+              "y": 1
+            },
+            {
+              "x": "HK",
+              "y": 1
+            },
+            {
+              "x": "NI",
+              "y": 1
+            },
+            {
+              "x": "GW",
+              "y": 1
+            },
+            {
+              "x": "FI",
+              "y": 1
+            },
+            {
+              "x": "EG",
+              "y": 1
+            },
+            {
+              "x": "CZ",
+              "y": 1
+            },
+            {
+              "x": "CY",
+              "y": 1
+            },
+            {
+              "x": "CN",
+              "y": 1
+            },
+            {
+              "x": "PL",
+              "y": 1
+            },
+            {
+              "x": "RO",
+              "y": 1
+            },
+            {
+              "x": "RS",
+              "y": 1
+            },
+            {
+              "x": "SE",
+              "y": 1
+            },
+            {
+              "x": "TH",
+              "y": 1
+            },
+            {
+              "x": "TW",
+              "y": 1
+            },
+            {
+              "x": "BH",
+              "y": 1
+            },
+            {
+              "x": "UY",
+              "y": 1
+            },
+            {
+              "x": "VN",
+              "y": 1
+            },
+            {
+              "x": "XK",
+              "y": 1
+            },
+            {
+              "x": "AR",
+              "y": 1
+            }
+          ],
+          "browser": [
+            {
+              "x": "chrome",
+              "y": 5699
+            },
+            {
+              "x": "ios",
+              "y": 4257
+            },
+            {
+              "x": "crios",
+              "y": 803
+            },
+            {
+              "x": "ios-webview",
+              "y": 781
+            },
+            {
+              "x": "firefox",
+              "y": 425
+            },
+            {
+              "x": "safari",
+              "y": 381
+            },
+            {
+              "x": "samsung",
+              "y": 164
+            },
+            {
+              "x": "edge-chromium",
+              "y": 155
+            },
+            {
+              "x": "opera",
+              "y": 105
+            },
+            {
+              "x": "fxios",
+              "y": 51
+            },
+            {
+              "x": "edge-ios",
+              "y": 4
+            },
+            {
+              "x": "silk",
+              "y": 3
+            },
+            {
+              "x": "chromium-webview",
+              "y": 1
+            }
+          ],
+          "event": [
+            {
+              "x": "shop_click",
+              "y": 1693
+            },
+            {
+              "x": "shop_outbound",
+              "y": 1684
+            },
+            {
+              "x": "search",
+              "y": 192
+            },
+            {
+              "x": "affiliate_click",
+              "y": 122
+            },
+            {
+              "x": "home_nearby_result",
+              "y": 19
+            },
+            {
+              "x": "near_me_ip_result",
+              "y": 8
+            },
+            {
+              "x": "advertise_cta_click",
+              "y": 7
+            },
+            {
+              "x": "near_me_locate_click",
+              "y": 1
+            },
+            {
+              "x": "home_nearby_click",
+              "y": 1
+            }
+          ]
+        },
+        "outboundClicks": 1813
+      }
+    }
+  ]
+}

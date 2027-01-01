@@ -22,7 +22,11 @@ import { stateName } from "../lib/directory"
 const apply = process.argv.includes("--apply")
 
 const curated = new Set<string>()
-for (const f of ["update-seo-first-batch.ts", "update-shop-meta-descriptions.ts"]) {
+for (const f of [
+  "update-seo-first-batch.ts",
+  "update-seo-second-batch.ts",
+  "update-shop-meta-descriptions.ts",
+]) {
   const src = readFileSync(new URL(`./${f}`, import.meta.url), "utf8")
   for (const m of src.matchAll(/slug:\s*"([^"]+)"/g)) curated.add(m[1])
 }
@@ -48,6 +52,7 @@ const rows = await db
 let changed = 0
 let skipped = 0
 const samples: string[] = []
+const updates: { id: number; metaDescription: string }[] = []
 
 for (const r of rows) {
   if (curated.has(r.slug)) {
@@ -67,7 +72,23 @@ for (const r of rows) {
   if (next === r.metaDescription) continue
   changed++
   if (samples.length < 10) samples.push(`${r.slug}\n  old: ${r.metaDescription?.replace(/\s+/g, " ").slice(0, 120)}\n  new: ${next}`)
-  if (apply) await db.update(shops).set({ metaDescription: next }).where(eq(shops.id, r.id))
+  if (apply) updates.push({ id: r.id, metaDescription: next })
+}
+
+if (apply && updates.length > 0) {
+  const BATCH_SIZE = 200
+  for (let i = 0; i < updates.length; i += BATCH_SIZE) {
+    const batch = updates.slice(i, i + BATCH_SIZE)
+    const values = batch.map(
+      (u) => sql`(${u.id}::int, ${u.metaDescription}::text)`
+    )
+    await db.execute(
+      sql`UPDATE shops AS s SET meta_description = v.md FROM (VALUES ${sql.join(values, sql`, `)}) AS v(id, md) WHERE s.id = v.id`
+    )
+    if ((i + batch.length) % 1000 < BATCH_SIZE || i + batch.length === updates.length) {
+      console.log(`Progress: ${i + batch.length} / ${updates.length}`)
+    }
+  }
 }
 
 console.log(samples.join("\n"))

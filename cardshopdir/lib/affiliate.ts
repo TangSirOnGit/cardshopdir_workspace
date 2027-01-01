@@ -40,7 +40,11 @@ export function getAmazonTag(): string | null {
 /**
  * Build a standard eBay Partner Network (US) search link with customid tracking.
  */
-export function buildEbaySearchUrl(query: string, customId: string): string {
+export function buildEbaySearchUrl(
+  query: string,
+  customId: string,
+  options?: { soldOnly?: boolean }
+): string {
   const campId = getEbayCampaignId()
   const params = new URLSearchParams({
     _nkw: query,
@@ -52,6 +56,10 @@ export function buildEbaySearchUrl(query: string, customId: string): string {
     toolid: "10001",
     mkevt: "1",
   })
+  if (options?.soldOnly) {
+    params.set("LH_Sold", "1")
+    params.set("LH_Complete", "1")
+  }
   return `https://www.ebay.com/sch/i.html?${params.toString()}`
 }
 
@@ -86,6 +94,8 @@ interface GamePreset {
   label: string
   ebayQuery: string
   sublabel: string
+  gradedQuery?: string
+  soldQuery?: string
   vintageQuery?: string
 }
 
@@ -93,6 +103,7 @@ const SPORTS_PRESET: GamePreset = {
   label: "Sports Cards & PSA Graded Slabs",
   ebayQuery: "PSA graded sports cards hobby box",
   sublabel: "Hobby boxes, rookies & graded cards",
+  soldQuery: "PSA graded sports cards rookie auto",
   vintageQuery: "vintage PSA BGS sports cards singles",
 }
 
@@ -107,16 +118,20 @@ const GAME_PRESETS: Record<string, GamePreset> = {
     label: "Pokémon Booster Boxes & Singles",
     ebayQuery: "Pokemon TCG booster box sealed",
     sublabel: "Sealed boxes, packs & PSA slabs",
+    gradedQuery: "PSA 10 Pokemon card graded",
+    soldQuery: "Pokemon card vintage holo PSA",
   },
   "magic-the-gathering": {
-    label: "Magic: The Gathering Sealed & Singles",
-    ebayQuery: "Magic The Gathering booster box",
-    sublabel: "Play boosters, Commander & staples",
+    label: "Magic: The Gathering Collector & Play Boosters",
+    ebayQuery: "Magic The Gathering collector booster box",
+    sublabel: "Collector boosters, Commander & staples",
+    soldQuery: "Magic The Gathering reserve list foil",
   },
   "yu-gi-oh": {
     label: "Yu-Gi-Oh! Booster Boxes & Singles",
     ebayQuery: "Yu-Gi-Oh booster box TCG",
     sublabel: "Booster boxes, tins & rare singles",
+    soldQuery: "Yu-Gi-Oh PSA graded vintage 1st edition",
   },
   sports: SPORTS_PRESET,
   "sports-cards": SPORTS_PRESET,
@@ -126,9 +141,9 @@ const GAME_PRESETS: Record<string, GamePreset> = {
     sublabel: "Hard-to-find boxes & starter decks",
   },
   riftbound: {
-    label: "Riftbound TCG Packs & Singles",
-    ebayQuery: "Riftbound TCG booster box cards",
-    sublabel: "Booster packs, decks & singles",
+    label: "Riftbound Booster Boxes & Singles",
+    ebayQuery: "Riftbound TCG booster box",
+    sublabel: "Sealed booster boxes, decks & chase singles",
   },
   "one-piece": {
     label: "One Piece Card Game Boxes & Singles",
@@ -152,7 +167,14 @@ const GAME_PRESETS: Record<string, GamePreset> = {
     ebayQuery: "Star Wars Unlimited booster box",
     sublabel: "Sealed boxes & showcase leaders",
   },
+  gundam: {
+    label: "Gundam Card Game Boxes & Decks",
+    ebayQuery: "Gundam Card Game booster box starter deck",
+    sublabel: "Sealed boxes, starter decks & singles",
+  },
 }
+
+export type AffiliateIntent = "buy" | "sell"
 
 /**
  * Generate contextual card-focused affiliate offers (eBay + optional TCGplayer)
@@ -162,9 +184,89 @@ const GAME_PRESETS: Record<string, GamePreset> = {
 export function getAffiliateOffersForGames(
   gameItems: { slug: string; displayName: string }[],
   contextId: string,
-  maxOffers = 3
+  maxOffers = 3,
+  intent: AffiliateIntent = "buy"
 ): AffiliateOffer[] {
   const offers: AffiliateOffer[] = []
+
+  if (intent === "sell") {
+    if (gameItems.length > 0) {
+      const primary = gameItems[0]
+      const preset = GAME_PRESETS[primary.slug]
+      const soldQuery = preset?.soldQuery ?? `${primary.displayName} card singles`
+      const gradedQuery = preset?.gradedQuery ?? `PSA ${primary.displayName} card`
+      const liveQuery = preset?.ebayQuery ?? `${primary.displayName} TCG booster box cards`
+
+      offers.push(
+        {
+          label: `Check Recently Sold ${primary.displayName} Prices`,
+          sublabel: "Real eBay sold comps before visiting a shop",
+          href: buildEbaySearchUrl(soldQuery, `${contextId}-${primary.slug}-sold`, {
+            soldOnly: true,
+          }),
+          partner: "eBay",
+          category: "cards",
+        },
+        {
+          label: `PSA Graded ${primary.displayName} Sold Comps`,
+          sublabel: "Compare graded slab values vs. raw singles",
+          href: buildEbaySearchUrl(
+            gradedQuery,
+            `${contextId}-${primary.slug}-psa-sold`,
+            { soldOnly: true }
+          ),
+          partner: "eBay",
+          category: "cards",
+        },
+        {
+          label: `Compare Live ${primary.displayName} Listings`,
+          sublabel: "See current asking prices & demand",
+          href: buildEbaySearchUrl(liveQuery, `${contextId}-${primary.slug}-live`),
+          partner: "eBay",
+          category: "cards",
+        }
+      )
+      return offers.slice(0, maxOffers)
+    }
+
+    const sellFallback: AffiliateOffer[] = [
+      {
+        label: "Pokémon Cards Sold Comps",
+        sublabel: "Real eBay sold prices for vintage & modern",
+        href: buildEbaySearchUrl(
+          "Pokemon card vintage holo PSA",
+          `${contextId}-pokemon-sold`,
+          { soldOnly: true }
+        ),
+        partner: "eBay",
+        category: "cards",
+      },
+      {
+        label: "Sports Cards Sold Comps",
+        sublabel: "Recent rookie, auto & PSA slab sales",
+        href: buildEbaySearchUrl(
+          "PSA graded sports cards rookie auto",
+          `${contextId}-sports-sold`,
+          { soldOnly: true }
+        ),
+        partner: "eBay",
+        category: "cards",
+      },
+      {
+        label: "Magic: The Gathering Sold Comps",
+        sublabel: "Recent singles & foil prices on eBay",
+        href: buildEbaySearchUrl(
+          "Magic The Gathering reserve list foil",
+          `${contextId}-mtg-sold`,
+          { soldOnly: true }
+        ),
+        partner: "eBay",
+        category: "cards",
+      },
+    ]
+    return sellFallback.slice(0, maxOffers)
+  }
+
   const seen = new Set<string>()
 
   for (const g of gameItems) {
@@ -201,12 +303,16 @@ export function getAffiliateOffersForGames(
   // Single-game pages: fill remaining slots with graded & vintage/rare singles angles
   if (gameItems.length === 1) {
     const g = gameItems[0]
+    const preset = GAME_PRESETS[g.slug]
     if (offers.length < maxOffers) {
+      const gradedQuery = preset?.gradedQuery ?? `PSA ${g.displayName} card`
       offers.push({
         label: `PSA Graded ${g.displayName} Cards`,
-        sublabel: "Verified slabs & collector singles",
+        sublabel: preset?.gradedQuery
+          ? "PSA 10 slabs & verified collector singles"
+          : "Verified slabs & collector singles",
         href: buildEbaySearchUrl(
-          `PSA ${g.displayName} card`,
+          gradedQuery,
           `${contextId}-${g.slug}-graded`
         ),
         partner: "eBay",
@@ -214,7 +320,6 @@ export function getAffiliateOffersForGames(
       })
     }
     if (offers.length < maxOffers) {
-      const preset = GAME_PRESETS[g.slug]
       const vintageQuery =
         preset?.vintageQuery ?? `${g.displayName} vintage rare singles`
       offers.push({
@@ -244,20 +349,20 @@ export function getAffiliateOffersForGames(
         category: "cards",
       },
       {
-        label: "Sports Cards & PSA Graded Slabs",
-        sublabel: "Hobby boxes, rookies & graded cards",
+        label: "PSA Graded Pokémon & Sports Slabs",
+        sublabel: "Verified PSA 9–10 slabs & key rookies",
         href: buildEbaySearchUrl(
-          "PSA graded sports cards hobby box",
-          `${contextId}-sports`
+          "PSA 10 Pokemon card graded",
+          `${contextId}-psa-graded`
         ),
         partner: "eBay",
         category: "cards",
       },
       {
-        label: "Magic: The Gathering Boxes & Singles",
-        sublabel: "Play boosters, Commander & staples",
+        label: "Magic: The Gathering Collector & Play Boosters",
+        sublabel: "Collector boosters, Commander & staples",
         href: buildEbaySearchUrl(
-          "Magic The Gathering booster box",
+          "Magic The Gathering collector booster box",
           `${contextId}-mtg`
         ),
         partner: "eBay",
@@ -343,6 +448,42 @@ const MTG_SUPPLIES: SupplyPreset[] = [
   },
 ]
 
+const POKEMON_SUPPLIES: SupplyPreset[] = [
+  {
+    label: "Penny Sleeves & 35pt Toploaders",
+    sublabel: "Essential protection for rare pulls",
+    query: "Ultra PRO penny sleeves toploaders trading cards",
+  },
+  {
+    label: "One-Touch Magnetic Card Holders",
+    sublabel: "UV magnetic cases for chase hits & holos",
+    query: "Ultra PRO 35pt One Touch magnetic card holder",
+  },
+  {
+    label: "Graded Card Storage Case",
+    sublabel: "Protective case for PSA & CGC slabs",
+    query: "PSA graded card storage box case",
+  },
+]
+
+const SELLER_SUPPLIES: SupplyPreset[] = [
+  {
+    label: "35pt Toploaders & Penny Sleeves",
+    sublabel: "Rigid protection for trade-ins & shipping",
+    query: "Ultra PRO 35pt toploaders penny sleeves",
+  },
+  {
+    label: "Card Shipping Mailers & Team Bags",
+    sublabel: "Bubble mailers & sleeves for safe delivery",
+    query: "trading card shipping supplies team bags bubble mailers",
+  },
+  {
+    label: "One-Touch Magnetic Card Holders",
+    sublabel: "Showcase high-value hits before selling",
+    query: "Ultra PRO 35pt One Touch magnetic card holder",
+  },
+]
+
 const GENERAL_TCG_SUPPLIES: SupplyPreset[] = [
   {
     label: "Penny Sleeves & 35pt Toploaders",
@@ -363,11 +504,12 @@ const GENERAL_TCG_SUPPLIES: SupplyPreset[] = [
 
 /**
  * Generate complementary Amazon Associates supply offers (sleeves, toploaders,
- * magnetic holders, binders, slab cases) without competing with eBay card offers.
+ * magnetic holders, binders, slab cases, mailers) without competing with eBay card offers.
  */
 export function getAmazonSupplyOffersForGames(
   gameItems: { slug: string; displayName: string }[],
-  maxOffers = 3
+  maxOffers = 3,
+  intent: AffiliateIntent = "buy"
 ): AffiliateOffer[] {
   const tag = getAmazonTag()
   if (!tag) return []
@@ -375,8 +517,12 @@ export function getAmazonSupplyOffersForGames(
   const singleSlug = gameItems.length === 1 ? gameItems[0].slug : null
   let presets: SupplyPreset[]
 
-  if (singleSlug === "sports" || singleSlug === "sports-cards") {
+  if (intent === "sell") {
+    presets = SELLER_SUPPLIES
+  } else if (singleSlug === "sports" || singleSlug === "sports-cards") {
     presets = SPORTS_SUPPLIES
+  } else if (singleSlug === "pokemon") {
+    presets = POKEMON_SUPPLIES
   } else if (singleSlug === "yu-gi-oh") {
     presets = YUGIOH_SUPPLIES
   } else if (singleSlug === "magic-the-gathering") {
@@ -445,6 +591,10 @@ const TEXT_GAME_MATCHERS: {
   {
     pattern: /\bstar[\s-]+wars[\s-]+unlimited\b/i,
     game: { slug: "star-wars-unlimited", displayName: "Star Wars Unlimited" },
+  },
+  {
+    pattern: /\bgundam[\s-]+(card|tcg)\b/i,
+    game: { slug: "gundam", displayName: "Gundam Card Game" },
   },
 ]
 

@@ -275,13 +275,29 @@ export default async function BlogPostPage({ params }: Props) {
         />
 
         <div className="mt-12">
-          <AffiliateCard
-            variant="banner"
-            games={inferGamesFromText(`${post.title} ${post.slug}`)}
-            contextId={`blog-${post.slug.slice(0, 60)}`}
-            heading="Shop Cards & Protection Supplies Online"
-            description="Browse live singles, sealed boxes, and graded slabs on eBay, or stock up on sleeves, toploaders, and binders on Amazon."
-          />
+          {(() => {
+            const isSellGuide = /^where-to-sell-|\bsell\b/i.test(
+              `${post.slug} ${post.title}`
+            )
+            return (
+              <AffiliateCard
+                variant="banner"
+                intent={isSellGuide ? "sell" : "buy"}
+                games={inferGamesFromText(`${post.title} ${post.slug}`)}
+                contextId={`blog-${post.slug.slice(0, 60)}`}
+                heading={
+                  isSellGuide
+                    ? "Check Real Sold Prices & Prep Your Cards"
+                    : "Shop Cards & Protection Supplies Online"
+                }
+                description={
+                  isSellGuide
+                    ? "Look up recent eBay sold comps before negotiating at a local shop, or grab toploaders and mailers for shipping high-value singles."
+                    : "Browse live singles, sealed boxes, and graded slabs on eBay, or stock up on sleeves, toploaders, and binders on Amazon."
+                }
+              />
+            )
+          })()}
         </div>
 
         {morePosts.length > 0 && (

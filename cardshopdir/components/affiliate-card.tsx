@@ -3,6 +3,7 @@ import { ExternalLink, ShieldCheck, Store } from "lucide-react"
 import {
   getAffiliateOffersForGames,
   getAmazonSupplyOffersForGames,
+  type AffiliateIntent,
   type AffiliateOffer,
 } from "@/lib/affiliate"
 
@@ -13,6 +14,7 @@ interface AffiliateCardProps {
   heading?: string
   description?: string
   showSupplies?: boolean
+  intent?: AffiliateIntent
 }
 
 export function AffiliateCard({
@@ -22,10 +24,15 @@ export function AffiliateCard({
   heading,
   description,
   showSupplies = true,
+  intent = "buy",
 }: AffiliateCardProps) {
-  const cardOffers = getAffiliateOffersForGames(games, contextId, 3)
+  const cardOffers = getAffiliateOffersForGames(games, contextId, 3, intent)
   const supplyOffers = showSupplies
-    ? getAmazonSupplyOffersForGames(games, variant === "sidebar" ? 2 : 3)
+    ? getAmazonSupplyOffersForGames(
+        games,
+        variant === "sidebar" ? 2 : 3,
+        intent
+      )
     : []
 
   if (cardOffers.length === 0 && supplyOffers.length === 0) return null
@@ -122,7 +129,9 @@ export function AffiliateCard({
               </p>
             </div>
             <span className="mt-3 text-[12px] font-semibold text-primary">
-              Browse on {offer.partner} →
+              {intent === "sell"
+                ? `Check prices on ${offer.partner} →`
+                : `Browse on ${offer.partner} →`}
             </span>
           </a>
         ))}
@@ -136,7 +145,9 @@ export function AffiliateCard({
               Collector Supplies · Amazon
             </p>
             <p className="text-[12px] text-muted-foreground">
-              Sleeves, magnetic cases &amp; binders to protect your pulls
+              {intent === "sell"
+                ? "Toploaders, sleeves & mailers to protect cards before selling or shipping"
+                : "Sleeves, magnetic cases & binders to protect your pulls"}
             </p>
           </div>
           <div className="grid gap-2.5 sm:grid-cols-3">

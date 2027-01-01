@@ -1,0 +1,8 @@
+date,days_live,sitemap_urls,gsc_indexed_pages,gsc_not_indexed_pages,gsc_clicks_7d,gsc_impressions_7d,gsc_ctr_7d_pct,gsc_avg_position_7d,gsc_clicks_28d,gsc_impressions_28d,umami_visitors_7d,umami_pageviews_7d,umami_bounce_rate_pct,umami_visitors_30d,affiliate_clicks_7d,shop_outbound_7d,notes
+2026-08-31,0,6677,0,,,,,,,,0,0,,,,,Launch day (Day 0): cardshopdir.com live on VPS + Cloudflare
+2026-09-07,7,6750,339,6411,5,1087,0.46,12.72,,,370,863,70,,,,Week 1 snapshot (docs/PROGRESS_LOG.md): HN/GitHub burst fading; Google organic emerging
+2026-09-13,13,6750,,,12,3053,0.39,11.9,,,159,552,62,,,,Week 2 snapshot: 09-10 breakout (7 clicks / 1346 impr); Google+Bing 79% of traffic
+2026-09-19,19,6677,2662,,,,,,,,,,,,,,Day 20 indexing milestone (39.9% of sitemap); cumulative 80 clicks / 17489 impr
+2026-09-27,27,6677,4501,,124,28909,0.43,10.66,,,301,846,60,,,,Week 4 snapshot (67.4% indexed); Google 90% of Umami; near-me entered top 10
+2026-11-27,88,,,,1495,339485,0.44,,,,,,,,,,Black Friday 7d (2026-11-21..27 from CSV export); BF single day 335 clicks / 80878 impr
+2027-01-01,123,7147,,,1361,292471,0.47,10.35,5300,1193878,2325,4878,62.3,9186,75,582,Month 4 API audit: 90d GSC 12420 clicks / 2770335 impr; 30d affiliate 274 clicks (2.98% per UV); Riverton WY non-card pollution (~34k impr/28d) spotted

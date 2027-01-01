@@ -3,6 +3,8 @@ import { db } from "@/lib/db"
 import { shops, games, shopGames, posts } from "@/lib/db/schema"
 import { and, eq, sql } from "drizzle-orm"
 
+export const revalidate = 3600
+
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const baseUrl = process.env.BETTER_AUTH_URL || "https://cardshopdir.com"
   const now = new Date()

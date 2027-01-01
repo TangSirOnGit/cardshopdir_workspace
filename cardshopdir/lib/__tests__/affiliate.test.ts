@@ -75,6 +75,9 @@ describe("getAffiliateOffersForGames (cards only)", () => {
       true
     )
     expect(one[1].label).toContain("PSA Graded")
+    expect(new URL(one[1].href).searchParams.get("_nkw")).toBe(
+      "PSA 10 Pokemon card graded"
+    )
     expect(one[2].label).toContain("Vintage & Rare")
 
     const two = getAffiliateOffersForGames(
@@ -126,6 +129,31 @@ describe("getAffiliateOffersForGames (cards only)", () => {
     expect(new URL(lorcana[0].href).searchParams.get("_nkw")).toBe(
       "Disney Lorcana booster box"
     )
+
+    const mtg = getAffiliateOffersForGames(
+      [{ slug: "magic-the-gathering", displayName: "Magic: The Gathering" }],
+      "game-mtg"
+    )
+    expect(new URL(mtg[0].href).searchParams.get("_nkw")).toBe(
+      "Magic The Gathering collector booster box"
+    )
+  })
+
+  it("supports sell intent with eBay sold comps (LH_Sold=1 & LH_Complete=1)", () => {
+    const offers = getAffiliateOffersForGames(
+      [{ slug: "pokemon", displayName: "Pokemon" }],
+      "blog-where-to-sell-pokemon",
+      3,
+      "sell"
+    )
+    expect(offers).toHaveLength(3)
+    const soldUrl = new URL(offers[0].href)
+    expect(soldUrl.searchParams.get("LH_Sold")).toBe("1")
+    expect(soldUrl.searchParams.get("LH_Complete")).toBe("1")
+    expect(offers[0].label).toContain("Recently Sold")
+    const psaSoldUrl = new URL(offers[1].href)
+    expect(psaSoldUrl.searchParams.get("LH_Sold")).toBe("1")
+    expect(offers[2].label).toContain("Live")
   })
 })
 
@@ -169,14 +197,24 @@ describe("getAmazonSupplyOffersForGames", () => {
     expect(offers[1].label).toContain("Commander Deck Box")
   })
 
-  it("returns general TCG supplies for Pokemon and multi-game pages and respects maxOffers", () => {
+  it("returns Pokemon slab-focused supplies and seller shipping supplies", () => {
     process.env.NEXT_PUBLIC_AMAZON_TAG = "ewal-csd-20"
     const pokemon = getAmazonSupplyOffersForGames(
       [{ slug: "pokemon", displayName: "Pokemon" }],
-      2
+      3
     )
-    expect(pokemon).toHaveLength(2)
+    expect(pokemon).toHaveLength(3)
     expect(pokemon[0].label).toContain("Penny Sleeves")
+    expect(pokemon[1].label).toContain("One-Touch")
+    expect(pokemon[2].label).toContain("Graded Card Storage")
+
+    const seller = getAmazonSupplyOffersForGames(
+      [{ slug: "pokemon", displayName: "Pokemon" }],
+      3,
+      "sell"
+    )
+    expect(seller).toHaveLength(3)
+    expect(seller[1].label).toContain("Card Shipping Mailers")
 
     const multi = getAmazonSupplyOffersForGames([
       { slug: "sports", displayName: "Sports Cards" },
